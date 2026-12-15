@@ -6,11 +6,12 @@ import { useRouter, usePathname } from 'next/navigation';
 import { useCart } from '../context/CartContext';
 import { PRODUCTS } from '../data/inventory';
 
-const ANNOUNCEMENTS = [
+const ANNOUNCEMENTS: React.ReactNode[] = [
   'FLAGSHIP BOUTIQUE · B-234, DLF SUPER MART - 1, DLF CITY PHASE 4, GURUGRAM',
-  'FREE 2-HOUR CHILLED DISPATCH ACROSS DELHI NCR ON ORDERS ABOVE ₹499',
-  'CHRISTMAS & NEW YEAR HAMPERS & CUSTOM CAKES AVAILABLE',
-  '100% PURE VEGETARIAN & EGGLESS HAUTE PÂTISSERIE ATELIER',
+  'CHRISTMAS & NEW YEAR SPECIALS & CUSTOM CAKES AVAILABLE',
+  <>
+    <span className="lining-nums [font-feature-settings:'lnum'_1]">100%</span> PURE VEGETARIAN &amp; EGGLESS HAUTE PÂTISSERIE ATELIER
+  </>,
 ];
 
 export const Header: React.FC = () => {
