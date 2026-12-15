@@ -944,7 +944,7 @@ export default function CustomCakesPage() {
                       href={buildWhatsAppLink()}
                       target="_blank"
                       rel="noreferrer"
-                      className={`text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.16em] font-bold text-[#211C17] hover:underline ${FOCUS_RING}`}
+                      className={`text-xs font-['Cormorant_Garamond',serif] lining-nums [font-feature-settings:'lnum'_1] uppercase tracking-[0.14em] font-bold text-[#211C17] hover:underline ${FOCUS_RING}`}
                     >
                       Or Send Instantly via WhatsApp (+91 94560 00512) →
                     </a>

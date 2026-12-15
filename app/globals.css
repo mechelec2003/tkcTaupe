@@ -74,6 +74,8 @@
     background-color: #F8F6F0;
     color: #211C17;
     font-family: var(--font-serif-prose);
+    font-variant-numeric: lining-nums;
+    font-feature-settings: "lnum" 1;
     font-size: 1.0625rem;
     line-height: 1.75;
     overflow-x: clip;

@@ -158,7 +158,7 @@ export const Footer: React.FC = () => {
               </li>
               <li className="pt-1">
                 <a
-                  href="https://instagram.com"
+                  href="https://instagram.com/thekremecakery"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 text-[#211C17] hover:opacity-80 transition-opacity py-0.5"

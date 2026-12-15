@@ -29,7 +29,7 @@ export default function ContactPage() {
     sub: 'DLF Super Mart - 1 · DLF City Phase 4',
     address: 'B-234, DLF Super Mart - 1, DLF City Phase 4, Gurugram, Haryana, 122002',
     timing: 'Open Daily: 9:00 AM – 11:00 PM',
-    mapUrl: 'https://maps.google.com/?q=B-234+DLF+Super+Mart+1+DLF+City+Phase+4+Gurugram+Haryana+122002',
+    mapUrl: 'https://maps.app.goo.gl/84aYFPqxcU7HTiEk7',
   };
 
   return (
@@ -65,7 +65,7 @@ export default function ContactPage() {
             </div>
             <a
               href="tel:+919871441164"
-              className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.14em] uppercase text-[#211C17] hover:text-[#BBAA9A] transition-colors"
+              className="font-['Cormorant_Garamond',serif] lining-nums [font-feature-settings:'lnum'_1] text-base sm:text-lg font-bold tracking-[0.08em] text-[#211C17] hover:text-[#BBAA9A] transition-colors"
             >
               +91 98714 41164
             </a>
@@ -90,7 +90,7 @@ export default function ContactPage() {
               Chat on WhatsApp
             </a>
             <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
-              Instant Concierge (+91 94560 00512)
+              Instant Concierge (<span className="lining-nums [font-feature-settings:'lnum'_1]">+91 94560 00512</span>)
             </span>
           </div>
 
