@@ -1,0 +1,338 @@
+@import "tailwindcss";
+
+@theme {
+  /* Sherwin Williams Tony Taupe (#BBAA9A) & Mindful Gray (#B8B6A9) Palette Tokens */
+  --color-tony-taupe: #BBAA9A;
+  --color-mindful-gray: #B8B6A9;
+  --color-canvas-hazelnut: #BBAA9A;
+  --color-canvas-sand: #B8B6A9;
+  --color-canvas-ecru: #F8F6F0;
+  --color-canvas-white: #ffffff;
+  --color-surface-soft: #FAF8F5;
+  --color-surface-ecru: #EFECE4;
+
+  --color-hazelnut: #BBAA9A;
+  --color-hazelnut-hover: #B8B6A9;
+  --color-sand: #B8B6A9;
+  --color-sand-hover: #9F9D90;
+
+  --color-khaki-primary: #BBAA9A;
+  --color-khaki-hover: #B8B6A9;
+  --color-khaki-companion: #BBAA9A;
+  --color-khaki-dark: #211C17;
+  --color-khaki-subtle: #F8F6F0;
+
+  --color-ribbon-secondary: #B8B6A9;
+  --color-ribbon-hover: #9F9D90;
+  --color-ribbon-soft: #F3EFE6;
+
+  --color-badge-secondary: #B8B6A9;
+  --color-badge-hover: #9F9D90;
+  --color-badge-soft: #F8F6F0;
+
+  /* High-Contrast Deep Roast Ink & Editorial Taupe */
+  --color-ink-primary: #211C17;
+  --color-ink-muted: #5C5245;
+  --color-ink-rich: #3E352C;
+  --color-ink-faint: #8C8173;
+  --color-ink-inverted: #FFFFFF;
+
+  /* Borders & Accents */
+  --color-khaki-border: rgba(187, 170, 154, 0.4);
+  --color-divider-line: rgba(33, 28, 23, 0.12);
+  --color-border-subtle: rgba(33, 28, 23, 0.15);
+  --color-border-medium: rgba(33, 28, 23, 0.25);
+  --color-border-strong: rgba(33, 28, 23, 0.35);
+  --color-border-hazelnut: rgba(187, 170, 154, 0.40);
+  --color-border-sand: #B8B6A9;
+  --color-border-white: rgba(255, 255, 255, 0.20);
+  --color-emerald-veg: #005243;
+
+  /* Typographic Roles - Refined French Haute Pâtisserie */
+  --font-serif-headline: "Cormorant Garamond", Garamond, Georgia, serif;
+  --font-serif-prose: "EB Garamond", Garamond, Georgia, serif;
+  --font-sans-ui: "Plus Jakarta Sans", "Isidora Sans Alt", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script-signature: "Alex Brush", cursive;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #F8F6F0;
+    color: #211C17;
+    font-family: var(--font-serif-prose);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    overflow-x: clip;
+  }
+
+  /* Headings: Elegant, unhurried, generous tracking */
+  h1, h2, h3, h4, h5, h6 {
+    color: #211C17;
+    font-family: var(--font-serif-headline);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: 0.04em;
+  }
+
+  /* Themed browser text selection from palette */
+  ::selection {
+    background-color: #BBAA9A;
+    color: #211C17;
+  }
+
+  /* Custom palette scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F8F6F0;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #BBAA9A;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #B8B6A9;
+  }
+  /* Minimum 16px font-size on mobile text inputs prevents automatic iOS Safari viewport zoom */
+  @media (max-width: 639px) {
+    input, select, textarea {
+      font-size: 16px !important;
+    }
+  }
+
+  /* Safe Area Helpers */
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
+
+/* Indian Veg Mark (100% Pure Vegetarian & Eggless) */
+.veg-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid #005243;
+  border-radius: 2px;
+  background: white;
+  flex-shrink: 0;
+}
+.veg-mark::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #005243;
+}
+
+/* Signature White Rectangular Button with Khaki Accents */
+.btn-miam-rect {
+  background-color: #ffffff;
+  color: #211C17;
+  font-family: var(--font-serif-headline);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(33, 28, 23, 0.14);
+  box-shadow: 0 4px 16px rgba(33, 28, 23, 0.05);
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+@media (min-width: 640px) {
+  .btn-miam-rect {
+    font-size: 0.875rem;
+    letter-spacing: 0.22em;
+    padding: 0.85rem 2.2rem;
+  }
+}
+.btn-miam-rect:hover {
+  background-color: #BBAA9A;
+  border-color: #211C17;
+  color: #211C17;
+  transform: translateY(-1.5px);
+  box-shadow: 0 8px 20px rgba(187, 170, 154, 0.35);
+}
+
+/* Scoped Landing Page Hover: Under swapped Hazelnut #BBAA9A background, buttons hover to Sand #B8B6A9 */
+.landing-theme-swap .btn-miam-rect:hover {
+  background-color: #B8B6A9;
+  box-shadow: 0 8px 20px rgba(184, 182, 169, 0.35);
+}
+
+/* Primary Hazelnut CTA Button */
+.btn-miam-rose, .btn-miam-bronze {
+  background-color: #BBAA9A;
+  color: #211C17;
+  font-family: var(--font-serif-headline);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: 1px solid rgba(33, 28, 23, 0.2);
+}
+.btn-miam-rose:hover, .btn-miam-bronze:hover {
+  background-color: #B8B6A9;
+  color: #211C17;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(184, 182, 169, 0.35);
+}
+
+/* Sand Card Action Button (ADD) & Filter Pill Button */
+.btn-miam-sand, .btn-miam-action {
+  background-color: #B8B6A9;
+  color: #211C17;
+  font-family: var(--font-serif-headline);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border: 1px solid rgba(33, 28, 23, 0.15);
+  border-radius: 2px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(33, 28, 23, 0.04);
+}
+.btn-miam-sand:hover, .btn-miam-action:hover {
+  background-color: #BBAA9A;
+  color: #211C17;
+  transform: translateY(-0.5px);
+  box-shadow: 0 4px 12px rgba(187, 170, 154, 0.3);
+}
+
+/* Standardized French Pâtisserie Card Surface */
+.card-miam-ecru {
+  background-color: #F8F6F0;
+  border: 1px solid rgba(33, 28, 23, 0.15);
+  border-radius: 0.75rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-miam-ecru:hover {
+  border-color: rgba(33, 28, 23, 0.35);
+  box-shadow: 0 12px 30px rgba(33, 28, 23, 0.08);
+}
+
+/* Checkered ribbon border strip */
+.checkered-ribbon-divider {
+  width: 100%;
+  height: 40px;
+  background-image: url('/assets/variant4/checkered_ribbon_clean.png');
+  background-repeat: repeat-x;
+  background-size: auto 40px;
+  background-position: center;
+}
+
+/* Review speech bubble arrow (Desktop only where timeline axis is present) */
+.review-bubble {
+  position: relative;
+  border-radius: 6px;
+}
+@media (min-width: 768px) {
+  .review-bubble::before {
+    content: "";
+    position: absolute;
+    left: -11px;
+    top: 32px;
+    width: 0;
+    height: 0;
+    border-top: 9px solid transparent;
+    border-bottom: 9px solid transparent;
+    border-right: 11px solid #F8F6F0;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 10;
+  }
+  .review-bubble.active-bubble::before {
+    border-right-color: #FFFFFF;
+    left: -12px;
+    border-top-width: 10px;
+    border-bottom-width: 10px;
+    border-right-width: 12px;
+    top: 31px;
+  }
+  .review-bubble.active-bubble::after {
+    content: "";
+    position: absolute;
+    left: -15px;
+    top: 29px;
+    width: 0;
+    height: 0;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-right: 15px solid #B8B6A9;
+    z-index: 5;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* Minimalist Underline Input Form */
+.underline-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+  padding: 0.75rem 0;
+  font-family: var(--font-serif-prose);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.underline-input::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+.underline-input:focus {
+  border-bottom-color: #ffffff;
+}
+
+/* Hide horizontal scrollbar for clean carousels while preserving scroll functionality */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Static Cloud Capsule container */
+.cloud-capsule {
+  position: relative;
+}
+
+

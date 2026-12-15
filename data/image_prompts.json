@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project": "The Kreme Cakery (TKC) - Variant 04 Haute Pâtisserie",
+  "supported_aspect_ratios": ["16:9", "4:3", "1:1", "3:4", "9:16"],
+  "prompts": [
+    {
+      "image_id": "TKC_HERO_SPLIT_FLATLAY",
+      "target_filename": "public/assets/variant4/hero_flatlay_clean.jpg",
+      "target_location": "HomePage - 50/50 Split Hero (Right Panel)",
+      "ui_aspect_ratio_selection": "4:3",
+      "recommended_resolution": "1152x864 px (or 1200x900 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "terracotta_rose": "#C48483",
+        "warm_blush_peach": "#F7E5DC",
+        "dark_chocolate": "#2A201E",
+        "linen_cream": "#FAF7F2",
+        "soft_lavender": "#B8A3BA"
+      },
+      "dietary_guidelines": "100% Pure Vegetarian and Eggless Haute Pâtisserie. Pectin-based mirror glaze, velvet cocoa spray, crisp layered biscuit bases. No gelatin sheen, no animal fats.",
+      "prompt": "Overhead 90-degree bird's-eye flatlay photograph of an artisanal French patisserie dessert spread arranged on a soft lavender and pale blush-pink miniature gingham checkered linen tablecloth. The spread features an assortment of luxury eggless cakes: a glossy dark chocolate mirror-glaze dome gâteau garnished with delicate 24k edible gold leaf flakes, a velvety blush-pink strawberry mousse entremet, a freshly sliced portion of layered pistachio and vanilla sponge revealing alternating tiers of light cream, two pastel pistachio and lavender macarons, and fresh whole red raspberries and blackberries scattered naturally across the table. Accented with vintage matte-gold dessert cutlery and delicate ceramic plates. Illuminated by soft, diffused morning window daylight with gentle, natural shadows. Ultra-high definition, editorial food magazine style, rich textures and appetizing presentation.",
+      "negative_prompt": "blurry, low resolution, plastic cutlery, artificial neon colors, messy crumbs, heavy dark shadows, text overlay, watermarks, eggs, gelatinous film, distorted pastries, oversaturated"
+    },
+    {
+      "image_id": "TKC_CATALOG_HERO_FLATLAY",
+      "target_filename": "public/assets/variant4/catalog_flatlay.jpg",
+      "target_location": "StorePage - Header 50/50 Split Banner (Left Panel)",
+      "ui_aspect_ratio_selection": "4:3",
+      "recommended_resolution": "1152x864 px (or 1200x900 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "terracotta_rose": "#C48483",
+        "warm_apricot": "#EBDCD5",
+        "dark_chocolate": "#2A201E",
+        "cream": "#FAF7F2"
+      },
+      "dietary_guidelines": "100% Pure Vegetarian and Eggless. Crisp sablé crusts, velvety cream cheese and mascarpone textures.",
+      "prompt": "Top-down overhead food photography in a 4:3 composition of an elegant French bakery dessert lineup arranged on a textured ivory linen runner next to a smooth white Carrara marble counter. The spread showcases individually plated gourmet pastries: a neat rectangular slice of cocoa-dusted tiramisu on bone china, a golden mango-passionfruit cheesecake slice with glossy fruit coulis, a hazelnut praline dark chocolate entremet with gold leaf, and small dessert bowls of berry compote, alongside miniature brass dessert spoons. Balanced, bright studio lighting with soft wrap-around fill light. Clean geometric layout, minimalist boutique bakery presentation with natural negative space.",
+      "negative_prompt": "cluttered, harsh flash, burnt edges, sloppy plating, plastic, text, watermark, eggs, dull colors, distorted perspective"
+    },
+    {
+      "image_id": "TKC_CONTACT_PANORAMA",
+      "target_filename": "public/assets/variant4/contact_macarons.jpg",
+      "target_location": "ContactPage - Header Panoramic Banner",
+      "ui_aspect_ratio_selection": "16:9",
+      "recommended_resolution": "1344x768 px (or 1920x1080 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "terracotta_rose": "#C48483",
+        "pistachio_green": "#A8BCA1",
+        "hazelnut": "#CFB095",
+        "cream": "#FAF7F2"
+      },
+      "dietary_guidelines": "100% Eggless French Macarons with smooth domed shells, delicate ruffled feet (collerette), and rich ganache fillings.",
+      "prompt": "Wide landscape 16:9 food photography of rows of handcrafted French macarons resting on a pale stone atelier pastry counter. The macarons display soft luxury pastel shades: dusty rose, pale sage pistachio, warm salted caramel with gold dust, and dark chocolate ganache. The camera is positioned at a shallow eye-level angle with a sharp focus on the foreground pastries, while the rows gradually soften into a creamy, warm background bokeh. Soft, warm side-backlighting highlights the delicate texture and edges of the macaron shells. Elegant Parisian boutique atmosphere, spacious horizontal composition with clean center area for text legibility.",
+      "negative_prompt": "cracked macaron shells, rough texture, uneven feet, harsh shadows, dim dingy light, clutter, logo, watermark"
+    },
+    {
+      "image_id": "TKC_ATELIER_CHEF_ACTION",
+      "target_filename": "public/assets/variant4/atelier_spotlight_banner.jpg",
+      "target_location": "HomePage - Atelier Spotlight Full-Width Banner",
+      "ui_aspect_ratio_selection": "16:9",
+      "recommended_resolution": "1344x768 px (or 1920x1080 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "dark_chocolate": "#2A201E",
+        "warm_terracotta": "#C48483",
+        "gold_leaf": "#D4AF37",
+        "cream_white": "#FFFFFF"
+      },
+      "dietary_guidelines": "100% Pure Vegetarian dark chocolate gâteau with glossy mirror glaze.",
+      "prompt": "Cinematic wide 16:9 photography in a boutique pastry atelier kitchen. A pastry chef wearing a clean white chef jacket with rolled-up sleeves uses fine brass precision tweezers to gently place a delicate flake of edible 24k gold leaf onto a dark chocolate mirror-glaze gâteau resting on a stainless-steel rotating turntable. Warm, dramatic directional spotlight illuminates the chef's hands and the reflective glossy chocolate surface, with the modern kitchen, copper cookware, and marble counters softly blurred in the background. High-contrast culinary storytelling, artisanal craftsmanship, elegant and moody atmosphere.",
+      "negative_prompt": "messy kitchen, blue latex gloves, distorted hands, extra fingers, harsh flash, noisy grain, low resolution, plastic tools"
+    },
+    {
+      "image_id": "TKC_FOUNDER_STUDIO_PORTRAIT",
+      "target_filename": "public/assets/variant4/founder_kitchen.jpg",
+      "target_location": "AboutPage - Who We Are / 2015 Era Timeline",
+      "ui_aspect_ratio_selection": "4:3",
+      "recommended_resolution": "1152x864 px (or 1200x900 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "terracotta_rose": "#C48483",
+        "warm_cream": "#FAF7F2",
+        "dark_chocolate": "#2A201E",
+        "chef_white": "#FFFFFF"
+      },
+      "dietary_guidelines": "Artisanal boutique bakery kitchen with fresh vanilla beans, organic flours, and pure vegetarian pastry ingredients.",
+      "prompt": "Warm, natural 4:3 portrait of an Indian female master pastry chef in her late 30s inside a bright, sunlit boutique bakery studio. She has a warm, welcoming smile, with hair neatly styled in a professional chef bun, wearing a tailored white chef coat and a muted terracotta-rose apron. She stands beside a white marble pastry counter with stainless-steel mixing bowls, Madagascar vanilla pods, and artisan baking tools. Soft morning light streams through tall atelier windows, creating gentle highlights and an authentic, hospitable, and accomplished culinary presence. Editorial lifestyle magazine style.",
+      "negative_prompt": "stiff posed stock photo, artificial smile, heavy makeup, dark dingy kitchen, blurred face, distorted hands, oversaturated"
+    },
+    {
+      "image_id": "TKC_PATISSERIE_TEAM_PORTRAIT",
+      "target_filename": "public/assets/variant4/team_patisserie.jpg",
+      "target_location": "AboutPage - Split Hero (Right) & 2025 Era Card",
+      "ui_aspect_ratio_selection": "4:3",
+      "recommended_resolution": "1152x864 px (or 1200x900 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "chef_white": "#FFFFFF",
+        "terracotta_rose": "#C48483",
+        "cream": "#FAF7F2",
+        "charcoal": "#2A201E"
+      },
+      "dietary_guidelines": "Professional 100% vegetarian bakery kitchen environment.",
+      "prompt": "Joyful 4:3 group portrait of a diverse team of young Indian pastry chefs, predominantly women, smiling together in a clean, state-of-the-art commercial bakery kitchen. The team is dressed in matching white chef coats and soft dusty-rose aprons. Some are holding baking trays with finished multi-tiered entremets, others holding whisks and offset spatulas. Bright, warm, and uplifting lighting fills the modern kitchen, with polished stainless-steel counters and glass display cabinets visible behind them. Authentic documentary-style group photography radiating pride, teamwork, and craft dedication.",
+      "negative_prompt": "grim expressions, messy kitchen, dirty aprons, cartoonish look, low resolution, distorted faces, cluttered background"
+    },
+    {
+      "image_id": "TKC_SKETCH_FOUNDER",
+      "target_filename": "public/assets/variant4/founder_sketch.png",
+      "target_location": "HomePage - Founder Story Section (Left Column)",
+      "ui_aspect_ratio_selection": "1:1",
+      "recommended_resolution": "1024x1024 px",
+      "format": "PNG with Transparent Background (or pure white)",
+      "brand_palette": {
+        "ink_line_color": "#2A201E",
+        "background": "Transparent or #FFFFFF"
+      },
+      "dietary_guidelines": "N/A (Line-art illustration).",
+      "prompt": "Square 1:1 minimalist continuous line art illustration of an elegant female pastry chef. She is smiling warmly, with hair tied in a chic loose bun, wearing a baker's apron over a striped shirt. She cradles a ceramic mixing bowl in one arm while holding a wire whisk in the other hand. Clean, fluid, elegant black ink contour lines on a pure solid white background. Parisian salon and French bistro illustration style, inspired by Henri Matisse line drawings. Strictly clean line art with zero shading, zero grayscale, zero hatching, and no background clutter.",
+      "negative_prompt": "shading, gradients, color, watercolor, realistic photo, 3d render, messy scribble, gray fills, complex background"
+    },
+    {
+      "image_id": "TKC_SKETCH_FAMILY_PETS",
+      "target_filename": "public/assets/variant4/family_sketch.png",
+      "target_location": "FoundersNotePage - Header Line Art Illustration",
+      "ui_aspect_ratio_selection": "4:3",
+      "recommended_resolution": "1152x864 px",
+      "format": "PNG with Transparent Background (or pure white)",
+      "brand_palette": {
+        "ink_line_color": "#2A201E",
+        "background": "Transparent or #FFFFFF"
+      },
+      "dietary_guidelines": "N/A (Line-art illustration).",
+      "prompt": "Horizontal 4:3 minimalist continuous ink line art illustration of a loving family and their pets. A father and mother are seated comfortably on a simple bench with their young 5-year-old daughter sitting happily between them, holding a small cake fork. Two friendly family dogs (a golden retriever and a beagle) are sitting at their feet. On a small side table beside them rests an elegant tiered cake stand displaying a round celebration cake. Clean, elegant, fine black contour lines on a pure solid white background. Editorial boutique lifestyle illustration, intimate and heartfelt. Zero shading, zero color, pure clean vector ink outlines.",
+      "negative_prompt": "shading, grayscale fills, hatching, color, realistic render, 3d, messy scribbles, distorted anatomy, background clutter"
+    },
+    {
+      "image_id": "TKC_SKETCH_PILLAR_INGREDIENT",
+      "target_filename": "public/assets/variant4/pillar_ingredient.png",
+      "target_location": "HomePage - 3 Pillars (Pillar 1: Ingredient Forward)",
+      "ui_aspect_ratio_selection": "1:1",
+      "recommended_resolution": "1024x1024 px",
+      "format": "PNG with Transparent Background (or pure white)",
+      "brand_palette": {
+        "ink_line_color": "#2A201E",
+        "background": "Transparent or #FFFFFF"
+      },
+      "dietary_guidelines": "100% vegetarian pure ingredients: farm butter, fresh milk, natural vanilla pods, wheat.",
+      "prompt": "Square 1:1 minimalist black line art icon illustration of natural pastry baking ingredients: a neat block of farm butter with a slice resting beside it, an antique glass milk carafe, two slender vanilla bean pods with a small delicate orchid blossom, and a few stalks of organic wheat ears. Refined, fine-line ink drawing on a pure solid white background. Clean vector icon style for a luxury French bakery brand. Zero color, zero shading, pure consistent contour lines.",
+      "negative_prompt": "color, gradients, 3d, photorealistic, shading, gray washes, thick messy lines, cluttered"
+    },
+    {
+      "image_id": "TKC_SKETCH_PILLAR_FAMILY",
+      "target_filename": "public/assets/variant4/pillar_family.png",
+      "target_location": "HomePage - 3 Pillars (Pillar 2: Family Owned)",
+      "ui_aspect_ratio_selection": "1:1",
+      "recommended_resolution": "1024x1024 px",
+      "format": "PNG with Transparent Background (or pure white)",
+      "brand_palette": {
+        "ink_line_color": "#2A201E",
+        "background": "Transparent or #FFFFFF"
+      },
+      "dietary_guidelines": "N/A (Line-art illustration).",
+      "prompt": "Square 1:1 minimalist black line art illustration of artisan hands working together in harmony: two pairs of hands gently tying a decorative satin ribbon bow around an artisanal bakery gift box. Elegant continuous contour ink lines on a pure solid white background. Symbolizing family collaboration, handcrafted care, and boutique craftsmanship. Zero shading, zero color, uniform line weight matching modern luxury graphic design standards.",
+      "negative_prompt": "shading, realistic 3d, color, messy sketching, hatching, gray gradients, distorted hands"
+    },
+    {
+      "image_id": "TKC_SKETCH_PILLAR_CRAFT",
+      "target_filename": "public/assets/variant4/pillar_craft.png",
+      "target_location": "HomePage - 3 Pillars (Pillar 3: Crafted with Precision)",
+      "ui_aspect_ratio_selection": "1:1",
+      "recommended_resolution": "1024x1024 px",
+      "format": "PNG with Transparent Background (or pure white)",
+      "brand_palette": {
+        "ink_line_color": "#2A201E",
+        "background": "Transparent or #FFFFFF"
+      },
+      "dietary_guidelines": "N/A (Line-art illustration).",
+      "prompt": "Square 1:1 minimalist black line art illustration of precision pastry decoration: an artisan's hand holding a canvas piping bag with a fluted star nozzle, delicately piping perfect decorative buttercream rosette swirls onto the top of a round cake, with a wire whisk and an offset spatula resting nearby. Fine, elegant black ink contour lines on a pure solid white background. Modern Parisian pâtisserie symbol. Strictly clean outlines, zero shading, zero color.",
+      "negative_prompt": "shading, 3d, color, grayscale, messy sketch, hatching, distorted fingers, background scenery"
+    },
+    {
+      "image_id": "TKC_MENU_ARTISANAL_CAKES",
+      "target_filename": "public/assets/variant4/menu_cakes.jpg",
+      "target_location": "HomePage - Our Menu Carousel (Card 1: Artisanal Cakes)",
+      "ui_aspect_ratio_selection": "3:4",
+      "recommended_resolution": "864x1152 px (or 900x1200 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "dark_chocolate": "#2A201E",
+        "terracotta_rose": "#C48483",
+        "cream_marble": "#FAF7F2",
+        "gold": "#D4AF37"
+      },
+      "dietary_guidelines": "100% Pure Vegetarian / Eggless celebration cake. Pure dairy cream, velvet chocolate spray, fresh botanicals.",
+      "prompt": "Vertical portrait 3:4 food photography of an artisanal celebration gâteau centered on a white marble pedestal stand. The cake features a rich dark chocolate velvet texture, delicately adorned with genuine edible 24k gold leaf flakes, fresh halved black mission figs, and soft organic edible petals on its crown. Warm neutral cream backdrop with soft, diffused studio lighting highlighting the delicate velvet spray texture and sharp architectural cake tiers. Editorial gourmet bakery magazine aesthetic.",
+      "negative_prompt": "cracked fondant, artificial plastic toppers, messy cuts, blurry, oversaturated neon, harsh flash, eggs"
+    },
+    {
+      "image_id": "TKC_MENU_FRENCH_PASTRIES",
+      "target_filename": "public/assets/variant4/menu_pastries.jpg",
+      "target_location": "HomePage - Our Menu Carousel (Card 2: Signature Pastries)",
+      "ui_aspect_ratio_selection": "3:4",
+      "recommended_resolution": "864x1152 px (or 900x1200 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "dark_chocolate": "#2A201E",
+        "raspberry_crimson": "#9E2A2B",
+        "terracotta": "#C48483",
+        "ceramic_plate": "#FFFFFF"
+      },
+      "dietary_guidelines": "100% Vegetarian eggless single-serve entremet with crisp hazelnut praline base and mirror glaze.",
+      "prompt": "Vertical portrait 3:4 food photography of an exquisite individual French entremet pastry resting on a matte ceramic dessert plate. The pastry features a mirror glaze in rich dark chocolate, reflecting soft ambient window light, topped with a fresh raspberry dusted with golden luster and a chocolate curl. A dusting of caramelized hazelnut praline powder surrounds the pastry. Shallow depth of field with a soft warm background. High-end Michelin-star pâtisserie presentation.",
+      "negative_prompt": "melted glaze, fingerprint smudges, sloppy presentation, dark underexposed image, artificial colors, eggs"
+    },
+    {
+      "image_id": "TKC_MENU_MACARON_TOWERS",
+      "target_filename": "public/assets/variant4/menu_macarons.jpg",
+      "target_location": "HomePage - Our Menu Carousel (Card 3: Macaron Towers & Gift Boxes)",
+      "ui_aspect_ratio_selection": "3:4",
+      "recommended_resolution": "864x1152 px (or 900x1200 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "dusty_rose": "#C48483",
+        "pistachio": "#A8BCA1",
+        "warm_peach": "#F7E5DC",
+        "gold_foil": "#D4AF37"
+      },
+      "dietary_guidelines": "100% Eggless French macarons with smooth feet and natural fruit and chocolate fillings.",
+      "prompt": "Vertical portrait 3:4 photography of an upscale dusty-rose boutique gift box with gold-embossed trim, partially opened to display twelve French macarons in alternating pastel shades of rose-lychee, Sicilian pistachio, salted butter caramel, and dark chocolate. An untied silk satin ribbon rests beside the box on a warm cream stone table. Soft morning sunlight casts gentle shadows, creating a luxurious and celebratory gifting impression.",
+      "negative_prompt": "broken macaron shells, flat cookies, cheap packaging, harsh shadows, fluorescent lighting"
+    },
+    {
+      "image_id": "TKC_MENU_FESTIVE_HAMPERS",
+      "target_filename": "public/assets/variant4/menu_festive.jpg",
+      "target_location": "HomePage - Our Menu Carousel (Card 4: Diwali & Festive Hampers)",
+      "ui_aspect_ratio_selection": "3:4",
+      "recommended_resolution": "864x1152 px (or 900x1200 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "terracotta": "#C48483",
+        "festive_gold": "#D4AF37",
+        "deep_amber": "#8C3B24",
+        "warm_glow": "#F7E5DC"
+      },
+      "dietary_guidelines": "100% Pure Vegetarian luxury festive tea treats, spiced nut jars, and saffron tea cakes.",
+      "prompt": "Vertical portrait 3:4 food photography of an opulent festive gourmet hamper trunk on a dark polished wooden table. The hamper is filled with artisanal treats: glass jars of roasted saffron almonds and pistachios, luxury dark chocolate bars wrapped in gold foil, decorative tins of fine tea, and delicate spiced teacakes. In the soft background, warm glowing brass oil lamps (diyas) and marigold petals create an inviting festive bokeh. Understated Indian festive luxury, Vogue wedding editorial style.",
+      "negative_prompt": "cheap tinsel, plastic wrapping, messy arrangement, harsh direct flash, oversaturated yellow"
+    },
+    {
+      "image_id": "TKC_MENU_TEACAKES_BREADS",
+      "target_filename": "public/assets/variant4/menu_teacakes.jpg",
+      "target_location": "HomePage - Our Menu Carousel (Card 5: Teacakes & Artisanal Breads)",
+      "ui_aspect_ratio_selection": "3:4",
+      "recommended_resolution": "864x1152 px (or 900x1200 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "golden_crust": "#C59B27",
+        "warm_linen": "#FAF7F2",
+        "dark_wood": "#2A201E"
+      },
+      "dietary_guidelines": "100% Eggless moist teacake loaves and pure butter brioche.",
+      "prompt": "Vertical portrait 3:4 food photography of a moist artisanal teacake loaf freshly sliced on a rustic olive wood board. A thin lemon-vanilla glaze gently glistens along the golden crust, revealing a tender, fluffy interior crumb. Beside it rests a golden braided butter brioche loaf, a linen cloth, and a few scattered fresh lemon slices. Warm morning sunbeams filter across the scene. Kinfolk table culinary aesthetic, warm, wholesome, and artisanal.",
+      "negative_prompt": "dry crumb, burnt edges, artificial yellow coloring, messy presentation, plastic wrap"
+    },
+    {
+      "image_id": "TKC_MENU_SAVORY_TARTS",
+      "target_filename": "public/assets/variant4/menu_savory.jpg",
+      "target_location": "HomePage - Our Menu Carousel (Card 6: Savory Viennoiserie & Tarts)",
+      "ui_aspect_ratio_selection": "3:4",
+      "recommended_resolution": "864x1152 px (or 900x1200 px)",
+      "format": "JPG / WebP (RGB)",
+      "brand_palette": {
+        "baked_golden": "#DDA15E",
+        "herb_green": "#606C38",
+        "parchment": "#FAF7F2"
+      },
+      "dietary_guidelines": "100% Vegetarian savory puff pastry tart with wild mushrooms, caramelized onions, and fresh herbs (no meat, no gelatin).",
+      "prompt": "Vertical portrait 3:4 food photography of gourmet individual savory puff pastry tarts on crinkled brown baking parchment. The tarts showcase golden, flaky laminated pastry edges, filled with caramelized balsamic onions, sautéed wild forest mushrooms, and crumbled fresh goat cheese, garnished with fresh thyme sprigs and flakes of sea salt. Warm directional side lighting highlights the delicate pastry lamination layers. High-end rustic French bistro bakery style.",
+      "negative_prompt": "meat, bacon, soggy bottom crust, burnt edges, pale unbaked pastry, messy grease"
+    }
+  ]
+}
