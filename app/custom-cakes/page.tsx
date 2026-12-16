@@ -76,7 +76,7 @@ export default function CustomCakesPage() {
     if (whatsappNote.trim()) {
       parts.push(`Details: ${whatsappNote.trim()}`);
     }
-    return `https://wa.me/919456000512?text=${encodeURIComponent(parts.join('\n\n'))}`;
+    return `https://wa.me/918510015799?text=${encodeURIComponent(parts.join('\n\n'))}`;
   };
 
   return (
@@ -246,7 +246,7 @@ export default function CustomCakesPage() {
             <svg className="w-4 h-4 stroke-current fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
             </svg>
-            <span>MESSAGE ON WHATSAPP (+91 94560 00512)</span>
+            <span>MESSAGE ON WHATSAPP (+91 85100 15799)</span>
           </a>
         </div>
       </section>

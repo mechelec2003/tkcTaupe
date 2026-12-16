@@ -64,10 +64,10 @@ export default function ContactPage() {
               </svg>
             </div>
             <a
-              href="tel:+919871441164"
+              href="tel:+918510015799"
               className="font-['Cormorant_Garamond',serif] lining-nums [font-feature-settings:'lnum'_1] text-base sm:text-lg font-bold tracking-[0.08em] text-[#211C17] hover:text-[#BBAA9A] transition-colors"
             >
-              +91 98714 41164
+              +91 85100 15799
             </a>
             <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
               Atelier Order Hotline
@@ -82,7 +82,7 @@ export default function ContactPage() {
               </svg>
             </div>
             <a
-              href="https://wa.me/919456000512"
+              href="https://wa.me/918510015799"
               target="_blank"
               rel="noreferrer"
               className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.14em] uppercase underline text-[#211C17] hover:text-[#BBAA9A] transition-colors"
@@ -90,7 +90,7 @@ export default function ContactPage() {
               Chat on WhatsApp
             </a>
             <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
-              Instant Concierge (<span className="lining-nums [font-feature-settings:'lnum'_1]">+91 94560 00512</span>)
+              Instant Concierge (<span className="lining-nums [font-feature-settings:'lnum'_1]">+91 85100 15799</span>)
             </span>
           </div>
 

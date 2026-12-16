@@ -6,14 +6,6 @@ import { useRouter, usePathname } from 'next/navigation';
 import { useCart } from '../context/CartContext';
 import { PRODUCTS } from '../data/inventory';
 
-const ANNOUNCEMENTS: React.ReactNode[] = [
-  'FLAGSHIP BOUTIQUE · B-234, DLF SUPER MART - 1, DLF CITY PHASE 4, GURUGRAM',
-  'CHRISTMAS & NEW YEAR SPECIALS & CUSTOM CAKES AVAILABLE',
-  <>
-    <span className="lining-nums [font-feature-settings:'lnum'_1]">100%</span> PURE VEGETARIAN &amp; EGGLESS HAUTE PÂTISSERIE ATELIER
-  </>,
-];
-
 export const Header: React.FC = () => {
   const { totalCount, setIsCartOpen } = useCart();
   const router = useRouter();
@@ -27,20 +19,12 @@ export const Header: React.FC = () => {
   const searchTagBorder = 'border-[#211C17]/20';
   const searchResultHighlight = 'hover:border-[#BBAA9A] focus:ring-[#BBAA9A]';
 
-  const [announcementIdx, setAnnouncementIdx] = useState(0);
   const [storeOpen, setStoreOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
 
   const storeMenuRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setAnnouncementIdx((prev) => (prev + 1) % ANNOUNCEMENTS.length);
-    }, 4500);
-    return () => clearInterval(timer);
-  }, []);
 
   useEffect(() => {
     setStoreOpen(false);
@@ -71,37 +55,6 @@ export const Header: React.FC = () => {
   return (
     <>
       <header className="w-full sticky top-0 z-40 shadow-xs">
-        {/* Top Announcement Bar (Mindful Gray #B8B6A9 · Deep Roast Ink #211C17) */}
-        <div className="bg-[#B8B6A9] text-[#211C17] text-[10px] sm:text-[11px] tracking-[0.10em] sm:tracking-[0.14em] uppercase py-1.5 sm:py-2 px-2 sm:px-6 font-['Cormorant_Garamond',serif] font-bold border-b border-[#211C17]/10">
-          <div className="max-w-7xl mx-auto flex items-center justify-between gap-2">
-            <button
-              type="button"
-              onClick={() =>
-                setAnnouncementIdx((prev) => (prev - 1 + ANNOUNCEMENTS.length) % ANNOUNCEMENTS.length)
-              }
-              className="p-1 text-[#211C17] hover:opacity-70 transition-opacity cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#211C17]"
-              aria-label="Previous announcement"
-            >
-              <svg className="w-3.5 h-3.5 fill-none stroke-current" viewBox="0 0 24 24" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="m15 18-6-6 6-6" />
-              </svg>
-            </button>
-            <div className="text-center truncate px-2 select-none flex-1 min-w-0">
-              {ANNOUNCEMENTS[announcementIdx]}
-            </div>
-            <button
-              type="button"
-              onClick={() => setAnnouncementIdx((prev) => (prev + 1) % ANNOUNCEMENTS.length)}
-              className="p-1 text-[#211C17] hover:opacity-70 transition-opacity cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#211C17]"
-              aria-label="Next announcement"
-            >
-              <svg className="w-3.5 h-3.5 fill-none stroke-current" viewBox="0 0 24 24" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="m9 18 6-6-6-6" />
-              </svg>
-            </button>
-          </div>
-        </div>
-
         {/* Main Navigation Bar (Tony Taupe #BBAA9A · Deep Roast Ink #211C17) */}
         <nav className={`${navBg} text-[#211C17] px-2.5 sm:px-6 lg:px-10 py-2 sm:py-3 border-b border-[#211C17]/15 relative z-50`}>
           <div className="w-full flex items-center justify-between gap-1.5 sm:gap-4">
@@ -278,12 +231,13 @@ export const Header: React.FC = () => {
             <div className="shrink-0 text-center px-0.5 sm:px-2">
               <Link
                 href="/"
-                className="inline-block px-2 py-1 min-[360px]:px-2.5 min-[360px]:py-1.5 sm:px-4 sm:py-1.5 text-center transition-opacity hover:opacity-80 shrink-0 max-w-full"
+                className="group inline-block px-2 py-1 min-[360px]:px-2.5 min-[360px]:py-1.5 sm:px-4 sm:py-1.5 text-center transition-opacity hover:opacity-90 shrink-0 max-w-full"
               >
-                <div className="text-[12px] min-[360px]:text-[13.5px] min-[400px]:text-[15px] sm:text-lg lg:text-[20px] xl:text-[22px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.08em] min-[360px]:tracking-[0.11em] min-[400px]:tracking-[0.14em] sm:tracking-[0.20em] leading-tight whitespace-nowrap text-[#211C17]">
+                <div className="text-[12px] min-[360px]:text-[13.5px] min-[400px]:text-[15px] sm:text-lg lg:text-[20px] xl:text-[22px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.08em] min-[360px]:tracking-[0.11em] min-[400px]:tracking-[0.14em] sm:tracking-[0.20em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
                   THE KREME CAKERY
                 </div>
-                <div className="text-[7px] min-[360px]:text-[8px] min-[400px]:text-[8.5px] sm:text-[10px] tracking-[0.04em] min-[360px]:tracking-[0.06em] min-[400px]:tracking-[0.10em] sm:tracking-[0.20em] font-semibold uppercase pt-0.5 whitespace-nowrap text-[#3E352C]">
+                <div className="h-[1px] w-4/5 mx-auto my-0.5 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
+                <div className="text-[7px] min-[360px]:text-[8px] min-[400px]:text-[8.5px] sm:text-[10px] tracking-[0.04em] min-[360px]:tracking-[0.06em] min-[400px]:tracking-[0.10em] sm:tracking-[0.20em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
                   Cakes, Pastries &amp; Desserts · Delhi NCR
                 </div>
               </Link>

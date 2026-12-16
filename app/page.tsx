@@ -266,8 +266,8 @@ export default function HomePage() {
             <div className="flex flex-col items-center space-y-3 sm:space-y-4">
               <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-[#FAF8F5] border-2 border-[#211C17]/15 p-3.5 sm:p-4 flex items-center justify-center shadow-sm transition-transform hover:scale-105 duration-200 overflow-hidden">
                 <img
-                  src="/assets/illustrations/pillar_ingredient.png"
-                  alt="Pure Natural Ingredients French Gouache Art"
+                  src="/assets/illustrations/pillar_ingredient_sketch.png"
+                  alt="Pure Natural Ingredients French Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -285,8 +285,8 @@ export default function HomePage() {
             <div className="flex flex-col items-center space-y-3 sm:space-y-4">
               <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-[#FAF8F5] border-2 border-[#211C17]/15 p-3.5 sm:p-4 flex items-center justify-center shadow-sm transition-transform hover:scale-105 duration-200 overflow-hidden">
                 <img
-                  src="/assets/illustrations/pillar_family.png"
-                  alt="Family Heritage & Bespoke Care French Gouache Art"
+                  src="/assets/illustrations/pillar_family_sketch.png"
+                  alt="Family Heritage & Bespoke Care French Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -304,8 +304,8 @@ export default function HomePage() {
             <div className="flex flex-col items-center space-y-3 sm:space-y-4">
               <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-[#FAF8F5] border-2 border-[#211C17]/15 p-3.5 sm:p-4 flex items-center justify-center shadow-sm transition-transform hover:scale-105 duration-200 overflow-hidden">
                 <img
-                  src="/assets/illustrations/pillar_craft.png"
-                  alt="French Pastry Artistry French Gouache Art"
+                  src="/assets/illustrations/pillar_craft_sketch.png"
+                  alt="French Pastry Artistry Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
