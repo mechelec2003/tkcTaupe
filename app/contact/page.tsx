@@ -64,10 +64,10 @@ export default function ContactPage() {
               </svg>
             </div>
             <a
-              href="tel:+918510015799"
+              href="tel:+919456000512"
               className="font-['Cormorant_Garamond',serif] lining-nums [font-feature-settings:'lnum'_1] text-base sm:text-lg font-bold tracking-[0.08em] text-[#211C17] hover:text-[#BBAA9A] transition-colors"
             >
-              +91 85100 15799
+              +91 94560 00512
             </a>
             <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
               Atelier Order Hotline
