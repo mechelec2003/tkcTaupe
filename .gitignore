@@ -41,3 +41,6 @@ scratch/
 public/assets/preview_*
 public/assets/test_*
 
+# local auth token (never commit)
+pat.txt
+
