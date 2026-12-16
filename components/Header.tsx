@@ -353,22 +353,16 @@ export const Header: React.FC = () => {
         >
           <div className={`${navBg} text-[#211C17] px-5 sm:px-6 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] font-['Cormorant_Garamond',serif] tracking-[0.16em] uppercase text-sm space-y-1`}>
             {[
-              { href: '/store', label: 'Store & All Delights' },
-              { href: '/custom-cakes', label: 'Customized Cakes' },
-              { href: '/store?category=Festive', label: 'Christmas & New Year Menu', highlight: true },
-              { href: '/about', label: 'About Us & Atelier Story' },
+              { href: '/store', label: 'Store' },
+              { href: '/about', label: 'About Us' },
               { href: '/founders-note', label: 'Founders Note' },
-              { href: '/contact', label: 'Contact Us & Atelier' },
+              { href: '/contact', label: 'Contact Us' },
             ].map((item, idx) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`group py-3 min-h-[48px] flex items-center justify-between border-b border-[#211C17]/12 transition-all duration-300 ease-out ${
-                  item.highlight
-                    ? 'font-bold text-[#211C17] bg-[#F8F6F0]/80 px-3.5 -mx-2 rounded-xs'
-                    : 'hover:opacity-75 hover:translate-x-1.5'
-                } ${
+                className={`group py-3 min-h-[48px] flex items-center justify-between border-b border-[#211C17]/12 last:border-b-0 transition-all duration-300 ease-out hover:opacity-75 hover:translate-x-1.5 ${
                   mobileMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-3 opacity-0'
                 }`}
                 style={{
@@ -387,16 +381,6 @@ export const Header: React.FC = () => {
                 </svg>
               </Link>
             ))}
-
-            <div
-              className={`pt-3 text-[11px] font-['Plus_Jakarta_Sans',sans-serif] tracking-normal text-[#211C17] flex items-center gap-1.5 transition-all duration-400 ${
-                mobileMenuOpen ? 'translate-y-0 opacity-100' : 'translate-y-2 opacity-0'
-              }`}
-              style={{ transitionDelay: mobileMenuOpen ? '280ms' : '0ms' }}
-            >
-              <span className="w-1.5 h-1.5 rounded-full bg-[#005243] shrink-0" />
-              <span><strong className="uppercase tracking-wider">Chilled 4°C Dispatch:</strong> Free delivery on orders &gt; ₹499</span>
-            </div>
           </div>
         </div>
 

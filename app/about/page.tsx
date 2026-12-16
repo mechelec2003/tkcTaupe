@@ -59,11 +59,11 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Right: Hand-Drawn French Patisserie Outline Doodle Sketch */}
+          {/* Right: Hand-Drawn Solo Pastry Chef Outline Doodle Sketch */}
           <div className="lg:col-span-6 relative overflow-hidden bg-[#FAF8F5] h-64 sm:h-80 lg:h-full">
             <img
-              src="/assets/illustrations/about_hero_doodle.jpg"
-              alt="The Kreme Cakery Pastry Chefs Outline Doodle Illustration"
+              src="/assets/illustrations/about_hero_solo_chef_doodle.jpg"
+              alt="The Kreme Cakery Head Pastry Chef Outline Doodle Illustration"
               className="w-full h-full object-cover object-center"
             />
           </div>
