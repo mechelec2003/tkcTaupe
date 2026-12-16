@@ -38,14 +38,14 @@ export default function ContactPage() {
       {/* ========================================================
           1. HERO HEADER BANNER
           ======================================================== */}
-      <section className="relative w-full h-[220px] sm:h-[340px] overflow-hidden flex items-center justify-center">
+      <section className="relative w-full aspect-[16/9] sm:aspect-auto sm:h-[340px] min-h-[210px] overflow-hidden flex items-center justify-center bg-[#211C17]">
         <img
           src="/assets/variant4/atelier_spotlight_banner.jpg"
           alt="Contact The Kreme Cakery"
-          className="w-full h-full object-cover filter brightness-95"
+          className="absolute inset-0 w-full h-full object-cover object-center filter brightness-95"
         />
-        <div className="absolute inset-0 bg-black/25 backdrop-blur-[1px]" />
-        <h1 className="relative z-10 font-['Cormorant_Garamond',serif] text-3xl sm:text-5xl font-bold uppercase tracking-[0.20em] text-white drop-shadow-md">
+        <div className="absolute inset-0 bg-black/30 backdrop-blur-[1px]" />
+        <h1 className="relative z-10 px-4 text-center font-['Cormorant_Garamond',serif] text-2xl sm:text-5xl font-bold uppercase tracking-[0.18em] sm:tracking-[0.20em] text-white drop-shadow-md">
           CONTACT US
         </h1>
       </section>
@@ -104,7 +104,7 @@ export default function ContactPage() {
             </div>
             <a
               href="mailto:concierge@thekremecakery.com"
-              className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.14em] uppercase underline text-[#211C17] hover:text-[#BBAA9A] transition-colors"
+              className="font-['Cormorant_Garamond',serif] text-sm sm:text-lg font-bold tracking-[0.06em] sm:tracking-[0.14em] uppercase underline text-[#211C17] hover:text-[#BBAA9A] transition-colors break-all sm:break-normal"
             >
               concierge@thekremecakery.com
             </a>
