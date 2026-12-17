@@ -326,11 +326,11 @@ export default function HomePage() {
       {/* ========================================================
           4. ATELIER SPOTLIGHT · INSIDE OUR KITCHEN (Edge-to-Edge Muted Loop Reel)
           ======================================================== */}
-      <section className="relative w-full bg-[#211C17] border-y border-[#211C17]/15 overflow-hidden">
+      <section className="relative w-full bg-[#BBAA9A] border-y border-[#211C17]/15 overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-12 min-h-0 md:min-h-[540px] lg:min-h-[620px]">
           
           {/* Left: Edge-to-Edge Seamless Atelier Kitchen Film (Muted, Auto-Loop, Zero Controls) */}
-          <div className="md:col-span-5 lg:col-span-5 relative h-[460px] sm:h-[540px] md:h-full overflow-hidden bg-[#181410]">
+          <div className="md:col-span-5 lg:col-span-5 relative h-[460px] sm:h-[540px] md:h-full overflow-hidden bg-[#B8B6A9]">
             <video
               src="/assets/hero/tkc_craft_reel.mp4"
               autoPlay
@@ -342,20 +342,20 @@ export default function HomePage() {
               aria-hidden="true"
               className="w-full h-full object-cover object-center pointer-events-none select-none"
             />
-            <div className="hidden md:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#211C17]/40 to-transparent pointer-events-none" />
+            <div className="hidden md:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#BBAA9A]/35 to-transparent pointer-events-none" />
           </div>
 
           {/* Right: Craft Statement & Direct Store / Studio CTAs */}
-          <div className="md:col-span-7 lg:col-span-7 flex flex-col justify-center items-center md:items-start text-center md:text-left text-[#FAF8F5] p-8 py-12 sm:p-12 lg:p-20 space-y-5 sm:space-y-6">
-            <span className="inline-block font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.24em] text-[#BBAA9A] border border-[#BBAA9A]/35 px-3.5 py-1 rounded-full">
+          <div className="md:col-span-7 lg:col-span-7 flex flex-col justify-center items-center md:items-start text-center md:text-left text-[#211C17] p-8 py-12 sm:p-12 lg:p-20 space-y-5 sm:space-y-6">
+            <span className="inline-block font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.24em] text-[#211C17] bg-[#FAF8F5]/65 border border-[#211C17]/20 px-3.5 py-1 rounded-full">
               INSIDE OUR GURUGRAM ATELIER
             </span>
 
-            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl italic font-semibold leading-tight text-[#FAF8F5] max-w-2xl">
+            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl italic font-semibold leading-tight text-[#211C17] max-w-2xl">
               Atelier Kreme is a quiet devotion to pure vegetarian craftsmanship and honest French pastry.
             </h2>
 
-            <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#FAF8F5]/85 max-w-xl leading-relaxed font-normal">
+            <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#3E352C] max-w-xl leading-relaxed font-normal">
               From slow-simmered berry compotes and velvety whipped cream rings to hand-placed 24K gold leaf, every cake leaves our Gurugram kitchen fresh and 100% eggless.
             </p>
 
@@ -363,14 +363,14 @@ export default function HomePage() {
               <button
                 type="button"
                 onClick={() => router.push('/store?filter=bestseller')}
-                className="btn-miam-rect min-h-[44px]"
+                className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 sm:px-8 sm:py-3.5 bg-[#211C17] hover:bg-[#3E352C] text-[#FAF8F5] border border-[#211C17] font-['Cormorant_Garamond',serif] text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.18em] sm:tracking-[0.22em] shadow-[0_4px_16px_rgba(33,28,23,0.14)] hover:-translate-y-[1.5px] hover:shadow-[0_8px_20px_rgba(33,28,23,0.22)] transition-all duration-250 cursor-pointer"
               >
                 SHOP BESTSELLERS
               </button>
               <button
                 type="button"
                 onClick={() => router.push('/custom-cakes')}
-                className="btn-miam-rect min-h-[44px]"
+                className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 sm:px-8 sm:py-3.5 bg-[#211C17] hover:bg-[#3E352C] text-[#FAF8F5] border border-[#211C17] font-['Cormorant_Garamond',serif] text-[13px] sm:text-[14px] font-semibold uppercase tracking-[0.18em] sm:tracking-[0.22em] shadow-[0_4px_16px_rgba(33,28,23,0.14)] hover:-translate-y-[1.5px] hover:shadow-[0_8px_20px_rgba(33,28,23,0.22)] transition-all duration-250 cursor-pointer"
               >
                 CUSTOM CAKE STUDIO
               </button>
