@@ -83,7 +83,7 @@ export default function HomePage() {
             <div className="pt-2">
               <button
                 type="button"
-                onClick={() => router.push('/store')}
+                onClick={() => router.push('/order')}
                 className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-[#EFEAE0] !border-[#444444]/20 min-h-[44px]"
               >
                 ORDER NOW
