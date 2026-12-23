@@ -84,7 +84,7 @@ export default function HomePage() {
               <button
                 type="button"
                 onClick={() => router.push('/store')}
-                className="btn-miam-rect min-h-[44px]"
+                className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-[#EFEAE0] !border-[#444444]/20 min-h-[44px]"
               >
                 ORDER NOW
               </button>
@@ -113,7 +113,7 @@ export default function HomePage() {
           2. OUR MENU — MIAM 6-CARD EDITORIAL PORTRAIT GRID
           ======================================================== */}
       <section className="py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
-        <div className="mb-8 sm:mb-12 border-b border-[#444444]/15 pb-4">
+        <div className="mb-8 sm:mb-12">
           <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.18em] text-[#444444]">
             OUR MENU
           </h2>
@@ -126,7 +126,7 @@ export default function HomePage() {
               href={cat.link}
               className="group flex flex-col items-start cursor-pointer shrink-0 w-[56vw] max-w-[220px] snap-start md:w-auto md:max-w-none md:shrink"
             >
-              <div className="w-full aspect-[4/5] rounded-xs overflow-hidden bg-[#C1BFB3] mb-3 relative border border-[#444444]/15 group-hover:border-[#444444]/50 transition-colors shadow-xs">
+              <div className="w-full aspect-[4/5] overflow-hidden bg-[#C1BFB3] mb-3 relative">
                 <img
                   src={cat.image}
                   alt={cat.title}
@@ -147,11 +147,12 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================
-          3. 3 PILLARS / VALUES SECTION (Mindful Gray #C1BFB3 Band)
+          3. 3 PILLARS + 4. ATELIER SPOTLIGHT (Hero Tabletop Studio Background)
           ======================================================== */}
-      <section className="bg-[#C1BFB3] py-14 sm:py-20 px-4 sm:px-12 border-y border-[#444444]/12">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-14 text-center">
+      <div className="bg-gradient-to-b from-[#C0BCB6] via-[#B7B3AD] to-[#AFA9A2] border-y border-[#444444]/12">
+        <section className="py-14 sm:py-20 px-4 sm:px-12">
+          <div className="max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-14 text-center">
             
             {/* Pillar 1 */}
             <div className="flex flex-col items-center space-y-3 sm:space-y-4">
@@ -214,14 +215,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ========================================================
-          4. ATELIER SPOTLIGHT · INSIDE OUR KITCHEN (Edge-to-Edge Muted Loop Reel)
-          ======================================================== */}
-      <section className="relative w-full bg-[#C8B9AA] border-y border-[#444444]/15 overflow-hidden">
+      {/* 4. ATELIER SPOTLIGHT · INSIDE OUR KITCHEN (Edge-to-Edge Muted Loop Reel) */}
+      <section className="relative w-full overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-12 min-h-0 md:min-h-[540px] lg:min-h-[620px]">
           
           {/* Left: Edge-to-Edge Seamless Atelier Kitchen Film (Muted, Auto-Loop, Zero Controls) */}
-          <div className="md:col-span-5 lg:col-span-5 relative h-[460px] sm:h-[540px] md:h-full overflow-hidden bg-[#C1BFB3]">
+          <div className="md:col-span-5 lg:col-span-5 relative h-[460px] sm:h-[540px] md:h-full overflow-hidden bg-[#B5B1AB]">
             <video
               src="/assets/hero/tkc_craft_reel.mp4"
               autoPlay
@@ -233,7 +232,7 @@ export default function HomePage() {
               aria-hidden="true"
               className="w-full h-full object-cover object-center pointer-events-none select-none"
             />
-            <div className="hidden md:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#C8B9AA]/35 to-transparent pointer-events-none" />
+            <div className="hidden md:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#B5B1AB]/45 to-transparent pointer-events-none" />
           </div>
 
           {/* Right: Craft Statement */}
@@ -253,6 +252,7 @@ export default function HomePage() {
 
         </div>
       </section>
+      </div>
 
       {/* ========================================================
           5. BESTSELLERS SHOWCASE SECTION (Clean Editorial Cards)
@@ -310,7 +310,7 @@ export default function HomePage() {
           <div className="pt-2">
             <Link
               href="/founders-note"
-              className="btn-miam-rect min-h-[44px] inline-flex items-center"
+              className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-[#EFEAE0] !border-[#444444]/20 min-h-[44px] inline-flex items-center"
             >
               READ MORE HERE
             </Link>

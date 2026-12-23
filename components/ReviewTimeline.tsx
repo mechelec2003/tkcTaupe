@@ -160,25 +160,25 @@ export const ReviewTimeline: React.FC = () => {
 
         {/* Mobile View (< md): Elevated Single-Card Interactive Carousel */}
         <div className="md:hidden">
-          <div className="review-bubble p-5 sm:p-6 border-2 border-[#C1BFB3] shadow-xl relative bg-[#D1C7B8] rounded-xl transition-all duration-300">
-            {/* 5 Hazelnut Stars */}
-            <div className="flex items-center gap-1 mb-3.5">
+          <div className="review-bubble p-6 border border-[#D1C7B8] shadow-[0_14px_34px_-12px_rgba(33,28,23,0.15)] relative bg-[#FAF8F5] rounded-xl transition-all duration-300">
+            {/* 5 Warm Taupe Stars */}
+            <div className="flex items-center gap-1 mb-4">
               {[...Array(activeReview.rating)].map((_, i) => (
-                <svg key={i} className="w-4 h-4 fill-[#C8B9AA] stroke-[#C8B9AA]" viewBox="0 0 24 24">
+                <svg key={i} className="w-4 h-4 fill-[#A8947D] stroke-[#A8947D]" viewBox="0 0 24 24">
                   <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
                 </svg>
               ))}
             </div>
 
             {/* Upright Roman Serif Quote (Pure classical Garamond, zero italics) */}
-            <p className="font-['Cormorant_Garamond',serif] text-base sm:text-lg text-[#444444] leading-relaxed mb-5 font-normal">
+            <p className="font-['Cormorant_Garamond',serif] text-[17px] sm:text-lg text-[#444444] leading-relaxed mb-5 font-normal">
               {activeReview.quote}
             </p>
 
             {/* Author Info */}
-            <div className="flex items-center gap-3 pt-3 border-t border-[#444444]/10">
-              <div className="w-9 h-9 rounded-full bg-[#C1BFB3] text-[#444444] border-2 border-white shadow-xs ring-1 ring-[#444444]/20 flex items-center justify-center shrink-0">
-                <svg className="w-4 h-4 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <div className="flex items-center gap-3 pt-4 border-t border-[#D1C7B8]/70">
+              <div className="w-9 h-9 rounded-full bg-[#EFEAE0] text-[#444444] border border-[#D1C7B8] flex items-center justify-center shrink-0">
+                <svg className="w-4 h-4 stroke-[#525252] fill-none" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
                   <circle cx="12" cy="7" r="4" />
                 </svg>
@@ -198,7 +198,7 @@ export const ReviewTimeline: React.FC = () => {
           <div className="flex items-center justify-between mt-5 px-2">
             <button
               onClick={handlePrev}
-              className="w-11 h-11 rounded-full bg-[#D1C7B8]/95 border border-[#444444]/15 text-[#444444] hover:bg-[#D1C7B8] cursor-pointer flex items-center justify-center shadow-xs focus:outline-none focus:ring-2 focus:ring-[#C1BFB3]"
+              className="w-11 h-11 rounded-full bg-[#FAF8F5]/95 border border-[#D1C7B8] text-[#444444] hover:bg-[#FAF8F5] cursor-pointer flex items-center justify-center shadow-xs focus:outline-none focus:ring-2 focus:ring-[#FAF8F5]"
               aria-label="Previous review"
             >
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -216,7 +216,7 @@ export const ReviewTimeline: React.FC = () => {
                 >
                   <span
                     className={`h-2 rounded-full transition-all duration-300 block ${
-                      activeIndex === i ? 'w-7 bg-[#C1BFB3]' : 'w-2 bg-[#211C17]/25'
+                      activeIndex === i ? 'w-7 bg-[#FAF8F5]' : 'w-2 bg-[#444444]/25'
                     }`}
                   />
                 </button>
@@ -225,7 +225,7 @@ export const ReviewTimeline: React.FC = () => {
 
             <button
               onClick={handleNext}
-              className="w-11 h-11 rounded-full bg-[#D1C7B8]/95 border border-[#444444]/15 text-[#444444] hover:bg-[#D1C7B8] cursor-pointer flex items-center justify-center shadow-xs focus:outline-none focus:ring-2 focus:ring-[#C1BFB3]"
+              className="w-11 h-11 rounded-full bg-[#FAF8F5]/95 border border-[#D1C7B8] text-[#444444] hover:bg-[#FAF8F5] cursor-pointer flex items-center justify-center shadow-xs focus:outline-none focus:ring-2 focus:ring-[#FAF8F5]"
               aria-label="Next review"
             >
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -272,7 +272,7 @@ export const ReviewTimeline: React.FC = () => {
                     <div
                       className={`rounded-full flex items-center justify-center transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                         isActive
-                          ? 'w-9 h-9 bg-[#D1C7B8] text-[#444444] border border-[#444444]/30 ring-4 ring-[#C1BFB3]/45 shadow-md scale-110 text-xs font-bold'
+                          ? 'w-9 h-9 bg-[#FAF8F5] text-[#444444] border border-[#444444]/25 ring-4 ring-[#FAF8F5]/35 shadow-md scale-110 text-xs font-bold'
                           : 'w-6 h-6 bg-[#D1C7B8] text-[#444444]/60 border border-[#444444]/25 group-hover:border-[#444444] group-hover:text-[#444444] group-hover:scale-105 text-[10px] shadow-xs'
                       }`}
                     >
@@ -313,22 +313,22 @@ export const ReviewTimeline: React.FC = () => {
                       handleSelectReview(idx, true);
                     }
                   }}
-                  className={`review-bubble p-6 sm:p-7.5 cursor-pointer transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] select-none focus:outline-none focus:ring-2 focus:ring-[#C1BFB3] rounded-xl ${
+                  className={`review-bubble p-6 sm:p-7.5 cursor-pointer transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] select-none focus:outline-none focus:ring-2 focus:ring-[#FAF8F5] rounded-xl ${
                     isActive
-                      ? 'active-bubble bg-[#D1C7B8] border-2 border-[#C1BFB3] scale-[1.035] translate-x-2 sm:translate-x-3.5 opacity-100 shadow-[0_20px_45px_-10px_rgba(33,28,23,0.16)] z-20'
-                      : 'bg-[#D1C7B8]/85 border border-[#C1BFB3]/30 scale-[0.98] translate-x-0 opacity-65 hover:opacity-90 hover:scale-[0.99] shadow-xs z-0'
+                      ? 'active-bubble bg-[#FAF8F5] border-2 border-[#D1C7B8] scale-[1.035] translate-x-2 sm:translate-x-3.5 opacity-100 shadow-[0_20px_45px_-10px_rgba(33,28,23,0.16)] z-20'
+                      : 'bg-[#FAF8F5]/80 border border-[#D1C7B8]/50 scale-[0.98] translate-x-0 opacity-70 hover:opacity-95 hover:scale-[0.99] shadow-xs z-0'
                   }`}
                   aria-label={`Review by ${review.author}`}
                 >
-                  {/* Top row: 5 Stars */}
+                  {/* Top row: 5 Warm Taupe Stars */}
                   <div className="flex items-center gap-1 mb-3.5">
                     {[...Array(review.rating)].map((_, i) => (
                       <svg
                         key={i}
                         className={`w-4 h-4 transition-all duration-300 ${
                           isActive
-                            ? 'fill-[#C8B9AA] stroke-[#C8B9AA] scale-105'
-                            : 'fill-[#C8B9AA]/70 stroke-[#C8B9AA]/70'
+                            ? 'fill-[#A8947D] stroke-[#A8947D] scale-105'
+                            : 'fill-[#A8947D]/65 stroke-[#A8947D]/65'
                         }`}
                         viewBox="0 0 24 24"
                       >
@@ -349,18 +349,18 @@ export const ReviewTimeline: React.FC = () => {
                   </p>
 
                   {/* Author Info */}
-                  <div className="flex items-center gap-3 pt-3 border-t border-[#444444]/10">
+                  <div className="flex items-center gap-3 pt-3.5 border-t border-[#D1C7B8]/70">
                     <div
                       className={`w-9 h-9 rounded-full flex items-center justify-center transition-all duration-300 shrink-0 ${
                         isActive
-                          ? 'bg-[#C1BFB3] text-[#444444] border-2 border-white shadow-sm ring-2 ring-[#444444]/20 scale-105'
-                          : 'bg-[#C8B9AA]/30 border border-[#444444]/20 text-[#444444]'
+                          ? 'bg-[#EFEAE0] text-[#444444] border border-[#D1C7B8] shadow-xs scale-105'
+                          : 'bg-[#EFEAE0]/70 border border-[#D1C7B8]/70 text-[#444444]'
                       }`}
                     >
                       <svg
-                        className="w-4 h-4 stroke-[#444444] fill-none transition-colors duration-300"
+                        className="w-4 h-4 stroke-[#525252] fill-none transition-colors duration-300"
                         viewBox="0 0 24 24"
-                        strokeWidth="2"
+                        strokeWidth="1.8"
                         strokeLinecap="round"
                         strokeLinejoin="round"
                       >
@@ -396,7 +396,7 @@ export const ReviewTimeline: React.FC = () => {
                 >
                   <span
                     className={`h-2 rounded-full transition-all duration-400 block ${
-                      activeIndex === i ? 'w-8 bg-[#C1BFB3] shadow-xs' : 'w-2 bg-[#211C17]/25 hover:bg-[#211C17]/40'
+                      activeIndex === i ? 'w-8 bg-[#FAF8F5] shadow-xs' : 'w-2 bg-[#444444]/25 hover:bg-[#444444]/40'
                     }`}
                   />
                 </button>

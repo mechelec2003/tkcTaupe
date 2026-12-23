@@ -276,12 +276,12 @@
     height: 0;
     border-top: 9px solid transparent;
     border-bottom: 9px solid transparent;
-    border-right: 11px solid #D1C7B8;
+    border-right: 11px solid #FAF8F5;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     z-index: 10;
   }
   .review-bubble.active-bubble::before {
-    border-right-color: #D1C7B8;
+    border-right-color: #FAF8F5;
     left: -12px;
     border-top-width: 10px;
     border-bottom-width: 10px;
@@ -297,7 +297,7 @@
     height: 0;
     border-top: 12px solid transparent;
     border-bottom: 12px solid transparent;
-    border-right: 15px solid #C1BFB3;
+    border-right: 15px solid #D1C7B8;
     z-index: 5;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   }

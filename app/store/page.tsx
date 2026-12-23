@@ -311,7 +311,7 @@ function StoreContent() {
             </p>
             <button
               onClick={() => setActiveCategory('all')}
-              className="btn-miam-rect"
+              className="btn-miam-rose"
             >
               RESET ALL FILTERS
             </button>

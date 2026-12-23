@@ -116,7 +116,7 @@ export default function AboutPage() {
             <div className="pt-2">
               <Link
                 href="/store"
-                className="btn-miam-rect min-h-[44px] inline-flex items-center"
+                className="btn-miam-rose min-h-[44px] inline-flex items-center"
               >
                 <span>EXPLORE ATELIER STORE</span>
                 <svg className="w-4 h-4 stroke-current fill-none transition-transform group-hover:translate-x-0.5 ml-1" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

@@ -162,7 +162,7 @@ export default function ContactPage() {
                 href={flagshipAtelier.mapUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="btn-miam-rect text-xs inline-flex items-center justify-center min-h-[44px] w-full sm:w-auto px-8"
+                className="btn-miam-rose text-xs inline-flex items-center justify-center min-h-[44px] w-full sm:w-auto px-8"
               >
                 VIEW ON GOOGLE MAPS
               </a>

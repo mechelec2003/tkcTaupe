@@ -28,7 +28,7 @@ export default function GlobalError({
       <div className="flex items-center gap-4">
         <button
           onClick={() => reset()}
-          className="btn-miam-rect hover:scale-105"
+          className="btn-miam-rose hover:scale-105"
         >
           TRY AGAIN
         </button>

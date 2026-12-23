@@ -146,7 +146,7 @@ export const CartDrawer: React.FC = () => {
                 <div className="pt-4">
                   <button
                     onClick={handleResetAndClose}
-                    className="btn-miam-rect w-full py-3 text-xs"
+                    className="btn-miam-rose w-full py-3 text-xs"
                   >
                     CONTINUE EXPLORING ATELIER
                   </button>
@@ -262,7 +262,7 @@ export const CartDrawer: React.FC = () => {
                 </p>
                 <button
                   onClick={() => setIsCartOpen(false)}
-                  className="btn-miam-rect text-xs mt-3 cursor-pointer min-h-[44px]"
+                  className="btn-miam-rose text-xs mt-3 cursor-pointer min-h-[44px]"
                 >
                   START EXPLORING
                 </button>

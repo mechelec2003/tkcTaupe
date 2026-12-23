@@ -65,7 +65,7 @@ export default function FoundersNotePage() {
         <div className="pt-8 text-center">
           <Link
             href="/store"
-            className="btn-miam-rect min-h-[44px] inline-flex items-center"
+            className="btn-miam-rose min-h-[44px] inline-flex items-center"
           >
             EXPLORE OUR CREATIONS
           </Link>

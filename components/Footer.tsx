@@ -269,7 +269,7 @@ export const Footer: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setActivePolicy(null)}
-                className="btn-miam-rect text-xs px-6 py-2"
+                className="btn-miam-rose text-xs px-6 py-2"
               >
                 CLOSE
               </button>
