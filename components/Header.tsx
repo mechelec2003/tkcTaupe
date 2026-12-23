@@ -11,13 +11,13 @@ export const Header: React.FC = () => {
   const router = useRouter();
   const pathname = usePathname();
 
-  // Sherwin Williams Tony Taupe (#BBAA9A) & Mindful Gray (#B8B6A9) with Deep Roast Ink (#211C17)
-  const navBg = 'bg-[#BBAA9A]';
-  const dropdownHover = 'hover:bg-[#B8B6A9]/35';
+  // Sherwin Williams Tony Taupe (#C8B9AA) & Mindful Gray (#C1BFB3) with Deep Roast Ink (#211C17)
+  const navBg = 'bg-[#C8B9AA]';
+  const dropdownHover = 'hover:bg-[#C1BFB3]/35';
   const searchStroke = 'stroke-[#6E5F51]';
-  const searchTagBg = 'bg-[#B8B6A9]/35';
-  const searchTagBorder = 'border-[#211C17]/20';
-  const searchResultHighlight = 'hover:border-[#BBAA9A] focus:ring-[#BBAA9A]';
+  const searchTagBg = 'bg-[#C1BFB3]/35';
+  const searchTagBorder = 'border-[#444444]/20';
+  const searchResultHighlight = 'hover:border-[#C8B9AA] focus:ring-[#C8B9AA]';
 
   const [storeOpen, setStoreOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -55,8 +55,8 @@ export const Header: React.FC = () => {
   return (
     <>
       <header className="w-full sticky top-0 z-40 shadow-xs">
-        {/* Main Navigation Bar (Tony Taupe #BBAA9A · Deep Roast Ink #211C17) */}
-        <nav className={`${navBg} text-[#211C17] px-2.5 sm:px-6 lg:px-10 py-3.5 sm:py-5 border-b border-[#211C17]/15 relative z-50`}>
+        {/* Main Navigation Bar (Tony Taupe #C8B9AA · Dark Gray Ink #444444) */}
+        <nav className={`${navBg} text-[#444444] px-2.5 sm:px-6 lg:px-10 py-6 sm:py-7 lg:py-8 border-b border-[#444444]/15 relative z-50`}>
           <div className="w-full flex items-center justify-between gap-1.5 sm:gap-4">
             
             {/* Mobile Menu & Search Buttons (< lg) */}
@@ -64,22 +64,22 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="w-11 h-11 flex flex-col items-center justify-center gap-[5px] text-[#211C17] hover:bg-[#211C17]/10 active:scale-95 transition-all duration-200 cursor-pointer border-0 outline-none focus-visible:ring-2 focus-visible:ring-[#211C17] select-none group rounded-xs"
+                className="w-11 h-11 flex flex-col items-center justify-center gap-[5px] text-[#444444] hover:bg-[#211C17]/10 active:scale-95 transition-all duration-200 cursor-pointer border-0 outline-none focus-visible:ring-2 focus-visible:ring-[#444444] select-none group rounded-xs"
                 aria-label={mobileMenuOpen ? 'Close Menu' : 'Open Menu'}
                 aria-expanded={mobileMenuOpen}
               >
                 <span
-                  className={`block h-[2px] bg-[#211C17] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
+                  className={`block h-[2px] bg-[#444444] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
                     mobileMenuOpen ? 'w-6 rotate-45 translate-y-[7px]' : 'w-6'
                   }`}
                 />
                 <span
-                  className={`block h-[2px] bg-[#211C17] rounded-full transition-all duration-200 ease-out origin-center ${
+                  className={`block h-[2px] bg-[#444444] rounded-full transition-all duration-200 ease-out origin-center ${
                     mobileMenuOpen ? 'w-6 opacity-0 scale-x-0' : 'w-5 group-hover:w-6 opacity-100'
                   }`}
                 />
                 <span
-                  className={`block h-[2px] bg-[#211C17] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
+                  className={`block h-[2px] bg-[#444444] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
                     mobileMenuOpen ? 'w-6 -rotate-45 -translate-y-[7px]' : 'w-4 group-hover:w-6'
                   }`}
                 />
@@ -88,10 +88,10 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
-                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#211C17] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#211C17]"
+                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#444444] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#444444]"
                 aria-label="Search pastries and cakes"
               >
-                <svg className="w-5 h-5 fill-none" stroke="#211C17" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <svg className="w-5 h-5 fill-none" stroke="#444444" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="11" cy="11" r="8" />
                   <path d="m21 21-4.3-4.3" />
                 </svg>
@@ -99,7 +99,7 @@ export const Header: React.FC = () => {
             </div>
 
             {/* Desktop Left Navigation Links */}
-            <div className="hidden lg:flex items-center flex-1 justify-start gap-2.5 xl:gap-4 2xl:gap-5 text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] tracking-[0.10em] xl:tracking-[0.14em] uppercase font-['Cormorant_Garamond',serif] font-bold min-w-0 text-[#211C17]">
+            <div className="hidden lg:flex items-center flex-1 justify-start gap-2.5 xl:gap-4 2xl:gap-5 text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] tracking-[0.10em] xl:tracking-[0.14em] uppercase font-['Cormorant_Garamond',serif] font-bold min-w-0 text-[#444444]">
               {/* Store Dropdown */}
               <div
                 className="relative shrink-0"
@@ -110,8 +110,8 @@ export const Header: React.FC = () => {
                 <div className="flex items-center gap-0.5 whitespace-nowrap">
                   <Link
                     href="/store"
-                    className={`py-2 px-1 transition-all text-[#211C17] hover:opacity-75 ${
-                      pathname === '/store' ? 'border-b-2 border-[#211C17]' : ''
+                    className={`py-2 px-1 transition-all text-[#444444] hover:opacity-75 ${
+                      pathname === '/store' ? 'border-b-2 border-[#444444]' : ''
                     }`}
                   >
                     STORE
@@ -120,11 +120,11 @@ export const Header: React.FC = () => {
                     type="button"
                     onClick={() => setStoreOpen(!storeOpen)}
                     onFocus={() => setStoreOpen(true)}
-                    className="p-0.5 text-[#211C17] hover:opacity-75 cursor-pointer focus:outline-none"
+                    className="p-0.5 text-[#444444] hover:opacity-75 cursor-pointer focus:outline-none"
                     aria-expanded={storeOpen}
                     aria-label="Toggle Store Submenu"
                   >
-                    <svg className={`w-3.5 h-3.5 fill-none transition-transform duration-200 ${storeOpen ? 'rotate-180' : ''}`} stroke="#211C17" viewBox="0 0 24 24" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
+                    <svg className={`w-3.5 h-3.5 fill-none transition-transform duration-200 ${storeOpen ? 'rotate-180' : ''}`} stroke="#444444" viewBox="0 0 24 24" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
                       <path d="m6 9 6 6 6-6" />
                     </svg>
                   </button>
@@ -135,10 +135,10 @@ export const Header: React.FC = () => {
                     className="absolute left-0 top-full pt-2 w-64 z-50 whitespace-normal animate-in fade-in slide-in-from-top-1 duration-150"
                     onFocus={() => setStoreOpen(true)}
                   >
-                    <div className="bg-[#F8F6F0] border border-[#211C17]/20 shadow-2xl py-2 px-1.5 text-[#211C17] text-xs font-semibold tracking-[0.11em] uppercase rounded-xs">
+                    <div className="bg-[#D1C7B8] border border-[#444444]/20 shadow-2xl py-2 px-1.5 text-[#444444] text-xs font-semibold tracking-[0.11em] uppercase rounded-xs">
                       <Link
                         href="/store?category=Festive"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors text-[#211C17] font-bold`}
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors text-[#444444] font-bold`}
                       >
                         Christmas &amp; New Year
                       </Link>
@@ -156,7 +156,7 @@ export const Header: React.FC = () => {
                       </Link>
                       <Link
                         href="/custom-cakes"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors font-bold text-[#211C17]`}
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors font-bold text-[#444444]`}
                       >
                         Customized Cakes Studio
                       </Link>
@@ -196,10 +196,10 @@ export const Header: React.FC = () => {
                       >
                         Cold Coffee &amp; Frappes
                       </Link>
-                      <div className="my-1 border-t border-[#211C17]/10"></div>
+                      <div className="my-1 border-t border-[#444444]/10"></div>
                       <Link
                         href="/store"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors font-bold text-[#211C17]`}
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors font-bold text-[#444444]`}
                       >
                         Shop All Delights →
                       </Link>
@@ -210,8 +210,8 @@ export const Header: React.FC = () => {
 
               <Link
                 href="/custom-cakes"
-                className={`py-2 px-1 transition-all text-[#211C17] hover:opacity-75 shrink-0 whitespace-nowrap ${
-                  pathname === '/custom-cakes' ? 'border-b-2 border-[#211C17]' : ''
+                className={`py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 whitespace-nowrap ${
+                  pathname === '/custom-cakes' ? 'border-b-2 border-[#444444]' : ''
                 }`}
               >
                 CUSTOM CAKES
@@ -219,8 +219,8 @@ export const Header: React.FC = () => {
 
               <Link
                 href="/about"
-                className={`py-2 px-1 transition-all text-[#211C17] hover:opacity-75 shrink-0 whitespace-nowrap ${
-                  pathname === '/about' ? 'border-b-2 border-[#211C17]' : ''
+                className={`py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 whitespace-nowrap ${
+                  pathname === '/about' ? 'border-b-2 border-[#444444]' : ''
                 }`}
               >
                 ABOUT US
@@ -231,24 +231,24 @@ export const Header: React.FC = () => {
             <div className="shrink-0 text-center px-0.5 sm:px-2">
               <Link
                 href="/"
-                className="group inline-block px-2 py-1 min-[360px]:px-2.5 min-[360px]:py-1.5 sm:px-4 sm:py-1.5 text-center transition-opacity hover:opacity-90 shrink-0 max-w-full"
+                className="group inline-block px-1.5 py-1 min-[360px]:px-2 min-[360px]:py-1.5 sm:px-4 sm:py-1.5 text-center transition-opacity hover:opacity-90 shrink-0 max-w-full"
               >
-                <div className="text-[12px] min-[360px]:text-[13.5px] min-[400px]:text-[15px] sm:text-lg lg:text-[20px] xl:text-[22px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.08em] min-[360px]:tracking-[0.11em] min-[400px]:tracking-[0.14em] sm:tracking-[0.20em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
+                <div className="text-[15px] min-[360px]:text-[17px] min-[400px]:text-[19px] sm:text-2xl lg:text-[26px] xl:text-[30px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.04em] min-[360px]:tracking-[0.06em] min-[400px]:tracking-[0.08em] sm:tracking-[0.16em] lg:tracking-[0.18em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
                   THE KREME CAKERY
                 </div>
-                <div className="h-[1px] w-4/5 mx-auto my-0.5 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
-                <div className="text-[7px] min-[360px]:text-[8px] min-[400px]:text-[8.5px] sm:text-[10px] tracking-[0.04em] min-[360px]:tracking-[0.06em] min-[400px]:tracking-[0.10em] sm:tracking-[0.20em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
+                <div className="h-[1px] w-4/5 mx-auto my-0.5 sm:my-1 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
+                <div className="text-[8px] min-[360px]:text-[9px] min-[400px]:text-[9.5px] sm:text-[11px] lg:text-xs tracking-[0.03em] min-[360px]:tracking-[0.05em] min-[400px]:tracking-[0.08em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
                   Cakes, Pastries &amp; Desserts · Delhi NCR
                 </div>
               </Link>
             </div>
 
             {/* Desktop Right Navigation */}
-            <div className="flex items-center flex-1 justify-end gap-1.5 sm:gap-3 xl:gap-4 text-[#211C17] text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] font-['Cormorant_Garamond',serif] tracking-[0.10em] xl:tracking-[0.14em] font-bold whitespace-nowrap">
+            <div className="flex items-center flex-1 justify-end gap-1.5 sm:gap-3 xl:gap-4 text-[#444444] text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] font-['Cormorant_Garamond',serif] tracking-[0.10em] xl:tracking-[0.14em] font-bold whitespace-nowrap">
               <Link
                 href="/founders-note"
-                className={`hidden xl:inline-block py-2 px-1 transition-all text-[#211C17] hover:opacity-75 shrink-0 uppercase ${
-                  pathname === '/founders-note' ? 'border-b-2 border-[#211C17]' : ''
+                className={`hidden xl:inline-block py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 uppercase ${
+                  pathname === '/founders-note' ? 'border-b-2 border-[#444444]' : ''
                 }`}
               >
                 FOUNDERS NOTE
@@ -256,8 +256,8 @@ export const Header: React.FC = () => {
 
               <Link
                 href="/contact"
-                className={`hidden lg:inline-block py-2 px-1 transition-all text-[#211C17] hover:opacity-75 shrink-0 uppercase ${
-                  pathname === '/contact' ? 'border-b-2 border-[#211C17]' : ''
+                className={`hidden lg:inline-block py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 uppercase ${
+                  pathname === '/contact' ? 'border-b-2 border-[#444444]' : ''
                 }`}
               >
                 CONTACT US
@@ -266,10 +266,10 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
-                className="hidden lg:flex w-11 h-11 items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#211C17] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#211C17] shrink-0"
+                className="hidden lg:flex w-11 h-11 items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#444444] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#444444] shrink-0"
                 aria-label="Search pastries and cakes"
               >
-                <svg className="w-5 h-5 fill-none" stroke="#211C17" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                <svg className="w-5 h-5 fill-none" stroke="#444444" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="11" cy="11" r="8" />
                   <path d="m21 21-4.3-4.3" />
                 </svg>
@@ -278,16 +278,16 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setIsCartOpen(true)}
-                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#211C17] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-[#211C17] shrink-0"
+                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#444444] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-[#444444] shrink-0"
                 aria-label={`View Atelier Bag, ${totalCount} items`}
               >
-                <svg className="w-5 h-5 fill-none" stroke="#211C17" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                <svg className="w-5 h-5 fill-none" stroke="#444444" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
                   <path d="M3 6h18" />
                   <path d="M16 10a4 4 0 0 1-8 0" />
                 </svg>
                 {totalCount > 0 && (
-                  <span className="absolute top-1.5 right-1.5 bg-[#211C17] text-[#FAF8F5] font-bold text-[10px] w-4.5 h-4.5 rounded-full flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif]">
+                  <span className="absolute top-1.5 right-1.5 bg-[#444444] text-[#FAF8F5] font-bold text-[10px] w-4.5 h-4.5 rounded-full flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif]">
                     {totalCount}
                   </span>
                 )}
@@ -301,11 +301,11 @@ export const Header: React.FC = () => {
         <div
           className={`lg:hidden absolute top-full left-0 right-0 w-full z-50 overflow-hidden transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] ${
             mobileMenuOpen
-              ? 'max-h-[760px] opacity-100 border-b border-[#211C17]/20 shadow-2xl'
+              ? 'max-h-[760px] opacity-100 border-b border-[#444444]/20 shadow-2xl'
               : 'max-h-0 opacity-0 border-b-0 shadow-none pointer-events-none'
           }`}
         >
-          <div className={`${navBg} text-[#211C17] px-5 sm:px-6 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] font-['Cormorant_Garamond',serif] tracking-[0.16em] uppercase text-sm space-y-1`}>
+          <div className={`${navBg} text-[#444444] px-5 sm:px-6 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] font-['Cormorant_Garamond',serif] tracking-[0.16em] uppercase text-sm space-y-1`}>
             {[
               { href: '/store', label: 'Store' },
               { href: '/about', label: 'About Us' },
@@ -316,7 +316,7 @@ export const Header: React.FC = () => {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`group py-3 min-h-[48px] flex items-center justify-between border-b border-[#211C17]/12 last:border-b-0 transition-all duration-300 ease-out hover:opacity-75 hover:translate-x-1.5 ${
+                className={`group py-3 min-h-[48px] flex items-center justify-between border-b border-[#444444]/12 last:border-b-0 transition-all duration-300 ease-out hover:opacity-75 hover:translate-x-1.5 ${
                   mobileMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-3 opacity-0'
                 }`}
                 style={{
@@ -341,8 +341,8 @@ export const Header: React.FC = () => {
         {/* Live Search Modal */}
         {searchOpen && (
           <div className="fixed inset-0 bg-black/50 backdrop-blur-xs z-50 flex items-start justify-center pt-16 sm:pt-20 px-3.5 sm:px-4">
-            <div className="bg-[#F8F6F0] w-full max-w-xl rounded-xl shadow-2xl overflow-hidden border border-[#211C17]/20 animate-in fade-in zoom-in-95 duration-200">
-              <div className="p-3.5 sm:p-4 border-b border-[#211C17]/10 flex items-center gap-3 bg-[#F8F6F0]">
+            <div className="bg-[#D1C7B8] w-full max-w-xl rounded-xl shadow-2xl overflow-hidden border border-[#444444]/20 animate-in fade-in zoom-in-95 duration-200">
+              <div className="p-3.5 sm:p-4 border-b border-[#444444]/10 flex items-center gap-3 bg-[#D1C7B8]">
                 <svg className={`w-5 h-5 ${searchStroke} fill-none shrink-0`} viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="11" cy="11" r="8" />
                   <path d="m21 21-4.3-4.3" />
@@ -353,12 +353,12 @@ export const Header: React.FC = () => {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Search cakes, pastries, hampers, ingredients..."
-                  className="w-full bg-transparent outline-none text-[#211C17] text-base placeholder:text-[#5C5245]/75"
+                  className="w-full bg-transparent outline-none text-[#444444] text-base placeholder:text-[#5C5245]/75"
                 />
                 <button
                   type="button"
                   onClick={() => setSearchOpen(false)}
-                  className="w-11 h-11 flex items-center justify-center text-[#5C5245] hover:text-[#211C17] rounded-xs cursor-pointer focus:outline-none focus:ring-1 focus:ring-[#211C17] shrink-0"
+                  className="w-11 h-11 flex items-center justify-center text-[#5C5245] hover:text-[#444444] rounded-xs cursor-pointer focus:outline-none focus:ring-1 focus:ring-[#444444] shrink-0"
                   aria-label="Close search"
                 >
                   <svg className="w-5 h-5 stroke-[#5C5245] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -370,7 +370,7 @@ export const Header: React.FC = () => {
               <div className="p-4 max-h-80 overflow-y-auto">
                 {searchQuery.trim() === '' ? (
                   <div className="text-center py-6 text-sm text-[#5C5245]">
-                    <p className="font-['Cormorant_Garamond',serif] text-base font-semibold text-[#211C17]">
+                    <p className="font-['Cormorant_Garamond',serif] text-base font-semibold text-[#444444]">
                       Popular Searches
                     </p>
                     <div className="flex flex-wrap justify-center gap-2 mt-3">
@@ -379,7 +379,7 @@ export const Header: React.FC = () => {
                           key={term}
                           type="button"
                           onClick={() => setSearchQuery(term)}
-                          className={`px-3.5 py-2 min-h-[40px] ${searchTagBg} border ${searchTagBorder} rounded-full text-xs text-[#211C17] hover:border-[#211C17] transition-colors cursor-pointer inline-flex items-center`}
+                          className={`px-3.5 py-2 min-h-[40px] ${searchTagBg} border ${searchTagBorder} rounded-full text-xs text-[#444444] hover:border-[#444444] transition-colors cursor-pointer inline-flex items-center`}
                         >
                           {term}
                         </button>
@@ -396,20 +396,20 @@ export const Header: React.FC = () => {
                           router.push(`/product/${item.id}`);
                           setSearchOpen(false);
                         }}
-                        className={`w-full text-left flex items-center gap-3 p-3 min-h-[52px] rounded-lg hover:bg-white transition-colors cursor-pointer border border-transparent ${searchResultHighlight}`}
+                        className={`w-full text-left flex items-center gap-3 p-3 min-h-[52px] rounded-lg hover:bg-[#D1C7B8] transition-colors cursor-pointer border border-transparent ${searchResultHighlight}`}
                       >
                         <img
                           src={item.image}
                           alt={item.name}
-                          className="w-12 h-12 rounded-md object-cover border border-[#211C17]/10 shrink-0"
+                          className="w-12 h-12 rounded-md object-cover border border-[#444444]/10 shrink-0"
                         />
                         <div className="flex-1 min-w-0">
-                          <div className="font-['Cormorant_Garamond',serif] font-bold text-sm text-[#211C17] truncate">
+                          <div className="font-['Cormorant_Garamond',serif] font-bold text-sm text-[#444444] truncate">
                             {item.name}
                           </div>
                           <div className="text-xs text-[#5C5245]">{item.category} · {item.weight}</div>
                         </div>
-                        <div className="font-bold text-sm text-[#211C17] font-['Plus_Jakarta_Sans',sans-serif]">
+                        <div className="font-bold text-sm text-[#444444] font-['Plus_Jakarta_Sans',sans-serif]">
                           ₹{item.price}
                         </div>
                       </button>

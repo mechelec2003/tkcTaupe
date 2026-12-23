@@ -13,7 +13,7 @@ const POLICIES: Record<string, PolicyInfo> = {
   privacy: {
     title: 'Privacy & Data Protection',
     icon: (
-      <svg className="w-6 h-6 stroke-[#211C17] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg className="w-6 h-6 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
         <polyline points="14 2 14 8 20 8" />
         <line x1="16" y1="13" x2="8" y2="13" />
@@ -30,7 +30,7 @@ const POLICIES: Record<string, PolicyInfo> = {
   shipping: {
     title: 'Express 2-Hour Chilled Dispatch',
     icon: (
-      <svg className="w-6 h-6 stroke-[#211C17] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg className="w-6 h-6 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="1" y="3" width="15" height="13" />
         <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
         <circle cx="5.5" cy="18.5" r="2.5" />
@@ -60,7 +60,7 @@ const POLICIES: Record<string, PolicyInfo> = {
   refund: {
     title: 'Refund & Milestone Guarantee',
     icon: (
-      <svg className="w-6 h-6 stroke-[#211C17] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <svg className="w-6 h-6 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
         <polyline points="22 4 12 14.01 9 11.01" />
       </svg>
@@ -77,7 +77,7 @@ export const Footer: React.FC = () => {
   const [activePolicy, setActivePolicy] = useState<string | null>(null);
 
   return (
-    <footer className="bg-[#BBAA9A] text-[#211C17] pt-12 sm:pt-16 pb-10">
+    <footer className="bg-[#C8B9AA] text-[#444444] pt-12 sm:pt-16 pb-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-10">
         
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 pb-10 sm:pb-12">
@@ -88,48 +88,48 @@ export const Footer: React.FC = () => {
               href="/"
               className="group inline-block py-1 text-center mb-4 sm:mb-5 transition-opacity hover:opacity-90 max-w-full"
             >
-              <div className="text-lg sm:text-2xl font-['Cormorant_Garamond',serif] font-bold tracking-[0.18em] sm:tracking-[0.22em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
+              <div className="text-2xl sm:text-3xl lg:text-[34px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.14em] sm:tracking-[0.18em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
                 THE KREME CAKERY
               </div>
-              <div className="h-[1px] w-4/5 mx-auto my-1 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
-              <div className="text-[10px] sm:text-xs tracking-[0.14em] sm:tracking-[0.20em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
+              <div className="h-[1px] w-4/5 mx-auto my-1 sm:my-1.5 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
+              <div className="text-[11px] sm:text-xs lg:text-[13px] tracking-[0.12em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
                 Cakes, Pastries &amp; Desserts · Delhi NCR
               </div>
             </Link>
 
-            <p className="text-xs sm:text-sm text-[#211C17]/85 leading-relaxed max-w-sm font-['EB_Garamond',serif] font-normal italic">
+            <p className="text-xs sm:text-sm text-[#444444]/85 leading-relaxed max-w-sm font-['EB_Garamond',serif] font-normal italic">
               "Crafting modern French patisserie rooted in technique, seasonal harvests, and pure vegetarian integrity for all your milestone celebrations."
             </p>
           </div>
 
           {/* Quick Links */}
           <div className="md:col-span-3">
-            <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#211C17] mb-2.5 sm:mb-3">
+            <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#444444] mb-2.5 sm:mb-3">
               QUICK LINKS
             </h4>
-            <ul className="space-y-1 text-xs sm:text-sm text-[#211C17]/85 font-['EB_Garamond',serif] font-normal">
+            <ul className="space-y-1 text-xs sm:text-sm text-[#444444]/85 font-['EB_Garamond',serif] font-normal">
               <li>
-                <Link href="/about" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/about" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   About Us & Atelier Story
                 </Link>
               </li>
               <li>
-                <Link href="/store" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/store" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Online Patisserie Store
                 </Link>
               </li>
               <li>
-                <Link href="/custom-cakes" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/custom-cakes" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Customized Cakes &amp; Tiers
                 </Link>
               </li>
               <li>
-                <Link href="/store?category=Festive" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/store?category=Festive" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Christmas &amp; New Year Menu
                 </Link>
               </li>
               <li>
-                <Link href="/store?category=Cakes" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/store?category=Cakes" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Signature Celebration Cakes
                 </Link>
               </li>
@@ -138,22 +138,22 @@ export const Footer: React.FC = () => {
 
           {/* Information */}
           <div className="md:col-span-2">
-            <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#211C17] mb-2.5 sm:mb-3">
+            <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#444444] mb-2.5 sm:mb-3">
               INFORMATION
             </h4>
-            <ul className="space-y-1 text-xs sm:text-sm text-[#211C17]/85 font-['EB_Garamond',serif] font-normal">
+            <ul className="space-y-1 text-xs sm:text-sm text-[#444444]/85 font-['EB_Garamond',serif] font-normal">
               <li>
-                <Link href="/contact" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/contact" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Contact Us &amp; Atelier
                 </Link>
               </li>
               <li>
-                <Link href="/founders-note" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/founders-note" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Founder's Note
                 </Link>
               </li>
               <li>
-                <Link href="/contact#atelier" className="hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/contact#atelier" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   B-234, DLF Super Mart - 1, Phase 4, Gurugram
                 </Link>
               </li>
@@ -162,7 +162,7 @@ export const Footer: React.FC = () => {
                   href="https://instagram.com/thekremecakery"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 text-[#211C17] hover:opacity-80 transition-opacity py-0.5"
+                  className="inline-flex items-center gap-2 text-[#444444] hover:opacity-80 transition-opacity py-0.5"
                   aria-label="Follow The Kreme Cakery on Instagram"
                 >
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -176,15 +176,15 @@ export const Footer: React.FC = () => {
 
           {/* Interactive Policies (Real Modals, eliminating dead AI links) */}
           <div className="md:col-span-3">
-            <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#211C17] mb-2.5 sm:mb-3">
+            <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#444444] mb-2.5 sm:mb-3">
               POLICIES & ASSURANCE
             </h4>
-            <ul className="space-y-1 text-xs sm:text-sm text-[#211C17]/85 font-['EB_Garamond',serif] font-normal">
+            <ul className="space-y-1 text-xs sm:text-sm text-[#444444]/85 font-['EB_Garamond',serif] font-normal">
               <li>
                 <button
                   type="button"
                   onClick={() => setActivePolicy('privacy')}
-                  className="cursor-pointer hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
+                  className="cursor-pointer hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
                 >
                   Privacy Policy & Data Rights
                 </button>
@@ -193,7 +193,7 @@ export const Footer: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setActivePolicy('shipping')}
-                  className="cursor-pointer hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
+                  className="cursor-pointer hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
                 >
                   Shipping & 2-Hour Express Transit
                 </button>
@@ -202,7 +202,7 @@ export const Footer: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setActivePolicy('fssai')}
-                  className="cursor-pointer hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
+                  className="cursor-pointer hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
                 >
                   Pure Vegetarian & FSSAI Standards
                 </button>
@@ -211,7 +211,7 @@ export const Footer: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setActivePolicy('refund')}
-                  className="cursor-pointer hover:text-[#211C17] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
+                  className="cursor-pointer hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block text-left"
                 >
                   Refund & Milestone Celebration Guarantee
                 </button>
@@ -222,7 +222,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Line */}
-        <div className="border-t border-[#211C17]/15 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-[#211C17]/80 font-['Cormorant_Garamond',serif] tracking-wider">
+        <div className="border-t border-[#444444]/15 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-[#444444]/80 font-['Cormorant_Garamond',serif] tracking-wider">
           <div>
             © 2026 The Kreme Cakery Patisserie Atelier. All rights reserved.
           </div>
@@ -236,30 +236,30 @@ export const Footer: React.FC = () => {
       {/* Policy Details Modal */}
       {activePolicy && POLICIES[activePolicy] && (
         <div className="fixed inset-0 bg-black/50 backdrop-blur-xs z-50 flex items-center justify-center p-4">
-          <div className="bg-[#F8F6F0] text-[#211C17] w-full max-w-lg rounded-md border border-[#211C17]/20 shadow-2xl p-6 sm:p-8 animate-in fade-in zoom-in-95 duration-200 relative">
+          <div className="bg-[#D1C7B8] text-[#444444] w-full max-w-lg rounded-md border border-[#444444]/20 shadow-2xl p-6 sm:p-8 animate-in fade-in zoom-in-95 duration-200 relative">
             <button
               onClick={() => setActivePolicy(null)}
-              className="absolute top-3.5 right-3.5 w-11 h-11 flex items-center justify-center text-[#5C5245] hover:text-[#211C17] rounded-xs cursor-pointer focus:outline-none focus:ring-1 focus:ring-[#211C17]"
+              className="absolute top-3.5 right-3.5 w-11 h-11 flex items-center justify-center text-[#5C5245] hover:text-[#444444] rounded-xs cursor-pointer focus:outline-none focus:ring-1 focus:ring-[#444444]"
               aria-label="Close modal"
             >
-              <svg className="w-5 h-5 stroke-[#211C17] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg className="w-5 h-5 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <line x1="18" x2="6" y1="6" y2="18" />
                 <line x1="6" x2="18" y1="6" y2="18" />
               </svg>
             </button>
 
             <div className="flex items-center gap-3 mb-4">
-              <div className="p-2 bg-[#B8B6A9]/30 rounded-xs border border-[#211C17]/15">
+              <div className="p-2 bg-[#C1BFB3]/30 rounded-xs border border-[#444444]/15">
                 {POLICIES[activePolicy].icon}
               </div>
-              <h3 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold uppercase tracking-wider text-[#211C17]">
+              <h3 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold uppercase tracking-wider text-[#444444]">
                 {POLICIES[activePolicy].title}
               </h3>
             </div>
 
             <div className="space-y-3 font-['EB_Garamond',serif] text-sm sm:text-base text-[#5C5245] leading-relaxed mb-6">
               {POLICIES[activePolicy].content.map((p, idx) => (
-                <p key={idx} className="border-l-2 border-[#BBAA9A] pl-3 py-0.5">
+                <p key={idx} className="border-l-2 border-[#C8B9AA] pl-3 py-0.5">
                   {p}
                 </p>
               ))}

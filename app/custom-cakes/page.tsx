@@ -53,7 +53,7 @@ const FAQS = [
 ];
 
 const FOCUS_RING =
-  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#211C17]/50 focus-visible:ring-offset-1';
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#444444]/50 focus-visible:ring-offset-1';
 
 export default function CustomCakesPage() {
   const [selectedStyleId, setSelectedStyleId] = useState<string | null>(null);
@@ -80,25 +80,25 @@ export default function CustomCakesPage() {
   };
 
   return (
-    <div className="bg-[#F8F6F0] text-[#211C17] min-h-screen lining-nums [font-feature-settings:'lnum'_1]">
+    <div className="bg-[#D1C7B8] text-[#444444] min-h-screen lining-nums [font-feature-settings:'lnum'_1]">
       {/* ========================================================
           1. CLEAN SPLIT HERO
           ======================================================== */}
-      <section className="bg-[#BBAA9A] border-b border-[#211C17]/15">
+      <section className="bg-[#C8B9AA] border-b border-[#444444]/15">
         <div className="grid grid-cols-1 lg:grid-cols-12 min-h-0 lg:min-h-[440px]">
           <div className="lg:col-span-6 flex flex-col justify-center items-center lg:items-start text-center lg:text-left p-6 py-10 sm:p-12 lg:p-16 space-y-4 sm:space-y-5">
-            <div className="inline-flex items-center gap-2 border border-[#211C17]/20 bg-[#FAF8F5] px-3.5 py-1.5 rounded-full">
+            <div className="inline-flex items-center gap-2 border border-[#444444]/20 bg-[#D1C7B8] px-3.5 py-1.5 rounded-full">
               <span className="veg-mark" title="100% Pure Vegetarian" />
-              <span className="font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.16em] text-[#211C17]">
+              <span className="font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.16em] text-[#444444]">
                 100% Pure Veg · Made Fresh to Order
               </span>
             </div>
 
-            <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.15em] text-[#211C17] leading-[1.12]">
+            <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.15em] text-[#444444] leading-[1.12]">
               CUSTOM CELEBRATION CAKES
             </h1>
 
-            <p className="font-['EB_Garamond',serif] text-base sm:text-xl text-[#3E352C] max-w-lg leading-relaxed">
+            <p className="font-['EB_Garamond',serif] text-base sm:text-xl text-[#525252] max-w-lg leading-relaxed">
               Have a celebration in mind? Tell us what you&apos;re looking for directly on WhatsApp—our Gurugram pastry chefs craft every custom cake 100% pure vegetarian and eggless.
             </p>
 
@@ -120,7 +120,7 @@ export default function CustomCakesPage() {
             </div>
           </div>
 
-          <div className="lg:col-span-6 relative h-64 sm:h-80 lg:h-full overflow-hidden bg-[#B8B6A9]">
+          <div className="lg:col-span-6 relative h-64 sm:h-80 lg:h-full overflow-hidden bg-[#C1BFB3]">
             <img
               src="/assets/custom/custom_hero_tier.jpg"
               alt="The Kreme Cakery Custom Celebration Cake with Hazelnut Praline & Gold Leaf"
@@ -134,9 +134,9 @@ export default function CustomCakesPage() {
           2. SIGNATURE INSPIRATIONS (PURE VISUAL GALLERY)
           ======================================================== */}
       <section id="inspirations" className="py-12 sm:py-16 px-4 sm:px-8 max-w-7xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8 border-b border-[#211C17]/15 pb-4">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8 border-b border-[#444444]/15 pb-4">
           <div>
-            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.16em] text-[#211C17]">
+            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.16em] text-[#444444]">
               SIGNATURE INSPIRATIONS
             </h2>
             <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#5C5245] mt-1">
@@ -156,11 +156,11 @@ export default function CustomCakesPage() {
                 onClick={() => handleSelectInspiration(style.id)}
                 className={`text-left rounded-xl overflow-hidden flex flex-col justify-between transition-all duration-200 cursor-pointer border group ${FOCUS_RING} ${
                   isSelected
-                    ? 'bg-[#FAF8F5] border-[#211C17] ring-1 ring-[#211C17]/20 shadow-md'
-                    : 'bg-[#FAF8F5] border-[#211C17]/15 hover:border-[#211C17]/40'
+                    ? 'bg-[#D1C7B8] border-[#444444] ring-1 ring-[#444444]/20 shadow-md'
+                    : 'bg-[#D1C7B8] border-[#444444]/15 hover:border-[#444444]/40'
                 }`}
               >
-                <div className="w-full aspect-[4/3] overflow-hidden bg-[#B8B6A9]/25">
+                <div className="w-full aspect-[4/3] overflow-hidden bg-[#C1BFB3]/25">
                   <img
                     src={style.image}
                     alt={style.title}
@@ -170,7 +170,7 @@ export default function CustomCakesPage() {
 
                 <div className="p-4 flex-1 flex flex-col justify-between w-full space-y-3">
                   <div>
-                    <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#211C17] leading-snug">
+                    <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#444444] leading-snug">
                       {style.title}
                     </h3>
                     <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245] mt-1 leading-snug">
@@ -178,10 +178,10 @@ export default function CustomCakesPage() {
                     </p>
                   </div>
 
-                  <div className="pt-2.5 border-t border-[#211C17]/10 flex justify-end">
+                  <div className="pt-2.5 border-t border-[#444444]/10 flex justify-end">
                     <span
                       className={`font-['Cormorant_Garamond',serif] text-xs uppercase tracking-[0.14em] font-bold px-2.5 py-1 rounded-xs ${
-                        isSelected ? 'bg-[#BBAA9A] text-[#211C17]' : 'bg-[#B8B6A9]/45 text-[#211C17]'
+                        isSelected ? 'bg-[#C8B9AA] text-[#444444]' : 'bg-[#C1BFB3]/45 text-[#444444]'
                       }`}
                     >
                       {isSelected ? 'Selected ✓' : 'Use as Inspiration'}
@@ -198,9 +198,9 @@ export default function CustomCakesPage() {
           3. DIRECT WHATSAPP REQUEST BOX
           ======================================================== */}
       <section id="whatsapp-chat" className="pb-14 sm:pb-20 px-4 sm:px-8 max-w-3xl mx-auto">
-        <div className="bg-[#FAF8F5] border border-[#211C17]/15 rounded-2xl p-6 sm:p-10 space-y-5 shadow-xs">
+        <div className="bg-[#D1C7B8] border border-[#444444]/15 rounded-2xl p-6 sm:p-10 space-y-5 shadow-xs">
           <div className="text-center space-y-2">
-            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.16em] text-[#211C17]">
+            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.16em] text-[#444444]">
               EXPLAIN YOUR CAKE ON WHATSAPP
             </h2>
             <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] max-w-xl mx-auto leading-relaxed">
@@ -209,14 +209,14 @@ export default function CustomCakesPage() {
           </div>
 
           {selectedStyle && (
-            <div className="flex items-center justify-between gap-3 bg-[#F8F6F0] border border-[#211C17]/15 rounded-lg px-3.5 py-2 text-xs sm:text-sm">
-              <span className="font-['EB_Garamond',serif] text-[#211C17]">
+            <div className="flex items-center justify-between gap-3 bg-[#D1C7B8] border border-[#444444]/15 rounded-lg px-3.5 py-2 text-xs sm:text-sm">
+              <span className="font-['EB_Garamond',serif] text-[#444444]">
                 Selected inspiration: <strong>{selectedStyle.title}</strong>
               </span>
               <button
                 type="button"
                 onClick={() => setSelectedStyleId(null)}
-                className={`font-['Cormorant_Garamond',serif] uppercase tracking-[0.12em] font-bold text-[#5C5245] hover:text-[#211C17] cursor-pointer px-1.5 py-0.5 ${FOCUS_RING}`}
+                className={`font-['Cormorant_Garamond',serif] uppercase tracking-[0.12em] font-bold text-[#5C5245] hover:text-[#444444] cursor-pointer px-1.5 py-0.5 ${FOCUS_RING}`}
               >
                 Clear ×
               </button>
@@ -233,7 +233,7 @@ export default function CustomCakesPage() {
               value={whatsappNote}
               onChange={(e) => setWhatsappNote(e.target.value)}
               placeholder="e.g. Looking for a Belgian chocolate birthday cake for Saturday evening with 'Happy Birthday Aarav' written on top..."
-              className={`w-full bg-[#F8F6F0] border border-[#211C17]/20 rounded-xl px-4 py-3 text-sm sm:text-base text-[#211C17] placeholder:text-[#5C5245] resize-none ${FOCUS_RING}`}
+              className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xl px-4 py-3 text-sm sm:text-base text-[#444444] placeholder:text-[#5C5245] resize-none ${FOCUS_RING}`}
             />
           </div>
 
@@ -255,11 +255,11 @@ export default function CustomCakesPage() {
           4. CRISP 3-QUESTION FAQ
           ======================================================== */}
       <section className="pb-14 sm:pb-20 px-4 sm:px-8 max-w-3xl mx-auto">
-        <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl font-bold uppercase tracking-[0.16em] text-center text-[#211C17] mb-6 sm:mb-8">
+        <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl font-bold uppercase tracking-[0.16em] text-center text-[#444444] mb-6 sm:mb-8">
           QUICK QUESTIONS
         </h2>
 
-        <div className="divide-y divide-[#211C17]/15 border-y border-[#211C17]/15 bg-[#FAF8F5]">
+        <div className="divide-y divide-[#444444]/15 border-y border-[#444444]/15 bg-[#D1C7B8]">
           {FAQS.map((faq, idx) => {
             const isOpen = openFaqIndex === idx;
             return (
@@ -268,13 +268,13 @@ export default function CustomCakesPage() {
                   type="button"
                   onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
                   aria-expanded={isOpen}
-                  className={`w-full p-4 sm:px-6 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#BBAA9A]/10 transition-colors min-h-[50px] ${FOCUS_RING}`}
+                  className={`w-full p-4 sm:px-6 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#C8B9AA]/10 transition-colors min-h-[50px] ${FOCUS_RING}`}
                 >
-                  <span className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#211C17]">
+                  <span className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#444444]">
                     {faq.q}
                   </span>
                   <svg
-                    className={`w-4 h-4 stroke-[#211C17] fill-none shrink-0 transition-transform duration-200 ${
+                    className={`w-4 h-4 stroke-[#444444] fill-none shrink-0 transition-transform duration-200 ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                     viewBox="0 0 24 24"

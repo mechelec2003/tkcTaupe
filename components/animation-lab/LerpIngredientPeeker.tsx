@@ -89,14 +89,14 @@ export const LerpIngredientPeeker: React.FC<{ className?: string }> = ({ classNa
     <div
       ref={containerRef}
       onMouseMove={handleMouseMove}
-      className={`relative w-full rounded-xl overflow-hidden border border-[#BBAA9A]/40 bg-[#F8F6F0] shadow-sm flex flex-col ${className}`}
+      className={`relative w-full rounded-xl overflow-hidden border border-[#C8B9AA]/40 bg-[#D1C7B8] shadow-sm flex flex-col ${className}`}
     >
       {/* Header bar */}
-      <div className="p-4 sm:p-5 border-b border-[#211C17]/10 bg-white/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-10">
+      <div className="p-4 sm:p-5 border-b border-[#444444]/10 bg-[#D1C7B8]/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-10">
         <div>
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full bg-[#005243] animate-pulse" />
-            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#211C17]">
+            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#444444]">
               4. Low-Pass LERP Cursor Following Portal
             </h3>
           </div>
@@ -115,7 +115,7 @@ export const LerpIngredientPeeker: React.FC<{ className?: string }> = ({ classNa
           scale: isVisible ? 1 : 0.85,
         }}
       >
-        <div className="relative w-[280px] h-[190px] bg-white rounded-sm overflow-hidden border border-[#BBAA9A]/60 shadow-xl">
+        <div className="relative w-[280px] h-[190px] bg-[#D1C7B8] rounded-sm overflow-hidden border border-[#C8B9AA]/60 shadow-xl">
           {INGREDIENTS.map((item, idx) => (
             <div
               key={item.id}
@@ -132,7 +132,7 @@ export const LerpIngredientPeeker: React.FC<{ className?: string }> = ({ classNa
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-3 flex flex-col justify-end text-white">
-                <span className="text-[9px] uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#BBAA9A] font-bold">
+                <span className="text-[9px] uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#C8B9AA] font-bold">
                   {item.tag}
                 </span>
                 <span className="text-xs font-['EB_Garamond',serif] italic line-clamp-1">
@@ -145,7 +145,7 @@ export const LerpIngredientPeeker: React.FC<{ className?: string }> = ({ classNa
       </div>
 
       {/* Ingredient Row List */}
-      <div className="p-6 sm:p-10 divide-y divide-[#211C17]/10">
+      <div className="p-6 sm:p-10 divide-y divide-[#444444]/10">
         {INGREDIENTS.map((ing, idx) => {
           const isCurrent = hoveredIndex === idx;
           return (
@@ -163,17 +163,17 @@ export const LerpIngredientPeeker: React.FC<{ className?: string }> = ({ classNa
             >
               {/* Row hover highlight pill */}
               <div
-                className={`absolute inset-0 -mx-3 px-3 rounded-xs bg-[#BBAA9A]/15 transition-opacity duration-300 pointer-events-none ${
+                className={`absolute inset-0 -mx-3 px-3 rounded-xs bg-[#C8B9AA]/15 transition-opacity duration-300 pointer-events-none ${
                   isCurrent ? 'opacity-100' : 'opacity-0'
                 }`}
               />
 
               <div className="relative z-10">
                 <div className="flex items-center gap-2">
-                  <span className="text-xs font-bold text-[#BBAA9A] font-['Cormorant_Garamond',serif] tracking-wider">
+                  <span className="text-xs font-bold text-[#C8B9AA] font-['Cormorant_Garamond',serif] tracking-wider">
                     0{idx + 1}
                   </span>
-                  <h4 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold text-[#211C17] group-hover:text-[#BBAA9A] transition-colors">
+                  <h4 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold text-[#444444] group-hover:text-[#C8B9AA] transition-colors">
                     {ing.name}
                   </h4>
                 </div>
@@ -183,7 +183,7 @@ export const LerpIngredientPeeker: React.FC<{ className?: string }> = ({ classNa
               </div>
 
               <div className="relative z-10 text-left sm:text-right shrink-0">
-                <span className="text-xs font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.16em] text-[#211C17]/80 block">
+                <span className="text-xs font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.16em] text-[#444444]/80 block">
                   {ing.origin.split('·')[0]}
                 </span>
                 <span className="text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#5C5245]">

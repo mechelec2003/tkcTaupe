@@ -6,28 +6,28 @@ import { ParisianAtelierDivider } from '../../components/ParisianAtelierDivider'
 
 export default function FoundersNotePage() {
   return (
-    <div className="bg-[#F8F6F0] text-[#211C17] min-h-screen py-12 sm:py-24 px-4 sm:px-12">
+    <div className="bg-[#D1C7B8] text-[#444444] min-h-screen py-12 sm:py-24 px-4 sm:px-12">
       <div className="max-w-4xl mx-auto space-y-8 sm:space-y-12">
         
         {/* ========================================================
             0. ATELIER HEADER
             ======================================================== */}
         <div className="text-center pt-2 sm:pt-4">
-          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#211C17] mb-3">
+          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#444444] mb-3">
             A Note from Our Founder
           </h1>
-          <div className="w-16 h-0.5 bg-[#BBAA9A] mx-auto mt-2" />
+          <div className="w-16 h-0.5 bg-[#C8B9AA] mx-auto mt-2" />
         </div>
 
         {/* Pull Quote Header */}
-        <div className="text-center font-['Cormorant_Garamond',serif] text-xl sm:text-3xl italic font-medium text-[#211C17] max-w-2xl mx-auto leading-snug">
+        <div className="text-center font-['Cormorant_Garamond',serif] text-xl sm:text-3xl italic font-medium text-[#444444] max-w-2xl mx-auto leading-snug">
           "One remarkable year of choosing authentic craft over convention, baking 100% vegetarian creations with unhurried precision."
         </div>
 
         {/* ========================================================
             2. HEARTFELT LETTER IN UPRIGHT ROMAN SERIF (Readable, No Fatigue)
             ======================================================== */}
-        <div className="space-y-6 sm:space-y-7 text-left max-w-3xl mx-auto font-['EB_Garamond',serif] text-base sm:text-lg text-[#211C17] leading-[1.8] sm:leading-[1.95] font-normal">
+        <div className="space-y-6 sm:space-y-7 text-left max-w-3xl mx-auto font-['EB_Garamond',serif] text-base sm:text-lg text-[#444444] leading-[1.8] sm:leading-[1.95] font-normal">
           <p>
             The Kreme Cakery began in late 2025 with a focused vision, a single oven, and a heartfelt determination to elevate 100% pure vegetarian desserts. Too often, eggless cakes were treated as an afterthought: heavy, overly sweet, and lacking depth. I wanted to prove that cakes, pastries, and layered desserts crafted completely without eggs could rival the finest patisseries anywhere, uniting airy sponges, silky ganaches, and vibrant fruit compotes.
           </p>
@@ -53,7 +53,7 @@ export default function FoundersNotePage() {
             ======================================================== */}
         <div className="pt-2 sm:pt-4 text-center space-y-2">
           {/* Cursive Signature */}
-          <div className="font-['Alex_Brush',cursive] text-4xl sm:text-6xl text-[#211C17] tracking-wide select-none">
+          <div className="font-['Alex_Brush',cursive] text-4xl sm:text-6xl text-[#444444] tracking-wide select-none">
             Bhavvya Aggarwal
           </div>
           <div className="text-xs sm:text-sm font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#5C5245]">

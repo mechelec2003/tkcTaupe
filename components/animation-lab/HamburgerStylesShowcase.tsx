@@ -10,13 +10,13 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
   const [style4Active, setStyle4Active] = useState(false);
 
   return (
-    <div className={`relative w-full rounded-xl overflow-hidden border border-[#BBAA9A]/40 bg-[#F8F6F0] shadow-sm flex flex-col ${className}`}>
+    <div className={`relative w-full rounded-xl overflow-hidden border border-[#C8B9AA]/40 bg-[#D1C7B8] shadow-sm flex flex-col ${className}`}>
       {/* Header Bar */}
-      <div className="p-4 sm:p-5 border-b border-[#211C17]/10 bg-white/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-10">
+      <div className="p-4 sm:p-5 border-b border-[#444444]/10 bg-[#D1C7B8]/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-10">
         <div>
           <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#BBAA9A] animate-pulse" />
-            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#211C17]">
+            <span className="w-2.5 h-2.5 rounded-full bg-[#C8B9AA] animate-pulse" />
+            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#444444]">
               5. Interactive Hamburger Animation Styles
             </h3>
           </div>
@@ -33,7 +33,7 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
             setStyle3Active(false);
             setStyle4Active(false);
           }}
-          className="px-3 py-1.5 rounded-sm border border-[#BBAA9A]/40 bg-white hover:bg-[#BBAA9A]/20 text-[#211C17] text-xs font-semibold cursor-pointer transition-colors"
+          className="px-3 py-1.5 rounded-sm border border-[#C8B9AA]/40 bg-[#D1C7B8] hover:bg-[#C8B9AA]/20 text-[#444444] text-xs font-semibold cursor-pointer transition-colors"
         >
           Reset All States
         </button>
@@ -43,12 +43,12 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
       <div className="p-6 sm:p-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         
         {/* Style 1: Haute Cross Morph */}
-        <div className="bg-[#FAF8F5] rounded-xl border border-[#211C17]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#BBAA9A] transition-all shadow-xs">
+        <div className="bg-[#D1C7B8] rounded-xl border border-[#444444]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#C8B9AA] transition-all shadow-xs">
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#BBAA9A] block mb-1">
+            <span className="text-[10px] font-bold uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#C8B9AA] block mb-1">
               Live on Header
             </span>
-            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#211C17]">
+            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#444444]">
               1. Haute Cross Morph
             </h4>
             <p className="font-['EB_Garamond',serif] text-xs text-[#5C5245] italic mt-1 leading-snug">
@@ -59,7 +59,7 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           {/* Button Trigger */}
           <button
             onClick={() => setStyle1Active(!style1Active)}
-            className="w-14 h-14 bg-[#BBAA9A] text-[#211C17] flex flex-col items-center justify-center gap-1.5 rounded-xs hover:bg-[#B8B6A9] active:scale-90 transition-all duration-200 cursor-pointer shadow-sm group"
+            className="w-14 h-14 bg-[#C8B9AA] text-[#444444] flex flex-col items-center justify-center gap-1.5 rounded-xs hover:bg-[#C1BFB3] active:scale-90 transition-all duration-200 cursor-pointer shadow-sm group"
             aria-label="Toggle Style 1"
           >
             <span
@@ -80,17 +80,17 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           </button>
 
           <span className="text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#5C5245] font-medium">
-            State: <span className="font-bold text-[#211C17]">{style1Active ? 'OPEN (X)' : 'CLOSED (3 Bars)'}</span>
+            State: <span className="font-bold text-[#444444]">{style1Active ? 'OPEN (X)' : 'CLOSED (3 Bars)'}</span>
           </span>
         </div>
 
         {/* Style 2: Elastic Spin & Squeeze */}
-        <div className="bg-[#FAF8F5] rounded-xl border border-[#211C17]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#BBAA9A] transition-all shadow-xs">
+        <div className="bg-[#D1C7B8] rounded-xl border border-[#444444]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#C8B9AA] transition-all shadow-xs">
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#B8B6A9] block mb-1">
+            <span className="text-[10px] font-bold uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#C1BFB3] block mb-1">
               Kinetic Spring
             </span>
-            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#211C17]">
+            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#444444]">
               2. Elastic Spin & Squeeze
             </h4>
             <p className="font-['EB_Garamond',serif] text-xs text-[#5C5245] italic mt-1 leading-snug">
@@ -101,7 +101,7 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           {/* Button Trigger */}
           <button
             onClick={() => setStyle2Active(!style2Active)}
-            className={`w-14 h-14 bg-[#211C17] text-white flex flex-col items-center justify-center gap-1.5 rounded-xs hover:bg-[#BBAA9A] hover:text-[#211C17] active:scale-90 transition-all duration-350 cursor-pointer shadow-sm ${
+            className={`w-14 h-14 bg-[#211C17] text-white flex flex-col items-center justify-center gap-1.5 rounded-xs hover:bg-[#C8B9AA] hover:text-[#444444] active:scale-90 transition-all duration-350 cursor-pointer shadow-sm ${
               style2Active ? 'rotate-90' : 'rotate-0'
             }`}
             aria-label="Toggle Style 2"
@@ -124,17 +124,17 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           </button>
 
           <span className="text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#5C5245] font-medium">
-            State: <span className="font-bold text-[#211C17]">{style2Active ? 'OPEN (X)' : 'CLOSED (3 Bars)'}</span>
+            State: <span className="font-bold text-[#444444]">{style2Active ? 'OPEN (X)' : 'CLOSED (3 Bars)'}</span>
           </span>
         </div>
 
         {/* Style 3: Minimalist Dual Hairline */}
-        <div className="bg-[#FAF8F5] rounded-xl border border-[#211C17]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#BBAA9A] transition-all shadow-xs">
+        <div className="bg-[#D1C7B8] rounded-xl border border-[#444444]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#C8B9AA] transition-all shadow-xs">
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#B8B6A9] block mb-1">
+            <span className="text-[10px] font-bold uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#C1BFB3] block mb-1">
               Architectural
             </span>
-            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#211C17]">
+            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#444444]">
               3. Dual Hairline Scissor
             </h4>
             <p className="font-['EB_Garamond',serif] text-xs text-[#5C5245] italic mt-1 leading-snug">
@@ -145,7 +145,7 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           {/* Button Trigger */}
           <button
             onClick={() => setStyle3Active(!style3Active)}
-            className="w-14 h-14 bg-white border border-[#211C17]/20 text-[#211C17] flex flex-col items-center justify-center gap-2 rounded-xs hover:border-[#211C17] active:scale-90 transition-all duration-250 cursor-pointer shadow-sm group"
+            className="w-14 h-14 bg-[#D1C7B8] border border-[#444444]/20 text-[#444444] flex flex-col items-center justify-center gap-2 rounded-xs hover:border-[#444444] active:scale-90 transition-all duration-250 cursor-pointer shadow-sm group"
             aria-label="Toggle Style 3"
           >
             <span
@@ -161,17 +161,17 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           </button>
 
           <span className="text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#5C5245] font-medium">
-            State: <span className="font-bold text-[#211C17]">{style3Active ? 'OPEN (X)' : 'CLOSED (2 Lines)'}</span>
+            State: <span className="font-bold text-[#444444]">{style3Active ? 'OPEN (X)' : 'CLOSED (2 Lines)'}</span>
           </span>
         </div>
 
         {/* Style 4: Fluid Arrow Morph */}
-        <div className="bg-[#FAF8F5] rounded-xl border border-[#211C17]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#BBAA9A] transition-all shadow-xs">
+        <div className="bg-[#D1C7B8] rounded-xl border border-[#444444]/15 p-6 flex flex-col items-center justify-between text-center space-y-5 hover:border-[#C8B9AA] transition-all shadow-xs">
           <div>
             <span className="text-[10px] font-bold uppercase tracking-widest font-['Cormorant_Garamond',serif] text-[#005243] block mb-1">
               Directional
             </span>
-            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#211C17]">
+            <h4 className="font-['Cormorant_Garamond',serif] text-base font-bold text-[#444444]">
               4. Fluid Arrow Morph
             </h4>
             <p className="font-['EB_Garamond',serif] text-xs text-[#5C5245] italic mt-1 leading-snug">
@@ -182,7 +182,7 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           {/* Button Trigger */}
           <button
             onClick={() => setStyle4Active(!style4Active)}
-            className="w-14 h-14 bg-[#BBAA9A]/30 border border-[#BBAA9A] text-[#211C17] flex flex-col items-center justify-center gap-1.5 rounded-xs hover:bg-[#BBAA9A] active:scale-90 transition-all duration-200 cursor-pointer shadow-sm group"
+            className="w-14 h-14 bg-[#C8B9AA]/30 border border-[#C8B9AA] text-[#444444] flex flex-col items-center justify-center gap-1.5 rounded-xs hover:bg-[#C8B9AA] active:scale-90 transition-all duration-200 cursor-pointer shadow-sm group"
             aria-label="Toggle Style 4"
           >
             <span
@@ -201,7 +201,7 @@ export const HamburgerStylesShowcase: React.FC<{ className?: string }> = ({ clas
           </button>
 
           <span className="text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#5C5245] font-medium">
-            State: <span className="font-bold text-[#211C17]">{style4Active ? 'OPEN (← Arrow)' : 'CLOSED (3 Bars)'}</span>
+            State: <span className="font-bold text-[#444444]">{style4Active ? 'OPEN (← Arrow)' : 'CLOSED (3 Bars)'}</span>
           </span>
         </div>
 

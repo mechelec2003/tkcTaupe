@@ -2,25 +2,25 @@ import { ShowcaseTheme } from './types';
 
 /**
  * 0. The Kreme Cakery Haute Hazelnut & Sand Theme
- * Seamlessly harmonized with #BBAA9A (Hazelnut), #B8B6A9 (Sand), and #211C17 (Deep Roast Ink)
+ * Seamlessly harmonized with #C8B9AA (Hazelnut), #C1BFB3 (Sand), and #211C17 (Deep Roast Ink)
  */
 export const tkcTheme: ShowcaseTheme = {
   name: 'TKC Haute Hazelnut & Sand',
   sectionBg: '#C2A27C',
   sectionBorder: 'border-none',
-  activeDotColor: '#211C17',
-  inactiveDotColor: '#B8B6A9',
-  arrowBg: 'bg-[#FAF8F5]',
-  arrowColor: '#211C17',
+  activeDotColor: '#444444',
+  inactiveDotColor: '#C1BFB3',
+  arrowBg: 'bg-[#D1C7B8]',
+  arrowColor: '#444444',
   arrowHoverBg: 'hover:bg-[#211C17] hover:text-[#FAF8F5]',
-  arrowBorder: 'border-[#211C17]/20',
+  arrowBorder: 'border-[#444444]/20',
   cardShadow: 'shadow-[0_12px_36px_rgba(33,28,23,0.08)]',
   cardRadius: 'rounded-2xl',
   titleFont: "font-['Cormorant_Garamond',serif] font-bold tracking-[0.16em]",
   bodyFont: "font-['EB_Garamond',serif]",
   defaultButtonBg: 'bg-[#211C17]',
   defaultButtonTextColor: 'text-[#FAF8F5]',
-  defaultButtonHoverBg: 'hover:bg-[#B8B6A9] hover:text-[#211C17]',
+  defaultButtonHoverBg: 'hover:bg-[#C1BFB3] hover:text-[#444444]',
 };
 
 /**
@@ -31,9 +31,9 @@ export const atelierTheme: ShowcaseTheme = {
   name: 'Atelier Terracotta & Cream',
   sectionBg: 'bg-[#FAF0EB]',
   sectionBorder: 'border-[#422F2B]/10',
-  activeDotColor: '#211C17',
+  activeDotColor: '#444444',
   inactiveDotColor: 'rgba(33, 28, 23, 0.35)',
-  arrowBg: 'bg-white',
+  arrowBg: 'bg-[#D1C7B8]',
   arrowColor: '#281315',
   arrowHoverBg: 'hover:bg-[#FAF0EB]',
   arrowBorder: 'border-black/10',
@@ -41,7 +41,7 @@ export const atelierTheme: ShowcaseTheme = {
   cardRadius: 'rounded-3xl',
   titleFont: "font-['Playfair_Display']",
   bodyFont: 'font-sans',
-  defaultButtonBg: 'bg-white',
+  defaultButtonBg: 'bg-[#D1C7B8]',
   defaultButtonTextColor: 'text-[#0B1528]',
   defaultButtonHoverBg: 'hover:bg-[#FAF0EB]',
 };
@@ -66,7 +66,7 @@ export const royalMidnightTheme: ShowcaseTheme = {
   bodyFont: 'font-sans',
   defaultButtonBg: 'bg-[#FFDE59]',
   defaultButtonTextColor: 'text-[#0B132B]',
-  defaultButtonHoverBg: 'hover:bg-white',
+  defaultButtonHoverBg: 'hover:bg-[#D1C7B8]',
 };
 
 /**
@@ -77,10 +77,10 @@ export const minimalistTheme: ShowcaseTheme = {
   name: 'Minimalist Zinc & Chalk',
   sectionBg: 'bg-[#F8F9FA]',
   sectionBorder: 'border-zinc-200',
-  activeDotColor: '#18181B',
+  activeDotColor: '#444444',
   inactiveDotColor: '#E4E4E7',
-  arrowBg: 'bg-white',
-  arrowColor: '#18181B',
+  arrowBg: 'bg-[#D1C7B8]',
+  arrowColor: '#444444',
   arrowHoverBg: 'hover:bg-zinc-100',
   arrowBorder: 'border-zinc-200',
   cardShadow: 'shadow-[0_10px_30px_rgba(0,0,0,0.06)]',
@@ -125,7 +125,7 @@ export const blushRoseTheme: ShowcaseTheme = {
   sectionBorder: 'border-[#FFCCD5]/50',
   activeDotColor: '#D90429',
   inactiveDotColor: 'rgba(217, 4, 41, 0.2)',
-  arrowBg: 'bg-white',
+  arrowBg: 'bg-[#D1C7B8]',
   arrowColor: '#D90429',
   arrowHoverBg: 'hover:bg-[#FFF0F3]',
   arrowBorder: 'border-[#FFCCD5]',

@@ -8,7 +8,7 @@ import { CartDrawer } from './CartDrawer';
 
 function InnerShell({ children }: { children: React.ReactNode }) {
   return (
-    <div className="min-h-screen flex flex-col font-['Isidora_Sans_Alt',Poppins,sans-serif] bg-[#F8F6F0] text-[#211C17]">
+    <div className="min-h-screen flex flex-col font-['Isidora_Sans_Alt',Poppins,sans-serif] bg-[#D1C7B8] text-[#444444]">
       <Header />
       <main className="flex-1">
         {children}

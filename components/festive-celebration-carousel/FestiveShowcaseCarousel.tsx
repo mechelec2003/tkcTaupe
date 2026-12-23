@@ -237,8 +237,8 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
 
   return (
     <section id="festive-showcase-section" className={`relative w-full select-none ${className}`}>
-      {/* 1. TOP TORN DECKLE EDGE (Authentic photographic French rag paper deckle tear across hazelnut sand #BBAA9A) */}
-      <div className="w-full bg-[#BBAA9A] leading-none select-none pointer-events-none -mb-[1px] relative z-10" aria-hidden="true">
+      {/* 1. TOP TORN DECKLE EDGE (Authentic photographic French rag paper deckle tear across hazelnut sand #C8B9AA) */}
+      <div className="w-full bg-[#C8B9AA] leading-none select-none pointer-events-none -mb-[1px] relative z-10" aria-hidden="true">
         <img
           src="/assets/festive/deckle_transition_top.jpg"
           alt=""
@@ -262,12 +262,12 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
         {(sectionTitle || sectionSubtitle) && (
           <div className="relative z-10 max-w-5xl mx-auto px-4 md:px-8 text-center mb-6 sm:mb-8">
             {sectionTitle && (
-              <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.20em] text-[#211C17] mb-2">
+              <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.20em] text-[#444444] mb-2">
                 {sectionTitle}
               </h2>
             )}
             {sectionSubtitle && (
-              <p className="font-['Cormorant_Garamond',serif] text-base sm:text-lg italic text-[#211C17] font-medium max-w-2xl mx-auto">
+              <p className="font-['Cormorant_Garamond',serif] text-base sm:text-lg italic text-[#444444] font-medium max-w-2xl mx-auto">
                 {sectionSubtitle}
               </p>
             )}
@@ -290,7 +290,7 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
             onClick={goToPrev}
             type="button"
             aria-label="Previous celebration card"
-            className="hidden md:flex absolute left-4 lg:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 lg:w-12 lg:h-12 rounded-full shadow-xl items-center justify-center hover:scale-110 active:scale-95 transition-all cursor-pointer focus:outline-none bg-[#FAF8F5] text-[#211C17] border border-[#211C17]/20 hover:bg-[#211C17] hover:text-[#FAF8F5]"
+            className="hidden md:flex absolute left-4 lg:left-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 lg:w-12 lg:h-12 rounded-full shadow-xl items-center justify-center hover:scale-110 active:scale-95 transition-all cursor-pointer focus:outline-none bg-[#D1C7B8] text-[#444444] border border-[#444444]/20 hover:bg-[#211C17] hover:text-[#FAF8F5]"
           >
             <ChevronLeftIcon className="w-5 h-5 sm:w-6 sm:h-6" />
           </button>
@@ -300,7 +300,7 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
             onClick={goToNext}
             type="button"
             aria-label="Next celebration card"
-            className="hidden md:flex absolute right-4 lg:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 lg:w-12 lg:h-12 rounded-full shadow-xl items-center justify-center hover:scale-110 active:scale-95 transition-all cursor-pointer focus:outline-none bg-[#FAF8F5] text-[#211C17] border border-[#211C17]/20 hover:bg-[#211C17] hover:text-[#FAF8F5]"
+            className="hidden md:flex absolute right-4 lg:right-8 top-1/2 -translate-y-1/2 z-20 w-11 h-11 lg:w-12 lg:h-12 rounded-full shadow-xl items-center justify-center hover:scale-110 active:scale-95 transition-all cursor-pointer focus:outline-none bg-[#D1C7B8] text-[#444444] border border-[#444444]/20 hover:bg-[#211C17] hover:text-[#FAF8F5]"
           >
             <ChevronRightIcon className="w-5 h-5 sm:w-6 sm:h-6" />
           </button>
@@ -315,10 +315,10 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
               const cardShadow = theme.cardShadow || 'shadow-[0_12px_36px_rgba(33,28,23,0.08)]';
               const btnBg = card.buttonBg || theme.defaultButtonBg || 'bg-[#211C17]';
               const btnTextColor = card.buttonTextColor || theme.defaultButtonTextColor || 'text-[#FAF8F5]';
-              const btnHoverBg = card.buttonHoverBg || theme.defaultButtonHoverBg || 'hover:bg-[#B8B6A9] hover:text-[#211C17]';
+              const btnHoverBg = card.buttonHoverBg || theme.defaultButtonHoverBg || 'hover:bg-[#C1BFB3] hover:text-[#444444]';
 
               // Aligned strictly with .btn-miam-rect styling from app/globals.css
-              const buttonClass = `inline-flex items-center gap-2.5 px-7 sm:px-9 py-3 sm:py-3.5 rounded-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.18em] font-bold text-xs sm:text-sm transition-all duration-300 shadow-md hover:scale-103 active:scale-97 group/btn focus:outline-none border border-[#B8B6A9]/40 cursor-pointer ${
+              const buttonClass = `inline-flex items-center gap-2.5 px-7 sm:px-9 py-3 sm:py-3.5 rounded-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.18em] font-bold text-xs sm:text-sm transition-all duration-300 shadow-md hover:scale-103 active:scale-97 group/btn focus:outline-none border border-[#C1BFB3]/40 cursor-pointer ${
                 !isRawCssValue(btnBg) ? btnBg : ''
               } ${!isRawCssValue(btnTextColor) ? btnTextColor : ''} ${btnHoverBg}`;
 
@@ -331,7 +331,7 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
                 <div
                   key={`${card.id}-${idx}`}
                   data-card-index={idx}
-                  className={`snap-center shrink-0 w-[88vw] sm:w-[82vw] lg:w-[880px] xl:w-[940px] relative overflow-hidden flex flex-col justify-between group transition-all duration-300 min-h-[340px] md:min-h-[330px] border border-[#B8B6A9]/40 bg-[#F2EADD] ${cardRadius} ${cardShadow}`}
+                  className={`snap-center shrink-0 w-[88vw] sm:w-[82vw] lg:w-[880px] xl:w-[940px] relative overflow-hidden flex flex-col justify-between group transition-all duration-300 min-h-[340px] md:min-h-[330px] border border-[#C1BFB3]/40 bg-[#F2EADD] ${cardRadius} ${cardShadow}`}
                   style={{
                     backgroundColor: card.bgColor || '#F2EADD',
                   }}
@@ -365,7 +365,7 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
                       {card.badge && (
                         <div className="flex items-center gap-2 mb-3 select-none">
                           <span className="veg-mark shrink-0" title="100% Pure Vegetarian" />
-                          <span className="font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.20em] text-[#211C17] border border-[#B8B6A9]/60 px-2.5 py-0.5 rounded-xs bg-[#FAF8F5]/90 backdrop-blur-xs shadow-2xs">
+                          <span className="font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.20em] text-[#444444] border border-[#C1BFB3]/60 px-2.5 py-0.5 rounded-xs bg-[#D1C7B8]/90 backdrop-blur-xs shadow-2xs">
                             {card.badge}
                           </span>
                         </div>
@@ -373,9 +373,9 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
 
                       {/* High-Impact Panoramic Headline: Cormorant Garamond UPPERCASE tracking-[0.16em] */}
                       <h3
-                        className={`font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.16em] sm:tracking-[0.18em] leading-[1.08] mb-2 sm:mb-2.5 drop-shadow-xs text-[#211C17] ${
+                        className={`font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.16em] sm:tracking-[0.18em] leading-[1.08] mb-2 sm:mb-2.5 drop-shadow-xs text-[#444444] ${
                           theme.titleFont || ''
-                        } ${!isRawCssValue(card.titleColor) ? (card.titleColor || 'text-[#211C17]') : ''}`}
+                        } ${!isRawCssValue(card.titleColor) ? (card.titleColor || 'text-[#444444]') : ''}`}
                         style={{
                           color: isRawCssValue(card.titleColor) ? card.titleColor : undefined,
                         }}
@@ -397,9 +397,9 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
 
                       {/* Concise Note in EB Garamond prose */}
                       <p
-                        className={`font-['EB_Garamond',serif] text-sm sm:text-base leading-relaxed mb-5 sm:mb-6 max-w-md font-medium text-[#4A4036] ${
+                        className={`font-['EB_Garamond',serif] text-sm sm:text-base leading-relaxed mb-5 sm:mb-6 max-w-md font-medium text-[#525252] ${
                           theme.bodyFont || ''
-                        } ${!isRawCssValue(card.descColor) ? (card.descColor || 'text-[#4A4036]') : ''}`}
+                        } ${!isRawCssValue(card.descColor) ? (card.descColor || 'text-[#525252]') : ''}`}
                         style={{
                           color: isRawCssValue(card.descColor) ? card.descColor : undefined,
                         }}
@@ -437,8 +437,8 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
 
                     {/* Right Column: Visual Product / Hamper Frame in French Passe-Partout */}
                     <div className="md:col-span-5 relative flex items-center justify-center">
-                      <div className="relative w-full max-w-[260px] sm:max-w-[320px] md:max-w-[360px] aspect-[4/3] rounded-xs overflow-hidden shadow-2xl p-1 bg-white/95 border-2 border-[#B8B6A9] group-hover:scale-102 transition-transform duration-500">
-                        <div className="relative w-full h-full rounded-xs overflow-hidden border border-[#211C17]/15 bg-[#FAF8F5]">
+                      <div className="relative w-full max-w-[260px] sm:max-w-[320px] md:max-w-[360px] aspect-[4/3] rounded-xs overflow-hidden shadow-2xl p-1 bg-[#D1C7B8]/95 border-2 border-[#C1BFB3] group-hover:scale-102 transition-transform duration-500">
+                        <div className="relative w-full h-full rounded-xs overflow-hidden border border-[#444444]/15 bg-[#D1C7B8]">
                           <img
                             src={card.imageSrc}
                             alt={card.imageAlt}
@@ -459,7 +459,7 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
 
           {/* Carousel Pagination Dock Indicator (Hazelnut & Sand with antique deckle aesthetic) */}
           <div className="flex items-center justify-center mt-4 sm:mt-6">
-            <div className="inline-flex items-center gap-2.5 sm:gap-3 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#FAF8F5]/95 backdrop-blur-xs border border-[#211C17]/20 shadow-md">
+            <div className="inline-flex items-center gap-2.5 sm:gap-3 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#D1C7B8]/95 backdrop-blur-xs border border-[#444444]/20 shadow-md">
               {cards.map((card, idx) => {
                 const isActive = activeDot === idx;
                 return (
@@ -470,8 +470,8 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
                     aria-label={`Go to slide ${idx + 1}: ${card.titleLine1}`}
                     className={`h-2.5 sm:h-3 rounded-full transition-all duration-300 cursor-pointer focus:outline-none ${
                       isActive
-                        ? 'w-8 sm:w-10 bg-gradient-to-r from-[#211C17] to-[#4A4036] border border-[#211C17]/30 shadow-xs'
-                        : 'w-2.5 sm:w-3 bg-[#B8B6A9] border border-[#211C17]/15 hover:bg-[#211C17]/50'
+                        ? 'w-8 sm:w-10 bg-gradient-to-r from-[#211C17] to-[#525252] border border-[#444444]/30 shadow-xs'
+                        : 'w-2.5 sm:w-3 bg-[#C1BFB3] border border-[#444444]/15 hover:bg-[#211C17]/50'
                     }`}
                   />
                 );
@@ -483,8 +483,8 @@ export const FestiveShowcaseCarousel: React.FC<FestiveShowcaseCarouselProps> = (
 
       </div>
 
-      {/* 3. BOTTOM TORN DECKLE EDGE (Authentic photographic French rag paper deckle tear into hazelnut sand #BBAA9A) */}
-      <div className="w-full bg-[#BBAA9A] leading-none select-none pointer-events-none -mt-[1px] relative z-10" aria-hidden="true">
+      {/* 3. BOTTOM TORN DECKLE EDGE (Authentic photographic French rag paper deckle tear into hazelnut sand #C8B9AA) */}
+      <div className="w-full bg-[#C8B9AA] leading-none select-none pointer-events-none -mt-[1px] relative z-10" aria-hidden="true">
         <img
           src="/assets/festive/deckle_transition_bottom.jpg"
           alt=""

@@ -30,14 +30,14 @@ export default function ProductDetailPage() {
   };
 
   return (
-    <div className="bg-[#F8F6F0] text-[#211C17] min-h-screen py-6 sm:py-14 px-3.5 sm:px-8">
+    <div className="bg-[#D1C7B8] text-[#444444] min-h-screen py-6 sm:py-14 px-3.5 sm:px-8">
       <div className="max-w-7xl mx-auto">
         
         {/* Back Link */}
         <div className="mb-4 sm:mb-6">
           <button
             onClick={() => router.back()}
-            className="inline-flex items-center gap-2 text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.16em] font-bold text-[#5C5245] hover:text-[#211C17] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.16em] font-bold text-[#5C5245] hover:text-[#444444] transition-colors cursor-pointer"
           >
             <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="m12 19-7-7 7-7" />
@@ -48,25 +48,25 @@ export default function ProductDetailPage() {
         </div>
 
         {/* Product Main Display */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 bg-[#FAF8F5] p-5 sm:p-12 rounded-2xl border border-[#211C17]/15 shadow-xl">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 bg-[#D1C7B8] p-5 sm:p-12 rounded-2xl border border-[#444444]/15 shadow-xl">
           
           {/* Left: Product Image */}
           <div className="lg:col-span-6 flex flex-col items-center">
-            <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-[#211C17]/10 border border-[#211C17]/10">
+            <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-[#211C17]/10 border border-[#444444]/10">
               <img
                 src={product.image}
                 alt={product.name}
                 className="w-full h-full object-cover"
               />
               {product.isBestseller && (
-                <span className="absolute top-3 left-3 sm:top-4 sm:left-4 bg-[#BBAA9A] text-[#211C17] text-[11px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.18em] uppercase px-3 py-1 rounded-xs shadow-xs">
+                <span className="absolute top-3 left-3 sm:top-4 sm:left-4 bg-[#C8B9AA] text-[#444444] text-[11px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.18em] uppercase px-3 py-1 rounded-xs shadow-xs">
                   ATELIER BESTSELLER
                 </span>
               )}
             </div>
 
             {/* Atelier Quality Specs */}
-            <div className="w-full mt-4 sm:mt-6 pt-4 sm:pt-5 border-t border-[#211C17]/10 space-y-1.5 sm:space-y-2 text-sm sm:text-base font-['EB_Garamond',serif] italic text-[#5C5245] font-normal">
+            <div className="w-full mt-4 sm:mt-6 pt-4 sm:pt-5 border-t border-[#444444]/10 space-y-1.5 sm:space-y-2 text-sm sm:text-base font-['EB_Garamond',serif] italic text-[#5C5245] font-normal">
               <p>• 100% Pure Vegetarian & Eggless artisan patisserie</p>
               <p>• Handcrafted in small daily batches at our DLF Phase 4, Gurugram atelier</p>
               <p>• Delivered cold in temperature-controlled insulated packaging</p>
@@ -84,12 +84,12 @@ export default function ProductDetailPage() {
                 <div className="flex items-center gap-1.5">
                   <div className="flex items-center">
                     {[...Array(5)].map((_, i) => (
-                      <svg key={i} className="w-3.5 h-3.5 fill-[#BBAA9A] text-[#BBAA9A]" viewBox="0 0 24 24">
+                      <svg key={i} className="w-3.5 h-3.5 fill-[#C8B9AA] text-[#C8B9AA]" viewBox="0 0 24 24">
                         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                       </svg>
                     ))}
                   </div>
-                  <span className="font-bold text-[#211C17]">{product.rating}</span>
+                  <span className="font-bold text-[#444444]">{product.rating}</span>
                   <span className="text-[#5C5245]">({product.reviewCount})</span>
                 </div>
               </div>
@@ -97,13 +97,13 @@ export default function ProductDetailPage() {
               {/* Title with Indian Veg Mark */}
               <div className="flex items-start gap-2.5 mb-3">
                 <span className="veg-mark mt-1.5" title="100% Pure Vegetarian"></span>
-                <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.14em] text-[#211C17] leading-tight">
+                <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.14em] text-[#444444] leading-tight">
                   {product.name}
                 </h1>
               </div>
 
               {/* Price */}
-              <div className="font-['Plus_Jakarta_Sans',sans-serif] text-2xl sm:text-3xl font-bold text-[#211C17] mb-4 sm:mb-5 flex flex-wrap items-baseline gap-2">
+              <div className="font-['Plus_Jakarta_Sans',sans-serif] text-2xl sm:text-3xl font-bold text-[#444444] mb-4 sm:mb-5 flex flex-wrap items-baseline gap-2">
                 <span>₹{product.price}</span>
                 <span className="font-['EB_Garamond',serif] text-sm sm:text-base font-normal text-[#5C5245] italic">
                   (Inclusive of all taxes · Express chilled packaging included)
@@ -111,14 +111,14 @@ export default function ProductDetailPage() {
               </div>
 
               {/* Description */}
-              <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal mb-5 sm:mb-6 border-y border-[#211C17]/10 py-3.5 sm:py-4">
+              <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal mb-5 sm:mb-6 border-y border-[#444444]/10 py-3.5 sm:py-4">
                 {product.description}
               </p>
 
               {/* Weight Options */}
               {product.category === 'Cakes' && (
                 <div className="mb-5 sm:mb-6">
-                  <label className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#211C17] mb-2">
+                  <label className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#444444] mb-2">
                     Select Size / Weight:
                   </label>
                   <div className="flex flex-wrap items-center gap-2 sm:gap-3">
@@ -128,8 +128,8 @@ export default function ProductDetailPage() {
                         onClick={() => setSelectedWeight(w)}
                         className={`px-3.5 py-2.5 min-h-[44px] text-xs rounded-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-semibold transition-all cursor-pointer inline-flex items-center ${
                           selectedWeight === w
-                            ? 'bg-[#BBAA9A] text-[#211C17] font-bold shadow-xs border border-[#211C17]/20'
-                            : 'bg-[#F8F6F0] text-[#211C17] border border-[#211C17]/15 hover:border-[#BBAA9A]'
+                            ? 'bg-[#C8B9AA] text-[#444444] font-bold shadow-xs border border-[#444444]/20'
+                            : 'bg-[#D1C7B8] text-[#444444] border border-[#444444]/15 hover:border-[#C8B9AA]'
                         }`}
                         aria-pressed={selectedWeight === w}
                       >
@@ -143,14 +143,14 @@ export default function ProductDetailPage() {
               {/* Ingredients List */}
               {product.ingredients && product.ingredients.length > 0 && (
                 <div className="mb-5 sm:mb-6">
-                  <label className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#211C17] mb-2">
+                  <label className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#444444] mb-2">
                     Key Ingredients & Origins:
                   </label>
                   <div className="flex flex-wrap gap-2">
                     {product.ingredients.map((ing) => (
                       <span
                         key={ing}
-                        className="bg-[#BBAA9A]/20 text-[#211C17] border border-[#211C17]/15 px-3 py-1 rounded-xs text-xs font-['Cormorant_Garamond',serif] tracking-wider uppercase font-semibold"
+                        className="bg-[#C8B9AA]/20 text-[#444444] border border-[#444444]/15 px-3 py-1 rounded-xs text-xs font-['Cormorant_Garamond',serif] tracking-wider uppercase font-semibold"
                       >
                         {ing}
                       </span>
@@ -161,27 +161,27 @@ export default function ProductDetailPage() {
             </div>
 
             {/* Actions: Quantity & Add To Bag */}
-            <div className="pt-4 sm:pt-6 border-t border-[#211C17]/10 space-y-4">
+            <div className="pt-4 sm:pt-6 border-t border-[#444444]/10 space-y-4">
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
                 
                 <div className="flex items-center justify-between sm:justify-start gap-3">
                   {/* Quantity Stepper (with 44px hit targets) */}
-                  <div className="flex items-center border border-[#211C17]/20 rounded-xs bg-[#F8F6F0] px-1 py-0.5 shrink-0 min-h-[44px]">
+                  <div className="flex items-center border border-[#444444]/20 rounded-xs bg-[#D1C7B8] px-1 py-0.5 shrink-0 min-h-[44px]">
                     <button
                       onClick={() => setQuantity(Math.max(1, quantity - 1))}
-                      className="w-10 h-10 flex items-center justify-center text-[#5C5245] hover:text-[#211C17] cursor-pointer"
+                      className="w-10 h-10 flex items-center justify-center text-[#5C5245] hover:text-[#444444] cursor-pointer"
                       aria-label="Decrease quantity"
                     >
                       <svg className="w-3.5 h-3.5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <line x1="5" x2="19" y1="12" y2="12" />
                       </svg>
                     </button>
-                    <span className="px-3 text-sm font-bold text-[#211C17]" aria-live="polite">
+                    <span className="px-3 text-sm font-bold text-[#444444]" aria-live="polite">
                       {quantity}
                     </span>
                     <button
                       onClick={() => setQuantity(quantity + 1)}
-                      className="w-10 h-10 flex items-center justify-center text-[#5C5245] hover:text-[#211C17] cursor-pointer"
+                      className="w-10 h-10 flex items-center justify-center text-[#5C5245] hover:text-[#444444] cursor-pointer"
                       aria-label="Increase quantity"
                     >
                       <svg className="w-3.5 h-3.5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -194,13 +194,13 @@ export default function ProductDetailPage() {
                   {/* Mobile Wishlist (Artisanal Roast Blur Circular Pill) */}
                   <button
                     onClick={() => toggleWishlist(product.id)}
-                    className="sm:hidden w-11 h-11 rounded-full bg-[#211C17]/60 hover:bg-[#211C17]/90 text-white backdrop-blur-md border border-white/20 transition-all duration-200 shadow-xs cursor-pointer flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-[#B8B6A9] shrink-0 group/wishlist"
+                    className="sm:hidden w-11 h-11 rounded-full bg-[#211C17]/60 hover:bg-[#211C17]/90 text-white backdrop-blur-md border border-white/20 transition-all duration-200 shadow-xs cursor-pointer flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-[#C1BFB3] shrink-0 group/wishlist"
                     aria-label={isWishlisted ? `Remove ${product.name} from wishlist` : `Save ${product.name} to wishlist`}
                     aria-pressed={isWishlisted}
                   >
                     <svg
                       className={`w-4 h-4 transition-colors ${
-                        isWishlisted ? 'fill-[#B8B6A9] stroke-[#B8B6A9]' : 'fill-none stroke-white group-hover/wishlist:stroke-[#B8B6A9]'
+                        isWishlisted ? 'fill-[#C1BFB3] stroke-[#C1BFB3]' : 'fill-none stroke-white group-hover/wishlist:stroke-[#C1BFB3]'
                       }`}
                       viewBox="0 0 24 24"
                       strokeWidth="1.8"
@@ -228,13 +228,13 @@ export default function ProductDetailPage() {
                 {/* Desktop Wishlist (Artisanal Roast Blur Circular Pill) */}
                 <button
                   onClick={() => toggleWishlist(product.id)}
-                  className="hidden sm:inline-flex w-11 h-11 rounded-full bg-[#211C17]/60 hover:bg-[#211C17]/90 text-white backdrop-blur-md border border-white/20 transition-all duration-200 shadow-xs cursor-pointer items-center justify-center focus:outline-none focus:ring-2 focus:ring-[#B8B6A9] shrink-0 group/wishlist"
+                  className="hidden sm:inline-flex w-11 h-11 rounded-full bg-[#211C17]/60 hover:bg-[#211C17]/90 text-white backdrop-blur-md border border-white/20 transition-all duration-200 shadow-xs cursor-pointer items-center justify-center focus:outline-none focus:ring-2 focus:ring-[#C1BFB3] shrink-0 group/wishlist"
                   aria-label={isWishlisted ? `Remove ${product.name} from wishlist` : `Save ${product.name} to wishlist`}
                   aria-pressed={isWishlisted}
                 >
                   <svg
                     className={`w-4 h-4 transition-colors ${
-                      isWishlisted ? 'fill-[#B8B6A9] stroke-[#B8B6A9]' : 'fill-none stroke-white group-hover/wishlist:stroke-[#B8B6A9]'
+                      isWishlisted ? 'fill-[#C1BFB3] stroke-[#C1BFB3]' : 'fill-none stroke-white group-hover/wishlist:stroke-[#C1BFB3]'
                     }`}
                     viewBox="0 0 24 24"
                     strokeWidth="1.8"
@@ -254,7 +254,7 @@ export default function ProductDetailPage() {
         {/* Related Delights */}
         {related.length > 0 && (
           <div className="mt-16 sm:mt-24">
-            <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold tracking-[0.2em] uppercase text-[#211C17] mb-6">
+            <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold tracking-[0.2em] uppercase text-[#444444] mb-6">
               YOU MAY ALSO DESIRE
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

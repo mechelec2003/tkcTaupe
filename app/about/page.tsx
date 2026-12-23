@@ -37,12 +37,12 @@ export default function AboutPage() {
   const currentEra = eraStories[activeEra];
 
   return (
-    <div className="bg-[#F8F6F0] text-[#211C17]">
+    <div className="bg-[#D1C7B8] text-[#444444]">
       
       {/* ========================================================
           1. SPLIT HERO BANNER
           ======================================================== */}
-      <section className="border-b border-[#211C17]/10">
+      <section className="border-b border-[#444444]/10">
         <div className="grid grid-cols-1 lg:grid-cols-12 min-h-0 lg:min-h-[460px]">
           
           {/* Left: Who We Are Title Overlay on Signature TKC Patisserie Photo */}
@@ -60,7 +60,7 @@ export default function AboutPage() {
           </div>
 
           {/* Right: Hand-Drawn Solo Pastry Chef Outline Doodle Sketch */}
-          <div className="lg:col-span-6 relative overflow-hidden bg-[#FAF8F5] h-64 sm:h-80 lg:h-full">
+          <div className="lg:col-span-6 relative overflow-hidden bg-[#D1C7B8] h-64 sm:h-80 lg:h-full">
             <img
               src="/assets/illustrations/about_hero_solo_chef_doodle.jpg"
               alt="The Kreme Cakery Head Pastry Chef Outline Doodle Illustration"
@@ -74,19 +74,19 @@ export default function AboutPage() {
       {/* ========================================================
           2. OUR MISSION CARD (Soft Ecru Surface)
           ======================================================== */}
-      <section className="bg-[#FAF8F5] py-14 sm:py-24 px-4 sm:px-12 text-center border-b border-[#211C17]/10">
+      <section className="bg-[#D1C7B8] py-14 sm:py-24 px-4 sm:px-12 text-center border-b border-[#444444]/10">
         <div className="max-w-3xl mx-auto space-y-4 sm:space-y-6">
-          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#211C17]">
+          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#444444]">
             OUR MISSION
           </h2>
 
-          <p className="font-['EB_Garamond',serif] text-lg sm:text-2xl italic text-[#211C17] leading-relaxed font-normal max-w-2xl mx-auto">
+          <p className="font-['EB_Garamond',serif] text-lg sm:text-2xl italic text-[#444444] leading-relaxed font-normal max-w-2xl mx-auto">
             "The Kreme Cakery started as a humble dream—to make beautiful cakes with uncompromising ingredients and technique. We are here to make cakes that are rooted in craft and bold in flavour."
           </p>
 
           {/* Center Artisan Mission Emblem */}
           <div className="pt-2 sm:pt-4 flex justify-center">
-            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#FAF8F5] border-2 border-[#B8B6A9] flex items-center justify-center p-1 shadow-md transform hover:scale-105 transition-transform duration-300">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#D1C7B8] border-2 border-[#C1BFB3] flex items-center justify-center p-1 shadow-md transform hover:scale-105 transition-transform duration-300">
               <img
                 src="/assets/emblems/about_mission_emblem.png"
                 alt="The Kreme Cakery Artisan Mission Crest"
@@ -105,7 +105,7 @@ export default function AboutPage() {
           
           {/* Left Text */}
           <div className="lg:col-span-5 space-y-4 sm:space-y-6">
-            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#211C17]">
+            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#444444]">
               OUR CRAFT
             </h2>
 
@@ -127,7 +127,7 @@ export default function AboutPage() {
           </div>
 
           {/* Right Cake Platter Photo */}
-          <div className="lg:col-span-7 rounded-xl overflow-hidden border border-[#211C17]/15 shadow-xl">
+          <div className="lg:col-span-7 rounded-xl overflow-hidden border border-[#444444]/15 shadow-xl">
             <img
               src="/assets/menu/chocolate-tres-leches.jpg"
               alt="Our Craft - Slow-Soaked Tres Leches & Pure Vegetarian Patisserie Artistry"
@@ -144,11 +144,11 @@ export default function AboutPage() {
       {/* ========================================================
           4. INTERACTIVE JOURNEY TIMELINE TABS (Soft Ecru Surface)
           ======================================================== */}
-      <section className="bg-[#FAF8F5] py-14 sm:py-24 px-4 sm:px-12 border-b border-[#211C17]/10">
+      <section className="bg-[#D1C7B8] py-14 sm:py-24 px-4 sm:px-12 border-b border-[#444444]/10">
         <div className="max-w-6xl mx-auto">
           
           {/* Timeline Year Tabs */}
-          <div className="flex items-center gap-6 sm:gap-14 border-b border-[#211C17]/20 pb-3 sm:pb-4 mb-8 sm:mb-12 overflow-x-auto scrollbar-none font-['Cormorant_Garamond',serif]" role="tablist" aria-label="Atelier historical eras">
+          <div className="flex items-center gap-6 sm:gap-14 border-b border-[#444444]/20 pb-3 sm:pb-4 mb-8 sm:mb-12 overflow-x-auto scrollbar-none font-['Cormorant_Garamond',serif]" role="tablist" aria-label="Atelier historical eras">
             {(['late-2025', 'early-2026', 'year-one', 'future'] as const).map((era) => {
               const isSelected = activeEra === era;
               const label =
@@ -167,8 +167,8 @@ export default function AboutPage() {
                   onClick={() => setActiveEra(era)}
                   className={`text-xl sm:text-3xl font-semibold tracking-[0.14em] uppercase transition-colors cursor-pointer relative pb-2 min-h-[44px] inline-flex items-center ${
                     isSelected
-                      ? 'text-[#211C17] font-bold after:absolute after:bottom-[-17px] after:left-0 after:right-0 after:h-[2px] after:bg-[#211C17]'
-                      : 'text-[#5C5245] hover:text-[#211C17]'
+                      ? 'text-[#444444] font-bold after:absolute after:bottom-[-17px] after:left-0 after:right-0 after:h-[2px] after:bg-[#444444]'
+                      : 'text-[#5C5245] hover:text-[#444444]'
                   }`}
                 >
                   {label}
@@ -185,7 +185,7 @@ export default function AboutPage() {
               <span className="text-xs sm:text-sm font-['Cormorant_Garamond',serif] uppercase tracking-[0.22em] font-bold text-[#5C5245] block mb-2">
                 {currentEra.tag}
               </span>
-              <h3 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl lg:text-4xl font-bold uppercase tracking-[0.16em] text-[#211C17] leading-snug">
+              <h3 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl lg:text-4xl font-bold uppercase tracking-[0.16em] text-[#444444] leading-snug">
                 {currentEra.heading}
               </h3>
 
@@ -195,7 +195,7 @@ export default function AboutPage() {
             </div>
 
             {/* Era Image */}
-            <div className="lg:col-span-6 rounded-xl overflow-hidden border border-[#211C17]/15 shadow-xl max-h-[380px]">
+            <div className="lg:col-span-6 rounded-xl overflow-hidden border border-[#444444]/15 shadow-xl max-h-[380px]">
               <img
                 src={currentEra.image}
                 alt={currentEra.heading}

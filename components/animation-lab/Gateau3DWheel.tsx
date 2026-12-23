@@ -170,13 +170,13 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
   const activeProduct = items[active] || items[0];
 
   return (
-    <div className={`relative w-full rounded-xl overflow-hidden border border-[#BBAA9A]/40 bg-[#F8F6F0] shadow-sm flex flex-col ${className}`}>
+    <div className={`relative w-full rounded-xl overflow-hidden border border-[#C8B9AA]/40 bg-[#D1C7B8] shadow-sm flex flex-col ${className}`}>
       {/* Header bar */}
-      <div className="p-4 sm:p-5 border-b border-[#211C17]/10 bg-white/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-20">
+      <div className="p-4 sm:p-5 border-b border-[#444444]/10 bg-[#D1C7B8]/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-20">
         <div>
           <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#B8B6A9] animate-pulse" />
-            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#211C17]">
+            <span className="w-2.5 h-2.5 rounded-full bg-[#C1BFB3] animate-pulse" />
+            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#444444]">
               2. 3D Haute Gâteau Projective Drum
             </h3>
           </div>
@@ -194,8 +194,8 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
             }}
             className={`px-3 py-1.5 rounded-sm border transition-colors font-semibold cursor-pointer ${
               target.current === 0
-                ? 'bg-[#211C17] text-white border-[#211C17]'
-                : 'bg-white text-[#211C17] border-[#BBAA9A]/40 hover:bg-[#BBAA9A]/20'
+                ? 'bg-[#211C17] text-white border-[#444444]'
+                : 'bg-[#D1C7B8] text-[#444444] border-[#C8B9AA]/40 hover:bg-[#C8B9AA]/20'
             }`}
           >
             Orbital Ring (0)
@@ -207,8 +207,8 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
             }}
             className={`px-3 py-1.5 rounded-sm border transition-colors font-semibold cursor-pointer ${
               target.current >= 1
-                ? 'bg-[#211C17] text-white border-[#211C17]'
-                : 'bg-white text-[#211C17] border-[#BBAA9A]/40 hover:bg-[#BBAA9A]/20'
+                ? 'bg-[#211C17] text-white border-[#444444]'
+                : 'bg-[#D1C7B8] text-[#444444] border-[#C8B9AA]/40 hover:bg-[#C8B9AA]/20'
             }`}
           >
             3D Drum (1-{count})
@@ -220,7 +220,7 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
       <div
         ref={stageRef}
         tabIndex={0}
-        className="relative w-full h-[540px] sm:h-[620px] bg-gradient-to-b from-[#FAF8F5] to-[#EFECE4] overflow-hidden select-none cursor-grab active:cursor-grabbing outline-none"
+        className="relative w-full h-[540px] sm:h-[620px] bg-gradient-to-b from-[#D1C7B8] to-[#C9BFAE] overflow-hidden select-none cursor-grab active:cursor-grabbing outline-none"
         style={{ perspective: `${metrics.depth}px` }}
         onPointerDown={(e) => {
           drag.current = e.clientY;
@@ -245,10 +245,10 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
           ref={labelRef}
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center pointer-events-none transition-opacity duration-300 z-10"
         >
-          <span className="text-xs uppercase tracking-[0.24em] font-['Cormorant_Garamond',serif] font-bold text-[#BBAA9A]">
+          <span className="text-xs uppercase tracking-[0.24em] font-['Cormorant_Garamond',serif] font-bold text-[#C8B9AA]">
             Atelier Collection
           </span>
-          <h4 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl uppercase tracking-[0.16em] text-[#211C17] font-semibold mt-1">
+          <h4 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl uppercase tracking-[0.16em] text-[#444444] font-semibold mt-1">
             HAUTE PÂTISSERIE
           </h4>
           <span className="text-xs font-['EB_Garamond',serif] italic text-[#5C5245] block mt-1">
@@ -259,19 +259,19 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
         {/* Dynamic Drum Card Title Panel (Appears on Drum State) */}
         <div
           ref={titleRef}
-          className="absolute bottom-6 left-6 pointer-events-none transition-opacity duration-300 z-20 bg-white/90 backdrop-blur-xs p-4 rounded-xs border border-[#BBAA9A]/40 shadow-md max-w-xs"
+          className="absolute bottom-6 left-6 pointer-events-none transition-opacity duration-300 z-20 bg-[#D1C7B8]/90 backdrop-blur-xs p-4 rounded-xs border border-[#C8B9AA]/40 shadow-md max-w-xs"
         >
           <div className="flex items-center gap-2 mb-1">
             <span className="veg-mark" />
-            <span className="text-[10px] font-bold tracking-widest uppercase font-['Cormorant_Garamond',serif] text-[#BBAA9A]">
+            <span className="text-[10px] font-bold tracking-widest uppercase font-['Cormorant_Garamond',serif] text-[#C8B9AA]">
               Item {active + 1} of {count}
             </span>
           </div>
-          <h4 className="font-['Cormorant_Garamond',serif] text-lg font-bold text-[#211C17] leading-tight line-clamp-1">
+          <h4 className="font-['Cormorant_Garamond',serif] text-lg font-bold text-[#444444] leading-tight line-clamp-1">
             {activeProduct.name}
           </h4>
           <div className="flex items-center justify-between text-xs font-['Plus_Jakarta_Sans',sans-serif] mt-2">
-            <span className="font-bold text-[#211C17]">₹{activeProduct.price}</span>
+            <span className="font-bold text-[#444444]">₹{activeProduct.price}</span>
             <span className="text-[#5C5245] italic font-['EB_Garamond',serif]">
               {activeProduct.weight || 'Single Serve'}
             </span>
@@ -299,15 +299,15 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
                 }}
               >
                 {/* Scalable Card Face */}
-                <div className="w-full h-full bg-[#FAF8F5] rounded-xl border border-[#211C17]/15 shadow-xl overflow-hidden p-3.5 flex flex-col justify-between transition-transform duration-300">
-                  <div className="relative aspect-video w-full rounded-xs overflow-hidden bg-[#F8F6F0]">
+                <div className="w-full h-full bg-[#D1C7B8] rounded-xl border border-[#444444]/15 shadow-xl overflow-hidden p-3.5 flex flex-col justify-between transition-transform duration-300">
+                  <div className="relative aspect-video w-full rounded-xs overflow-hidden bg-[#D1C7B8]">
                     <img
                       src={prod.image}
                       alt={prod.name}
                       className="w-full h-full object-cover"
                     />
                     {prod.isBestseller && (
-                      <span className="absolute top-2 left-2 bg-[#B8B6A9] text-[#211C17] text-[9px] font-['Cormorant_Garamond',serif] font-bold tracking-widest uppercase px-2 py-0.5">
+                      <span className="absolute top-2 left-2 bg-[#C1BFB3] text-[#444444] text-[9px] font-['Cormorant_Garamond',serif] font-bold tracking-widest uppercase px-2 py-0.5">
                         Bestseller
                       </span>
                     )}
@@ -316,7 +316,7 @@ export const Gateau3DWheel: React.FC<{ className?: string }> = ({ className = ''
                     <span className="text-[10px] tracking-widest uppercase font-['Cormorant_Garamond',serif] text-[#5C5245] font-bold block">
                       {prod.category}
                     </span>
-                    <h5 className="font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold text-[#211C17] leading-snug line-clamp-1">
+                    <h5 className="font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold text-[#444444] leading-snug line-clamp-1">
                       {prod.name}
                     </h5>
                   </div>

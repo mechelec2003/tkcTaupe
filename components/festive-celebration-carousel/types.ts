@@ -26,13 +26,13 @@ export interface ShowcaseCard {
   bgColor?: string;
   /** Primary title text color class or CSS color string (e.g. 'text-white' or '#ffffff') */
   titleColor?: string;
-  /** Accent title highlight text color class or CSS color string (e.g. 'text-[#BBAA9A]' or '#BBAA9A') */
+  /** Accent title highlight text color class or CSS color string (e.g. 'text-[#C8B9AA]' or '#C8B9AA') */
   accentTextColor?: string;
   /** Description text color class or CSS color string (e.g. 'text-white/90' or 'rgba(255,255,255,0.9)') */
   descColor?: string;
-  /** CTA button background class or CSS color (e.g. 'bg-[#B8B6A9]' or '#B8B6A9') */
+  /** CTA button background class or CSS color (e.g. 'bg-[#C1BFB3]' or '#C1BFB3') */
   buttonBg?: string;
-  /** CTA button text color class or CSS color (e.g. 'text-[#211C17]' or '#211C17') */
+  /** CTA button text color class or CSS color (e.g. 'text-[#444444]' or '#211C17') */
   buttonTextColor?: string;
   /** CTA button hover background class or CSS color */
   buttonHoverBg?: string;
@@ -49,7 +49,7 @@ export interface ShowcaseCard {
 
 /**
  * Theme configuration to align the carousel with any parent website design system.
- * Supports both Tailwind utility classes (e.g. 'bg-[#FAF8F5]') and raw CSS values (e.g. '#FAF8F5').
+ * Supports both Tailwind utility classes (e.g. 'bg-[#D1C7B8]') and raw CSS values (e.g. '#D1C7B8').
  */
 export interface ShowcaseTheme {
   /** Theme display name (e.g. 'TKC Haute Hazelnut & Sand') */

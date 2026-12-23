@@ -15,8 +15,8 @@ export default function GlobalError({
   }, [error]);
 
   return (
-    <div className="min-h-[70vh] flex flex-col items-center justify-center px-4 py-16 text-center bg-[#F8F6F0] text-[#211C17]">
-      <span className="font-['Cormorant_Garamond',serif] text-5xl sm:text-7xl italic font-semibold text-[#BBAA9A] mb-2">
+    <div className="min-h-[70vh] flex flex-col items-center justify-center px-4 py-16 text-center bg-[#D1C7B8] text-[#444444]">
+      <span className="font-['Cormorant_Garamond',serif] text-5xl sm:text-7xl italic font-semibold text-[#C8B9AA] mb-2">
         Pâtisserie Atelier
       </span>
       <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.16em] mb-4">
@@ -34,7 +34,7 @@ export default function GlobalError({
         </button>
         <Link
           href="/"
-          className="px-6 py-3 rounded-xs bg-[#BBAA9A] hover:bg-[#B8B6A9] text-[#211C17] font-['Cormorant_Garamond',serif] uppercase tracking-widest text-xs font-bold transition-all shadow-xs"
+          className="px-6 py-3 rounded-xs bg-[#C8B9AA] hover:bg-[#C1BFB3] text-[#444444] font-['Cormorant_Garamond',serif] uppercase tracking-widest text-xs font-bold transition-all shadow-xs"
         >
           RETURN HOME
         </Link>

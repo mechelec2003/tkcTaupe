@@ -13,16 +13,16 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const { addToCart, wishlist, toggleWishlist } = useCart();
   const isWishlisted = wishlist.includes(product.id);
 
-  const starColor = 'fill-[#BBAA9A] text-[#BBAA9A]';
-  const titleHoverColor = 'group-hover/title:text-[#B8B6A9]';
-  const wishlistFocus = 'focus:ring-[#B8B6A9]';
+  const starColor = 'fill-[#C8B9AA] text-[#C8B9AA]';
+  const titleHoverColor = 'group-hover/title:text-[#C1BFB3]';
+  const wishlistFocus = 'focus:ring-[#C1BFB3]';
   const wishlistSvgColor = isWishlisted
-    ? 'fill-[#B8B6A9] stroke-[#B8B6A9]'
-    : 'fill-none stroke-white group-hover/wishlist:stroke-[#B8B6A9]';
-  const btnColor = 'bg-[#B8B6A9] hover:bg-[#BBAA9A] focus:ring-[#B8B6A9]';
+    ? 'fill-[#C1BFB3] stroke-[#C1BFB3]'
+    : 'fill-none stroke-white group-hover/wishlist:stroke-[#C1BFB3]';
+  const btnColor = 'bg-[#C1BFB3] hover:bg-[#C8B9AA] focus:ring-[#C1BFB3]';
 
   return (
-    <div className="group flex flex-col bg-[#F8F6F0] border border-[#211C17]/15 hover:border-[#211C17]/35 transition-all duration-300 hover:shadow-xl rounded-xl overflow-hidden relative">
+    <div className="group flex flex-col bg-[#D1C7B8] border border-[#444444]/15 hover:border-[#444444]/35 transition-all duration-300 hover:shadow-xl rounded-xl overflow-hidden relative">
       
       {/* Product Image Frame (Zero white background leak, dark neutral underlay) */}
       <div className="relative aspect-square w-full bg-[#211C17]/10 overflow-hidden">
@@ -38,7 +38,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         {/* Top Badges (Restored Original Bestseller Badge & Compact Pure Veg Logo Only) */}
         <div className="absolute top-2 left-2 sm:top-2.5 sm:left-2.5 flex flex-col gap-1 sm:gap-1.5 items-start z-10 pointer-events-none">
           {product.isBestseller && (
-            <span className="bg-[#BBAA9A] text-[#211C17] text-[9.5px] sm:text-[11px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.12em] sm:tracking-[0.16em] uppercase px-1.5 sm:px-2.5 py-0.5 rounded-xs shadow-xs">
+            <span className="bg-[#C8B9AA] text-[#444444] text-[9.5px] sm:text-[11px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.12em] sm:tracking-[0.16em] uppercase px-1.5 sm:px-2.5 py-0.5 rounded-xs shadow-xs">
               BESTSELLER
             </span>
           )}
@@ -73,14 +73,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         </button>
       </div>
 
-      {/* Card Details (Harmonious Artisan Ecru Background #F8F6F0) */}
-      <div className="p-3.5 sm:p-4.5 flex-1 flex flex-col justify-between bg-[#F8F6F0]">
+      {/* Card Details (Harmonious Artisan Ecru Background #D1C7B8) */}
+      <div className="p-3.5 sm:p-4.5 flex-1 flex flex-col justify-between bg-[#D1C7B8]">
         <div>
-          <div className="flex items-center justify-between text-xs text-[#211C17] mb-1.5">
+          <div className="flex items-center justify-between text-xs text-[#444444] mb-1.5">
             <span className="font-['Cormorant_Garamond',serif] text-[11px] sm:text-xs tracking-[0.16em] uppercase font-bold text-[#5C5245]">
               {product.category}
             </span>
-            <span className="flex items-center gap-1 shrink-0 font-['Plus_Jakarta_Sans',sans-serif] text-xs font-semibold text-[#211C17]">
+            <span className="flex items-center gap-1 shrink-0 font-['Plus_Jakarta_Sans',sans-serif] text-xs font-semibold text-[#444444]">
               <svg className={`w-3.5 h-3.5 ${starColor}`} viewBox="0 0 24 24">
                 <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
               </svg>
@@ -90,16 +90,16 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           </div>
 
           <Link href={`/product/${product.id}`} className="block group/title">
-            <h3 className={`font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#211C17] ${titleHoverColor} leading-snug line-clamp-2 min-h-[2.4rem] sm:min-h-[2.8rem] transition-colors mb-2`}>
+            <h3 className={`font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#444444] ${titleHoverColor} leading-snug line-clamp-2 min-h-[2.4rem] sm:min-h-[2.8rem] transition-colors mb-2`}>
               {product.name}
             </h3>
           </Link>
         </div>
 
         {/* Price & Action Row */}
-        <div className="pt-2.5 sm:pt-3 border-t border-[#211C17]/10 flex items-center justify-between gap-2">
+        <div className="pt-2.5 sm:pt-3 border-t border-[#444444]/10 flex items-center justify-between gap-2">
           <div>
-            <div className="font-['Plus_Jakarta_Sans',sans-serif] text-base sm:text-lg font-bold text-[#211C17] leading-none">
+            <div className="font-['Plus_Jakarta_Sans',sans-serif] text-base sm:text-lg font-bold text-[#444444] leading-none">
               ₹{product.price}
             </div>
             {product.weight && (
@@ -112,7 +112,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           <div className="flex items-center gap-1.5 shrink-0">
             <button
               onClick={() => addToCart(product)}
-              className={`px-3.5 sm:px-4 py-2 rounded-xs ${btnColor} text-[#211C17] border border-[#211C17]/15 transition-all shadow-xs cursor-pointer min-h-[40px] flex items-center gap-1.5 text-xs font-['Cormorant_Garamond',serif] font-bold tracking-[0.16em] uppercase focus:outline-none focus:ring-2 active:scale-95`}
+              className={`px-3.5 sm:px-4 py-2 rounded-xs ${btnColor} text-[#444444] border border-[#444444]/15 transition-all shadow-xs cursor-pointer min-h-[40px] flex items-center gap-1.5 text-xs font-['Cormorant_Garamond',serif] font-bold tracking-[0.16em] uppercase focus:outline-none focus:ring-2 active:scale-95`}
               aria-label={`Add ${product.name} to bag`}
             >
               <svg className="w-3.5 h-3.5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -125,7 +125,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
             <Link
               href={`/product/${product.id}`}
-              className="hidden sm:inline-flex px-2 py-2 min-h-[40px] items-center text-xs font-['Cormorant_Garamond',serif] tracking-[0.14em] uppercase font-bold text-[#5C5245] hover:text-[#211C17] transition-colors"
+              className="hidden sm:inline-flex px-2 py-2 min-h-[40px] items-center text-xs font-['Cormorant_Garamond',serif] tracking-[0.14em] uppercase font-bold text-[#5C5245] hover:text-[#444444] transition-colors"
               aria-label={`View details for ${product.name}`}
             >
               DETAILS →

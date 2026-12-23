@@ -62,21 +62,21 @@ export default function HomePage() {
   const bestsellers = PRODUCTS.filter((p) => p.isBestseller).slice(0, 4);
 
   return (
-    <div className="bg-[#F8F6F0] text-[#211C17] overflow-hidden landing-theme-swap">
+    <div className="bg-[#D1C7B8] text-[#444444] overflow-hidden landing-theme-swap">
       
       {/* ========================================================
-          1. MIAM 50/50 SPLIT HERO SECTION (Tony Taupe #BBAA9A + Crisp Dark Ink)
+          1. MIAM 50/50 SPLIT HERO SECTION (Tony Taupe #C8B9AA + Crisp Dark Ink)
           ======================================================== */}
-      <section className="relative w-full border-b border-[#211C17]/12 bg-[#BBAA9A]">
+      <section className="relative w-full border-b border-[#444444]/12 bg-[#C8B9AA]">
         <div className="grid grid-cols-1 md:grid-cols-12 min-h-0 md:min-h-[500px] lg:min-h-[650px]">
           
           {/* Left Hero Panel (Order 2 on mobile, Order 1 on desktop) */}
           <div className="md:col-span-5 order-2 md:order-1 flex flex-col justify-center items-center text-center p-6 py-10 sm:p-10 md:p-8 lg:p-16 space-y-4 sm:space-y-5 lg:space-y-6">
-            <h1 className="font-['Cormorant_Garamond',serif] text-[21px] sm:text-4xl lg:text-5xl font-normal text-[#211C17] tracking-[0.14em] sm:tracking-[0.18em] uppercase leading-tight max-w-md">
+            <h1 className="font-['Cormorant_Garamond',serif] text-[21px] sm:text-4xl lg:text-5xl font-normal text-[#444444] tracking-[0.14em] sm:tracking-[0.18em] uppercase leading-tight max-w-md">
               ONE YEAR OF BEING A PART OF YOUR CELEBRATIONS!
             </h1>
 
-            <p className="font-['EB_Garamond',serif] text-base sm:text-lg italic text-[#3E352C] max-w-sm leading-relaxed font-normal">
+            <p className="font-['EB_Garamond',serif] text-base sm:text-lg italic text-[#525252] max-w-sm leading-relaxed font-normal">
               Handcrafted pure vegetarian cakes &amp; desserts delivered chilled across Gurugram &amp; Delhi NCR.
             </p>
 
@@ -92,7 +92,7 @@ export default function HomePage() {
           </div>
 
           {/* Right Hero Image Panel (Order 1 on mobile, Order 2 on desktop) */}
-          <div className="md:col-span-7 order-1 md:order-2 relative aspect-[3/4] md:aspect-auto md:h-full md:min-h-[500px] lg:min-h-[650px] overflow-hidden bg-[#B8B6A9]">
+          <div className="md:col-span-7 order-1 md:order-2 relative aspect-[3/4] md:aspect-auto md:h-full md:min-h-[500px] lg:min-h-[650px] overflow-hidden bg-[#C1BFB3]">
             <picture className="block w-full h-full">
               <source media="(min-width: 768px)" srcSet={HERO_IMAGE.desktopSrc} />
               <img
@@ -103,7 +103,7 @@ export default function HomePage() {
                 fetchPriority="high"
               />
             </picture>
-            <div className="hidden md:block absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-[#BBAA9A]/35 to-transparent pointer-events-none" />
+            <div className="hidden md:block absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-[#C8B9AA]/35 to-transparent pointer-events-none" />
           </div>
 
         </div>
@@ -113,8 +113,8 @@ export default function HomePage() {
           2. OUR MENU — MIAM 6-CARD EDITORIAL PORTRAIT GRID
           ======================================================== */}
       <section className="py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
-        <div className="mb-8 sm:mb-12 border-b border-[#211C17]/15 pb-4">
-          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.18em] text-[#211C17]">
+        <div className="mb-8 sm:mb-12 border-b border-[#444444]/15 pb-4">
+          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.18em] text-[#444444]">
             OUR MENU
           </h2>
         </div>
@@ -126,7 +126,7 @@ export default function HomePage() {
               href={cat.link}
               className="group flex flex-col items-start cursor-pointer shrink-0 w-[56vw] max-w-[220px] snap-start md:w-auto md:max-w-none md:shrink"
             >
-              <div className="w-full aspect-[4/5] rounded-xs overflow-hidden bg-[#B8B6A9] mb-3 relative border border-[#211C17]/15 group-hover:border-[#211C17]/50 transition-colors shadow-xs">
+              <div className="w-full aspect-[4/5] rounded-xs overflow-hidden bg-[#C1BFB3] mb-3 relative border border-[#444444]/15 group-hover:border-[#444444]/50 transition-colors shadow-xs">
                 <img
                   src={cat.image}
                   alt={cat.title}
@@ -135,7 +135,7 @@ export default function HomePage() {
                 />
                 <div className="absolute inset-0 bg-[#211C17]/5 group-hover:bg-transparent transition-colors pointer-events-none" />
               </div>
-              <h3 className="font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold tracking-[0.12em] uppercase text-[#211C17] group-hover:text-[#6E5F51] transition-colors leading-snug">
+              <h3 className="font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold tracking-[0.12em] uppercase text-[#444444] group-hover:text-[#6E5F51] transition-colors leading-snug">
                 {cat.title}
               </h3>
               <p className="font-['EB_Garamond',serif] text-xs text-[#5C5245] line-clamp-1 mt-0.5 hidden sm:block">
@@ -147,9 +147,9 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================
-          3. 3 PILLARS / VALUES SECTION (Mindful Gray #B8B6A9 Band)
+          3. 3 PILLARS / VALUES SECTION (Mindful Gray #C1BFB3 Band)
           ======================================================== */}
-      <section className="bg-[#B8B6A9] py-14 sm:py-20 px-4 sm:px-12 border-y border-[#211C17]/12">
+      <section className="bg-[#C1BFB3] py-14 sm:py-20 px-4 sm:px-12 border-y border-[#444444]/12">
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-14 text-center">
             
@@ -158,15 +158,15 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_ingredient_sketch.png"
-                  alt="Pure Natural Ingredients French Outline Sketch"
+                  alt="Pure Natural Ingredients Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
-                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#211C17] mb-1.5">
+                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
                   PURE INGREDIENTS
                 </h3>
-                <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#3E352C] max-w-xs leading-relaxed">
+                <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
                   Pure seasonal fruits, roasted Piedmont hazelnuts &amp; 54% Belgian couverture chocolate.
                 </p>
               </div>
@@ -177,15 +177,15 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_family_sketch.png"
-                  alt="Family Heritage & Bespoke Care French Outline Sketch"
+                  alt="Family Heritage & Bespoke Care Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
-                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#211C17] mb-1.5">
+                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
                   FAMILY HERITAGE
                 </h3>
-                <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#3E352C] max-w-xs leading-relaxed">
+                <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
                   Proudly independent, self-funded, and baked fresh daily in DLF Phase 4, Gurugram.
                 </p>
               </div>
@@ -196,16 +196,16 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_craft_sketch.png"
-                  alt="French Pastry Artistry Outline Sketch"
+                  alt="Handcrafted Eggless Baking Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
-                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#211C17] mb-1.5">
-                  FRENCH ARTISTRY
+                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
+                  100% EGGLESS CRAFT
                 </h3>
-                <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#3E352C] max-w-xs leading-relaxed">
-                  Classical French patisserie perfected 100% eggless and gelatin-free for modern celebrations.
+                <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
+                  Handcrafted from scratch—100% eggless and gelatin-free for lighter, richer celebrations.
                 </p>
               </div>
             </div>
@@ -217,11 +217,11 @@ export default function HomePage() {
       {/* ========================================================
           4. ATELIER SPOTLIGHT · INSIDE OUR KITCHEN (Edge-to-Edge Muted Loop Reel)
           ======================================================== */}
-      <section className="relative w-full bg-[#BBAA9A] border-y border-[#211C17]/15 overflow-hidden">
+      <section className="relative w-full bg-[#C8B9AA] border-y border-[#444444]/15 overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-12 min-h-0 md:min-h-[540px] lg:min-h-[620px]">
           
           {/* Left: Edge-to-Edge Seamless Atelier Kitchen Film (Muted, Auto-Loop, Zero Controls) */}
-          <div className="md:col-span-5 lg:col-span-5 relative h-[460px] sm:h-[540px] md:h-full overflow-hidden bg-[#B8B6A9]">
+          <div className="md:col-span-5 lg:col-span-5 relative h-[460px] sm:h-[540px] md:h-full overflow-hidden bg-[#C1BFB3]">
             <video
               src="/assets/hero/tkc_craft_reel.mp4"
               autoPlay
@@ -233,20 +233,20 @@ export default function HomePage() {
               aria-hidden="true"
               className="w-full h-full object-cover object-center pointer-events-none select-none"
             />
-            <div className="hidden md:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#BBAA9A]/35 to-transparent pointer-events-none" />
+            <div className="hidden md:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#C8B9AA]/35 to-transparent pointer-events-none" />
           </div>
 
           {/* Right: Craft Statement */}
-          <div className="md:col-span-7 lg:col-span-7 flex flex-col justify-center items-center md:items-start text-center md:text-left text-[#211C17] p-8 py-12 sm:p-12 lg:p-20 space-y-5 sm:space-y-6">
-            <span className="inline-block font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.24em] text-[#211C17]">
+          <div className="md:col-span-7 lg:col-span-7 flex flex-col justify-center items-center md:items-start text-center md:text-left text-[#444444] p-8 py-12 sm:p-12 lg:p-20 space-y-5 sm:space-y-6">
+            <span className="inline-block font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.24em] text-[#444444]">
               INSIDE OUR GURUGRAM ATELIER
             </span>
 
-            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl italic font-semibold leading-tight text-[#211C17] max-w-2xl">
+            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl italic font-semibold leading-tight text-[#444444] max-w-2xl">
               Atelier Kreme is a quiet devotion to pure vegetarian craftsmanship and honest French pastry.
             </h2>
 
-            <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#3E352C] max-w-xl leading-relaxed font-normal">
+            <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#525252] max-w-xl leading-relaxed font-normal">
               From slow-simmered berry compotes and velvety whipped cream rings to hand-placed 24K gold leaf, every cake leaves our Gurugram kitchen fresh and 100% eggless.
             </p>
           </div>
@@ -258,7 +258,7 @@ export default function HomePage() {
           5. BESTSELLERS SHOWCASE SECTION (Clean Editorial Cards)
           ======================================================== */}
       <section id="bestsellers" className="py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
-        <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl font-normal uppercase tracking-[0.14em] text-[#211C17] mb-6 sm:mb-8 text-left">
+        <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl font-normal uppercase tracking-[0.14em] text-[#444444] mb-6 sm:mb-8 text-left">
           BESTSELLERS
         </h2>
 
@@ -269,7 +269,7 @@ export default function HomePage() {
               href={`/product/${product.id}`}
               className="group block shrink-0 w-[62vw] max-w-[260px] md:w-auto md:max-w-none md:shrink snap-start"
             >
-              <div className="w-full aspect-[4/5] overflow-hidden bg-[#EFECE4] mb-2.5">
+              <div className="w-full aspect-[4/5] overflow-hidden bg-[#C9BFAE] mb-2.5">
                 <img
                   src={product.image}
                   alt={product.name}
@@ -277,7 +277,7 @@ export default function HomePage() {
                   loading="lazy"
                 />
               </div>
-              <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-medium text-[#211C17] group-hover:text-[#5C5245] transition-colors leading-snug line-clamp-2">
+              <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-medium text-[#444444] group-hover:text-[#5C5245] transition-colors leading-snug line-clamp-2">
                 {product.name}
               </h3>
             </Link>
@@ -286,7 +286,7 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================
-          6. INTERACTIVE TESTIMONIALS TIMELINE (Tony Taupe #BBAA9A)
+          6. INTERACTIVE TESTIMONIALS TIMELINE (Tony Taupe #C8B9AA)
           ======================================================== */}
       <ReviewTimeline />
 
@@ -295,7 +295,7 @@ export default function HomePage() {
           ======================================================== */}
       <section className="py-14 sm:py-24 px-4 sm:px-12 max-w-4xl mx-auto">
         <div className="space-y-4 sm:space-y-6 text-left">
-          <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl lg:text-4xl font-normal tracking-[0.14em] uppercase text-[#211C17] leading-snug">
+          <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl lg:text-4xl font-normal tracking-[0.14em] uppercase text-[#444444] leading-snug">
             HI! I’M BHAVVYA AGGARWAL, FOUNDER OF THE KREME CAKERY!
           </h2>
 

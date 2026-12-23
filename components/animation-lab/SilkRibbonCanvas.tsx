@@ -261,7 +261,7 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
 
       if (wireframe) {
         // Wireframe debug view
-        ctx.strokeStyle = '#BBAA9A';
+        ctx.strokeStyle = '#C8B9AA';
         ctx.lineWidth = 1;
         for (let k = 0; k < springs.length; k++) {
           const s = springs[k];
@@ -284,7 +284,7 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
             const dY = pBL.y - pTL.y;
             const fold = Math.sin((pTL.x - pTL.homeX) * 0.15) * 0.2;
 
-            // Palette gradient: Hazelnut #BBAA9A -> Sand #B8B6A9 -> Ecru #F8F6F0
+            // Palette gradient: Hazelnut #C8B9AA -> Sand #C1BFB3 -> Ecru #D1C7B8
             const vRatio = r / (rows - 1);
             const light = Math.max(0.7, Math.min(1.15, 1 + fold));
 
@@ -324,7 +324,7 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
         ctx.stroke();
 
         // Brass endcaps
-        ctx.fillStyle = '#B8B6A9';
+        ctx.fillStyle = '#C1BFB3';
         ctx.beginPath();
         ctx.arc(first.x - 20, first.y - 2, 6, 0, Math.PI * 2);
         ctx.arc(last.x + 20, last.y - 2, 6, 0, Math.PI * 2);
@@ -367,14 +367,14 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
   return (
     <div
       ref={containerRef}
-      className={`relative w-full rounded-xl overflow-hidden border border-[#BBAA9A]/40 bg-[#F8F6F0] shadow-sm flex flex-col ${className}`}
+      className={`relative w-full rounded-xl overflow-hidden border border-[#C8B9AA]/40 bg-[#D1C7B8] shadow-sm flex flex-col ${className}`}
     >
       {/* Top Header / Meta Bar */}
-      <div className="p-4 sm:p-5 border-b border-[#211C17]/10 bg-white/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-10">
+      <div className="p-4 sm:p-5 border-b border-[#444444]/10 bg-[#D1C7B8]/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-10">
         <div>
           <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#BBAA9A] animate-pulse" />
-            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#211C17]">
+            <span className="w-2.5 h-2.5 rounded-full bg-[#C8B9AA] animate-pulse" />
+            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#444444]">
               1. Kinetic Silk Ribbon Engine
             </h3>
           </div>
@@ -386,7 +386,7 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
         {/* Live Controls */}
         <div className="flex flex-wrap items-center gap-3 text-xs font-['Plus_Jakarta_Sans',sans-serif]">
           {/* Wind strength slider */}
-          <div className="flex items-center gap-2 bg-[#F8F6F0] px-3 py-1.5 rounded-sm border border-[#BBAA9A]/30">
+          <div className="flex items-center gap-2 bg-[#D1C7B8] px-3 py-1.5 rounded-sm border border-[#C8B9AA]/30">
             <span className="text-[#5C5245] font-medium">Wind:</span>
             <input
               type="range"
@@ -395,13 +395,13 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
               step="0.1"
               value={windStrength}
               onChange={(e) => setWindStrength(parseFloat(e.target.value))}
-              className="w-18 accent-[#BBAA9A] cursor-pointer"
+              className="w-18 accent-[#C8B9AA] cursor-pointer"
             />
-            <span className="font-bold text-[#211C17] w-6">{windStrength.toFixed(1)}x</span>
+            <span className="font-bold text-[#444444] w-6">{windStrength.toFixed(1)}x</span>
           </div>
 
           {/* Speed slider */}
-          <div className="flex items-center gap-2 bg-[#F8F6F0] px-3 py-1.5 rounded-sm border border-[#BBAA9A]/30">
+          <div className="flex items-center gap-2 bg-[#D1C7B8] px-3 py-1.5 rounded-sm border border-[#C8B9AA]/30">
             <span className="text-[#5C5245] font-medium">Speed:</span>
             <input
               type="range"
@@ -410,9 +410,9 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
               step="0.1"
               value={animSpeed}
               onChange={(e) => setAnimSpeed(parseFloat(e.target.value))}
-              className="w-18 accent-[#BBAA9A] cursor-pointer"
+              className="w-18 accent-[#C8B9AA] cursor-pointer"
             />
-            <span className="font-bold text-[#211C17] w-6">{animSpeed.toFixed(1)}x</span>
+            <span className="font-bold text-[#444444] w-6">{animSpeed.toFixed(1)}x</span>
           </div>
 
           {/* Wireframe toggle */}
@@ -420,8 +420,8 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
             onClick={() => setWireframe(!wireframe)}
             className={`px-3 py-1.5 rounded-sm border transition-colors cursor-pointer font-semibold ${
               wireframe
-                ? 'bg-[#211C17] text-white border-[#211C17]'
-                : 'bg-white text-[#211C17] border-[#BBAA9A]/40 hover:bg-[#BBAA9A]/20'
+                ? 'bg-[#211C17] text-white border-[#444444]'
+                : 'bg-[#D1C7B8] text-[#444444] border-[#C8B9AA]/40 hover:bg-[#C8B9AA]/20'
             }`}
           >
             {wireframe ? 'Shaded View' : 'Wireframe'}
@@ -430,7 +430,7 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
           {/* Reset button */}
           <button
             onClick={handleReset}
-            className="px-3 py-1.5 rounded-sm border border-[#BBAA9A]/40 bg-white hover:bg-[#BBAA9A]/20 text-[#211C17] transition-colors cursor-pointer font-semibold"
+            className="px-3 py-1.5 rounded-sm border border-[#C8B9AA]/40 bg-[#D1C7B8] hover:bg-[#C8B9AA]/20 text-[#444444] transition-colors cursor-pointer font-semibold"
           >
             Reset Mesh
           </button>
@@ -438,7 +438,7 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
       </div>
 
       {/* Canvas Interactive Simulation Stage */}
-      <div className="relative w-full h-[420px] sm:h-[480px] bg-gradient-to-b from-[#F8F6F0] via-[#F2EDE2] to-[#EBE4D5] cursor-crosshair overflow-hidden">
+      <div className="relative w-full h-[420px] sm:h-[480px] bg-gradient-to-b from-[#D1C7B8] via-[#F2EDE2] to-[#EBE4D5] cursor-crosshair overflow-hidden">
         <canvas
           ref={canvasRef}
           onMouseMove={handleMouseMove}
@@ -449,7 +449,7 @@ export const SilkRibbonCanvas: React.FC<SilkRibbonCanvasProps> = ({
 
         {/* Hover Hint Overlay */}
         <div
-          className={`absolute bottom-4 left-4 pointer-events-none transition-opacity duration-300 bg-white/90 backdrop-blur-xs px-3 py-1.5 rounded-xs border border-[#211C17]/10 text-xs font-['EB_Garamond',serif] italic text-[#5C5245] ${
+          className={`absolute bottom-4 left-4 pointer-events-none transition-opacity duration-300 bg-[#D1C7B8]/90 backdrop-blur-xs px-3 py-1.5 rounded-xs border border-[#444444]/10 text-xs font-['EB_Garamond',serif] italic text-[#5C5245] ${
             isHovered ? 'opacity-40' : 'opacity-100'
           }`}
         >

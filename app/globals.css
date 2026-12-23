@@ -1,50 +1,50 @@
 @import "tailwindcss";
 
 @theme {
-  /* Sherwin Williams Tony Taupe (#BBAA9A) & Mindful Gray (#B8B6A9) Palette Tokens */
-  --color-tony-taupe: #BBAA9A;
-  --color-mindful-gray: #B8B6A9;
-  --color-canvas-hazelnut: #BBAA9A;
-  --color-canvas-sand: #B8B6A9;
-  --color-canvas-ecru: #F8F6F0;
-  --color-canvas-white: #ffffff;
-  --color-surface-soft: #FAF8F5;
-  --color-surface-ecru: #EFECE4;
+  /* Sherwin Williams Tony Taupe (#C8B9AA) & Mindful Gray (#C1BFB3) Palette Tokens */
+  --color-tony-taupe: #C8B9AA;
+  --color-mindful-gray: #C1BFB3;
+  --color-canvas-hazelnut: #C8B9AA;
+  --color-canvas-sand: #C1BFB3;
+  --color-canvas-ecru: #D1C7B8;
+  --color-canvas-white: #D1C7B8;
+  --color-surface-soft: #D1C7B8;
+  --color-surface-ecru: #C9BFAE;
 
-  --color-hazelnut: #BBAA9A;
-  --color-hazelnut-hover: #B8B6A9;
-  --color-sand: #B8B6A9;
-  --color-sand-hover: #9F9D90;
+  --color-hazelnut: #C8B9AA;
+  --color-hazelnut-hover: #C1BFB3;
+  --color-sand: #C1BFB3;
+  --color-sand-hover: #ACA99D;
 
-  --color-khaki-primary: #BBAA9A;
-  --color-khaki-hover: #B8B6A9;
-  --color-khaki-companion: #BBAA9A;
-  --color-khaki-dark: #211C17;
-  --color-khaki-subtle: #F8F6F0;
+  --color-khaki-primary: #C8B9AA;
+  --color-khaki-hover: #C1BFB3;
+  --color-khaki-companion: #C8B9AA;
+  --color-khaki-dark: #444444;
+  --color-khaki-subtle: #D1C7B8;
 
-  --color-ribbon-secondary: #B8B6A9;
-  --color-ribbon-hover: #9F9D90;
-  --color-ribbon-soft: #F3EFE6;
+  --color-ribbon-secondary: #C1BFB3;
+  --color-ribbon-hover: #ACA99D;
+  --color-ribbon-soft: #D1C7B8;
 
-  --color-badge-secondary: #B8B6A9;
-  --color-badge-hover: #9F9D90;
-  --color-badge-soft: #F8F6F0;
+  --color-badge-secondary: #C1BFB3;
+  --color-badge-hover: #ACA99D;
+  --color-badge-soft: #D1C7B8;
 
   /* High-Contrast Deep Roast Ink & Editorial Taupe */
-  --color-ink-primary: #211C17;
+  --color-ink-primary: #444444;
   --color-ink-muted: #5C5245;
-  --color-ink-rich: #3E352C;
+  --color-ink-rich: #525252;
   --color-ink-faint: #8C8173;
   --color-ink-inverted: #FFFFFF;
 
   /* Borders & Accents */
-  --color-khaki-border: rgba(187, 170, 154, 0.4);
+  --color-khaki-border: rgba(200, 185, 170, 0.4);
   --color-divider-line: rgba(33, 28, 23, 0.12);
   --color-border-subtle: rgba(33, 28, 23, 0.15);
   --color-border-medium: rgba(33, 28, 23, 0.25);
   --color-border-strong: rgba(33, 28, 23, 0.35);
-  --color-border-hazelnut: rgba(187, 170, 154, 0.40);
-  --color-border-sand: #B8B6A9;
+  --color-border-hazelnut: rgba(200, 185, 170, 0.40);
+  --color-border-sand: #C1BFB3;
   --color-border-white: rgba(255, 255, 255, 0.20);
   --color-emerald-veg: #005243;
 
@@ -71,8 +71,8 @@
   body {
     margin: 0;
     padding: 0;
-    background-color: #F8F6F0;
-    color: #211C17;
+    background-color: #D1C7B8;
+    color: #444444;
     font-family: var(--font-serif-prose);
     font-variant-numeric: lining-nums;
     font-feature-settings: "lnum" 1;
@@ -83,7 +83,7 @@
 
   /* Headings: Elegant, unhurried, generous tracking */
   h1, h2, h3, h4, h5, h6 {
-    color: #211C17;
+    color: #444444;
     font-family: var(--font-serif-headline);
     font-weight: 500;
     line-height: 1.25;
@@ -92,8 +92,8 @@
 
   /* Themed browser text selection from palette */
   ::selection {
-    background-color: #BBAA9A;
-    color: #211C17;
+    background-color: #C8B9AA;
+    color: #444444;
   }
 
   /* Custom palette scrollbar */
@@ -102,14 +102,14 @@
     height: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: #F8F6F0;
+    background: #D1C7B8;
   }
   ::-webkit-scrollbar-thumb {
-    background: #BBAA9A;
+    background: #C8B9AA;
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #B8B6A9;
+    background: #C1BFB3;
   }
   /* Minimum 16px font-size on mobile text inputs prevents automatic iOS Safari viewport zoom */
   @media (max-width: 639px) {
@@ -147,10 +147,10 @@
   background-color: #005243;
 }
 
-/* Signature White Rectangular Button with Khaki Accents */
+/* Signature Accessible Beige Rectangular Button with Taupe Accents */
 .btn-miam-rect {
-  background-color: #ffffff;
-  color: #211C17;
+  background-color: #D1C7B8;
+  color: #444444;
   font-family: var(--font-serif-headline);
   font-size: 0.8125rem;
   font-weight: 600;
@@ -161,8 +161,8 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border: 1px solid rgba(33, 28, 23, 0.14);
-  box-shadow: 0 4px 16px rgba(33, 28, 23, 0.05);
+  border: 1px solid rgba(68, 68, 68, 0.22);
+  box-shadow: 0 4px 16px rgba(33, 28, 23, 0.07);
   transition: all 0.25s ease;
   cursor: pointer;
 }
@@ -174,23 +174,23 @@
   }
 }
 .btn-miam-rect:hover {
-  background-color: #BBAA9A;
-  border-color: #211C17;
-  color: #211C17;
+  background-color: #C8B9AA;
+  border-color: #444444;
+  color: #444444;
   transform: translateY(-1.5px);
-  box-shadow: 0 8px 20px rgba(187, 170, 154, 0.35);
+  box-shadow: 0 8px 20px rgba(200, 185, 170, 0.35);
 }
 
-/* Scoped Landing Page Hover: Under swapped Hazelnut #BBAA9A background, buttons hover to Sand #B8B6A9 */
+/* Scoped Landing Page Hover: Under swapped Hazelnut #C8B9AA background, buttons hover to Sand #C1BFB3 */
 .landing-theme-swap .btn-miam-rect:hover {
-  background-color: #B8B6A9;
-  box-shadow: 0 8px 20px rgba(184, 182, 169, 0.35);
+  background-color: #C1BFB3;
+  box-shadow: 0 8px 20px rgba(193, 191, 179, 0.35);
 }
 
 /* Primary Hazelnut CTA Button */
 .btn-miam-rose, .btn-miam-bronze {
-  background-color: #BBAA9A;
-  color: #211C17;
+  background-color: #C8B9AA;
+  color: #444444;
   font-family: var(--font-serif-headline);
   font-size: 0.8125rem;
   font-weight: 700;
@@ -206,16 +206,16 @@
   border: 1px solid rgba(33, 28, 23, 0.2);
 }
 .btn-miam-rose:hover, .btn-miam-bronze:hover {
-  background-color: #B8B6A9;
-  color: #211C17;
+  background-color: #C1BFB3;
+  color: #444444;
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(184, 182, 169, 0.35);
+  box-shadow: 0 6px 18px rgba(193, 191, 179, 0.35);
 }
 
 /* Sand Card Action Button (ADD) & Filter Pill Button */
 .btn-miam-sand, .btn-miam-action {
-  background-color: #B8B6A9;
-  color: #211C17;
+  background-color: #C1BFB3;
+  color: #444444;
   font-family: var(--font-serif-headline);
   font-size: 0.75rem;
   font-weight: 700;
@@ -233,15 +233,15 @@
   box-shadow: 0 2px 6px rgba(33, 28, 23, 0.04);
 }
 .btn-miam-sand:hover, .btn-miam-action:hover {
-  background-color: #BBAA9A;
-  color: #211C17;
+  background-color: #C8B9AA;
+  color: #444444;
   transform: translateY(-0.5px);
-  box-shadow: 0 4px 12px rgba(187, 170, 154, 0.3);
+  box-shadow: 0 4px 12px rgba(200, 185, 170, 0.3);
 }
 
 /* Standardized French Pâtisserie Card Surface */
 .card-miam-ecru {
-  background-color: #F8F6F0;
+  background-color: #D1C7B8;
   border: 1px solid rgba(33, 28, 23, 0.15);
   border-radius: 0.75rem;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -276,12 +276,12 @@
     height: 0;
     border-top: 9px solid transparent;
     border-bottom: 9px solid transparent;
-    border-right: 11px solid #F8F6F0;
+    border-right: 11px solid #D1C7B8;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     z-index: 10;
   }
   .review-bubble.active-bubble::before {
-    border-right-color: #FFFFFF;
+    border-right-color: #D1C7B8;
     left: -12px;
     border-top-width: 10px;
     border-bottom-width: 10px;
@@ -297,7 +297,7 @@
     height: 0;
     border-top: 12px solid transparent;
     border-bottom: 12px solid transparent;
-    border-right: 15px solid #B8B6A9;
+    border-right: 15px solid #C1BFB3;
     z-index: 5;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   }

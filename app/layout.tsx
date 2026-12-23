@@ -60,7 +60,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="bg-[#F8F6F0] text-[#211C17] antialiased selection:bg-[#BBAA9A] selection:text-[#211C17] overflow-x-clip min-w-0">
+      <body className="bg-[#D1C7B8] text-[#444444] antialiased selection:bg-[#C8B9AA] selection:text-[#444444] overflow-x-clip min-w-0">
         <ClientShell>{children}</ClientShell>
       </body>
     </html>

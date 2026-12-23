@@ -99,16 +99,16 @@ function StoreContent() {
   };
 
   return (
-    <div className="bg-[#F8F6F0] min-h-screen text-[#211C17]">
+    <div className="bg-[#D1C7B8] min-h-screen text-[#444444]">
       
       {/* ========================================================
-          CATALOG SPLIT HEADER BANNER (Warm French Hazelnut #BBAA9A)
+          CATALOG SPLIT HEADER BANNER (Warm French Hazelnut #C8B9AA)
           ======================================================== */}
-      <section className="bg-[#BBAA9A] border-b border-[#211C17]/15">
+      <section className="bg-[#C8B9AA] border-b border-[#444444]/15">
         <div className="grid grid-cols-1 lg:grid-cols-12 min-h-0 lg:min-h-[360px]">
           
           {/* Left: Flatlay Photography */}
-          <div className="lg:col-span-6 relative overflow-hidden bg-[#BBAA9A] h-48 sm:h-64 lg:h-full">
+          <div className="lg:col-span-6 relative overflow-hidden bg-[#C8B9AA] h-48 sm:h-64 lg:h-full">
             <img
               src="/assets/variant4/catalog_flatlay.jpg"
               alt="Artisanal Patisserie Flatlay"
@@ -116,12 +116,12 @@ function StoreContent() {
             />
           </div>
 
-          {/* Right: Editorial Title Panel (Warm Hazelnut #BBAA9A) */}
+          {/* Right: Editorial Title Panel (Warm Hazelnut #C8B9AA) */}
           <div className="lg:col-span-6 flex flex-col justify-center items-center text-center p-6 py-10 sm:p-14">
             <span className="font-['Cormorant_Garamond',serif] text-xs sm:text-sm tracking-[0.22em] uppercase font-bold text-[#5C5245] block mb-2">
               LA COLLECTION
             </span>
-            <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#211C17] mb-3">
+            <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#444444] mb-3">
               {getPageTitle()}
             </h1>
             <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] max-w-lg leading-relaxed mb-6 font-normal">
@@ -132,7 +132,7 @@ function StoreContent() {
             <div className="flex items-center gap-2 text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] text-[#5C5245] font-bold">
               <span>Home</span>
               <span>·</span>
-              <span className="text-[#211C17]">Online Atelier Store</span>
+              <span className="text-[#444444]">Online Atelier Store</span>
             </div>
           </div>
 
@@ -140,9 +140,9 @@ function StoreContent() {
       </section>
 
       {/* ========================================================
-          CATEGORY FILTER BAR & CONTROLS (Canvas Ecru #F8F6F0)
+          CATEGORY FILTER BAR & CONTROLS (Canvas Ecru #D1C7B8)
           ======================================================== */}
-      <div className="md:sticky md:top-[64px] lg:top-[72px] z-30 bg-[#F8F6F0]/95 backdrop-blur-md border-b border-[#211C17]/10 py-4 sm:py-5 px-3.5 sm:px-8">
+      <div className="md:sticky md:top-[64px] lg:top-[72px] z-30 bg-[#D1C7B8]/95 backdrop-blur-md border-b border-[#444444]/10 py-4 sm:py-5 px-3.5 sm:px-8">
         <div className="max-w-7xl mx-auto flex flex-col gap-3.5">
           
           {/* Category Pills - Clean centered wrap so every category stays visible without horizontal scrollbars */}
@@ -170,10 +170,10 @@ function StoreContent() {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`px-4 sm:px-5 py-2 min-h-[42px] whitespace-nowrap transition-colors rounded-full cursor-pointer inline-flex items-center font-['Cormorant_Garamond',serif] text-[13px] sm:text-[14px] font-bold tracking-[0.07em] border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#211C17]/40 ${
+                  className={`px-4 sm:px-5 py-2 min-h-[42px] whitespace-nowrap transition-colors rounded-full cursor-pointer inline-flex items-center font-['Cormorant_Garamond',serif] text-[13px] sm:text-[14px] font-bold tracking-[0.07em] border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#444444]/40 ${
                     isActive
-                      ? 'bg-[#BBAA9A] text-[#211C17] border-[#211C17]/30'
-                      : 'bg-[#FAF8F5] text-[#4A4036] hover:text-[#211C17] hover:bg-[#BBAA9A]/25 border-[#211C17]/15'
+                      ? 'bg-[#C8B9AA] text-[#444444] border-[#444444]/30'
+                      : 'bg-[#D1C7B8] text-[#525252] hover:text-[#444444] hover:bg-[#C8B9AA]/25 border-[#444444]/15'
                   }`}
                 >
                   {cat.label}
@@ -183,7 +183,7 @@ function StoreContent() {
           </div>
 
           {/* Utility Row: Bespoke Sort Dropdown & Grid Switcher */}
-          <div className="flex items-center justify-end gap-3 pt-2.5 border-t border-[#211C17]/10">
+          <div className="flex items-center justify-end gap-3 pt-2.5 border-t border-[#444444]/10">
             
             {/* Bespoke Atelier Sort Dropdown */}
             <div className="relative flex items-center gap-2" ref={sortRef}>
@@ -196,11 +196,11 @@ function StoreContent() {
                 aria-haspopup="listbox"
                 aria-expanded={sortOpen}
                 aria-label="Sort products by"
-                className="bg-[#FAF8F5] border border-[#211C17]/20 hover:border-[#211C17]/40 rounded-lg px-3.5 py-2 min-h-[40px] text-[13.5px] sm:text-sm font-['Cormorant_Garamond',serif] text-[#211C17] font-bold tracking-[0.05em] inline-flex items-center justify-between gap-3 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#211C17]/40"
+                className="bg-[#D1C7B8] border border-[#444444]/20 hover:border-[#444444]/40 rounded-lg px-3.5 py-2 min-h-[40px] text-[13.5px] sm:text-sm font-['Cormorant_Garamond',serif] text-[#444444] font-bold tracking-[0.05em] inline-flex items-center justify-between gap-3 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#444444]/40"
               >
                 <span>{SORT_OPTIONS.find((opt) => opt.id === selectedSort)?.label}</span>
                 <svg
-                  className={`w-3.5 h-3.5 stroke-[#211C17] fill-none transition-transform duration-200 shrink-0 ${
+                  className={`w-3.5 h-3.5 stroke-[#444444] fill-none transition-transform duration-200 shrink-0 ${
                     sortOpen ? 'rotate-180' : ''
                   }`}
                   viewBox="0 0 24 24"
@@ -216,7 +216,7 @@ function StoreContent() {
                 <ul
                   role="listbox"
                   aria-label="Sort options"
-                  className="absolute right-0 top-full mt-1.5 w-52 bg-[#FAF8F5] border border-[#211C17]/20 rounded-xl shadow-lg py-1.5 z-50"
+                  className="absolute right-0 top-full mt-1.5 w-52 bg-[#D1C7B8] border border-[#444444]/20 rounded-xl shadow-lg py-1.5 z-50"
                 >
                   {SORT_OPTIONS.map((opt) => {
                     const active = selectedSort === opt.id;
@@ -230,14 +230,14 @@ function StoreContent() {
                           }}
                           className={`w-full text-left px-4 py-2.5 text-[14px] font-['Cormorant_Garamond',serif] tracking-[0.04em] flex items-center justify-between cursor-pointer transition-colors ${
                             active
-                              ? 'bg-[#BBAA9A]/30 text-[#211C17] font-bold'
-                              : 'text-[#211C17] hover:bg-[#BBAA9A]/15 font-semibold'
+                              ? 'bg-[#C8B9AA]/30 text-[#444444] font-bold'
+                              : 'text-[#444444] hover:bg-[#C8B9AA]/15 font-semibold'
                           }`}
                         >
                           <span>{opt.label}</span>
                           {active && (
                             <svg
-                              className="w-3.5 h-3.5 stroke-[#211C17] fill-none shrink-0"
+                              className="w-3.5 h-3.5 stroke-[#444444] fill-none shrink-0"
                               viewBox="0 0 24 24"
                               strokeWidth="2.4"
                               strokeLinecap="round"
@@ -255,11 +255,11 @@ function StoreContent() {
             </div>
 
             {/* Grid Column Toggles */}
-            <div className="hidden sm:flex items-center gap-1 border border-[#211C17]/15 rounded-lg p-0.5 bg-[#FAF8F5]" role="group" aria-label="Catalog layout display options">
+            <div className="hidden sm:flex items-center gap-1 border border-[#444444]/15 rounded-lg p-0.5 bg-[#D1C7B8]" role="group" aria-label="Catalog layout display options">
               <button
                 onClick={() => setGridCols(4)}
                 className={`w-9 h-9 flex items-center justify-center rounded-xs transition-colors cursor-pointer ${
-                  gridCols === 4 ? 'bg-[#BBAA9A] text-[#211C17] shadow-xs' : 'text-[#5C5245] hover:text-[#211C17]'
+                  gridCols === 4 ? 'bg-[#C8B9AA] text-[#444444] shadow-xs' : 'text-[#5C5245] hover:text-[#444444]'
                 }`}
                 title="4 Column Grid"
                 aria-label="4 Column Grid"
@@ -275,7 +275,7 @@ function StoreContent() {
               <button
                 onClick={() => setGridCols(5)}
                 className={`w-9 h-9 flex items-center justify-center rounded-xs transition-colors cursor-pointer ${
-                  gridCols === 5 ? 'bg-[#BBAA9A] text-[#211C17] shadow-xs' : 'text-[#5C5245] hover:text-[#211C17]'
+                  gridCols === 5 ? 'bg-[#C8B9AA] text-[#444444] shadow-xs' : 'text-[#5C5245] hover:text-[#444444]'
                 }`}
                 title="5 Column Grid"
                 aria-label="5 Column Grid"
@@ -340,7 +340,7 @@ function StoreContent() {
 
 export default function StorePage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-[#F8F6F0] flex items-center justify-center font-['Cormorant_Garamond',serif] text-lg text-[#211C17]">Loading Atelier Collection...</div>}>
+    <Suspense fallback={<div className="min-h-screen bg-[#D1C7B8] flex items-center justify-center font-['Cormorant_Garamond',serif] text-lg text-[#444444]">Loading Atelier Collection...</div>}>
       <StoreContent />
     </Suspense>
   );

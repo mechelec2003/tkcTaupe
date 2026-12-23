@@ -4,17 +4,17 @@ import React, { useState } from 'react';
 import { useCart } from '../context/CartContext';
 
 export const CartDrawer: React.FC = () => {
-  // Unified Tony Taupe (#BBAA9A) & Mindful Gray (#B8B6A9) Drawer Theme
-  const drawerBorder = 'border-[#211C17]/15';
-  const headerBg = 'bg-[#BBAA9A]';
-  const closeHoverBg = 'hover:bg-[#B8B6A9]/45';
-  const ctaBtn = 'bg-[#B8B6A9] hover:bg-[#BBAA9A] focus:ring-[#211C17]';
-  const inputFocus = 'focus:border-[#211C17]';
-  const emptyIconCircle = 'bg-[#B8B6A9]/35 text-[#211C17]';
-  const dispatchBox = 'bg-[#BBAA9A]/25 border-[#211C17]/15';
-  const qtyBtnHover = 'hover:bg-[#B8B6A9]/30';
+  // Unified Tony Taupe (#C8B9AA) & Mindful Gray (#C1BFB3) Drawer Theme
+  const drawerBorder = 'border-[#444444]/15';
+  const headerBg = 'bg-[#C8B9AA]';
+  const closeHoverBg = 'hover:bg-[#C1BFB3]/45';
+  const ctaBtn = 'bg-[#C1BFB3] hover:bg-[#C8B9AA] focus:ring-[#444444]';
+  const inputFocus = 'focus:border-[#444444]';
+  const emptyIconCircle = 'bg-[#C1BFB3]/35 text-[#444444]';
+  const dispatchBox = 'bg-[#C8B9AA]/25 border-[#444444]/15';
+  const qtyBtnHover = 'hover:bg-[#C1BFB3]/30';
   const orderConfirmAccent = 'text-[#6E5F51]';
-  const orderConfirmBox = 'bg-[#BBAA9A]/20';
+  const orderConfirmBox = 'bg-[#C8B9AA]/20';
   const orderConfirmSvg = 'stroke-[#6E5F51]';
 
   const {
@@ -70,12 +70,12 @@ export const CartDrawer: React.FC = () => {
       />
 
       <div className="fixed inset-y-0 right-0 max-w-full flex pl-0 sm:pl-10">
-        <div className={`w-screen max-w-full sm:max-w-md bg-[#F8F6F0] text-[#211C17] shadow-2xl flex flex-col border-l ${drawerBorder} animate-in slide-in-from-right duration-300`}>
+        <div className={`w-screen max-w-full sm:max-w-md bg-[#D1C7B8] text-[#444444] shadow-2xl flex flex-col border-l ${drawerBorder} animate-in slide-in-from-right duration-300`}>
           
           {/* Header */}
-          <div className={`p-4 sm:p-5 ${headerBg} text-[#211C17] flex items-center justify-between border-b border-[#211C17]/20`}>
+          <div className={`p-4 sm:p-5 ${headerBg} text-[#444444] flex items-center justify-between border-b border-[#444444]/20`}>
             <div className="flex items-center gap-2">
-              <svg className="w-5 h-5 stroke-[#211C17] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <svg className="w-5 h-5 stroke-[#444444] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
                 <path d="M3 6h18" />
                 <path d="M16 10a4 4 0 0 1-8 0" />
@@ -86,10 +86,10 @@ export const CartDrawer: React.FC = () => {
             </div>
             <button
               onClick={() => setIsCartOpen(false)}
-              className={`w-9 h-9 flex items-center justify-center ${closeHoverBg} rounded-xs transition-colors cursor-pointer text-[#211C17] focus:outline-none focus:ring-1 focus:ring-[#211C17]`}
+              className={`w-9 h-9 flex items-center justify-center ${closeHoverBg} rounded-xs transition-colors cursor-pointer text-[#444444] focus:outline-none focus:ring-1 focus:ring-[#444444]`}
               aria-label="Close cart drawer"
             >
-              <svg className="w-5 h-5 stroke-[#211C17] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg className="w-5 h-5 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M18 6 6 18M6 6l12 12" />
               </svg>
             </button>
@@ -111,12 +111,12 @@ export const CartDrawer: React.FC = () => {
                   <span className={`text-xs uppercase font-['Cormorant_Garamond',serif] tracking-widest font-bold ${orderConfirmAccent}`}>
                     Order Placed Successfully
                   </span>
-                  <h4 className="font-['Cormorant_Garamond',serif] text-2xl font-bold text-[#211C17] mt-1">
+                  <h4 className="font-['Cormorant_Garamond',serif] text-2xl font-bold text-[#444444] mt-1">
                     Reference #{orderRef}
                   </h4>
                 </div>
 
-                <div className={`${orderConfirmBox} border border-[#211C17]/10 p-4 rounded-xs text-left text-xs space-y-2 max-w-sm mx-auto font-['EB_Garamond',serif]`}>
+                <div className={`${orderConfirmBox} border border-[#444444]/10 p-4 rounded-xs text-left text-xs space-y-2 max-w-sm mx-auto font-['EB_Garamond',serif]`}>
                   <p className="flex items-center gap-2">
                     <svg className={`w-4 h-4 ${orderConfirmSvg} fill-none shrink-0`} viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                       <circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
@@ -135,7 +135,7 @@ export const CartDrawer: React.FC = () => {
                     </svg>
                     <span className="line-clamp-2"><strong>Dispatch Address:</strong> {deliveryAddress || 'Delhi NCR Express Route'}</span>
                   </p>
-                  <p className="border-t border-[#211C17]/10 pt-2 text-[#005243] font-semibold flex items-center gap-1.5">
+                  <p className="border-t border-[#444444]/10 pt-2 text-[#005243] font-semibold flex items-center gap-1.5">
                     <svg className="w-4 h-4 stroke-[#005243] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
                     </svg>
@@ -155,8 +155,8 @@ export const CartDrawer: React.FC = () => {
             ) : checkoutStep === 'details' ? (
               /* Step: Delivery Address & Details */
               <form onSubmit={handleFinalizeOrder} className="space-y-4 font-['EB_Garamond',serif]">
-                <div className={`${orderConfirmBox} p-3 rounded-xs border border-[#211C17]/10 text-xs`}>
-                  <span className="font-bold font-['Cormorant_Garamond',serif] uppercase tracking-wider block text-[#211C17] mb-1">
+                <div className={`${orderConfirmBox} p-3 rounded-xs border border-[#444444]/10 text-xs`}>
+                  <span className="font-bold font-['Cormorant_Garamond',serif] uppercase tracking-wider block text-[#444444] mb-1">
                     Delivery Concierge Dispatch
                   </span>
                   <p className="text-[#5C5245]">
@@ -165,7 +165,7 @@ export const CartDrawer: React.FC = () => {
                 </div>
 
                 <div>
-                  <label htmlFor="customer-name" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#211C17] mb-1">
+                  <label htmlFor="customer-name" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#444444] mb-1">
                     Recipient Full Name *
                   </label>
                   <input
@@ -175,12 +175,12 @@ export const CartDrawer: React.FC = () => {
                     value={customerName}
                     onChange={(e) => setCustomerName(e.target.value)}
                     placeholder="e.g. Ananya Verma"
-                    className={`w-full bg-white border border-[#211C17]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
+                    className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="customer-phone" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#211C17] mb-1">
+                  <label htmlFor="customer-phone" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#444444] mb-1">
                     WhatsApp Phone Number (for Live Transit Link) *
                   </label>
                   <input
@@ -190,12 +190,12 @@ export const CartDrawer: React.FC = () => {
                     value={customerPhone}
                     onChange={(e) => setCustomerPhone(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className={`w-full bg-white border border-[#211C17]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
+                    className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="customer-address" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#211C17] mb-1">
+                  <label htmlFor="customer-address" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#444444] mb-1">
                     Delhi NCR Street Address / Landmark *
                   </label>
                   <textarea
@@ -205,19 +205,19 @@ export const CartDrawer: React.FC = () => {
                     value={deliveryAddress}
                     onChange={(e) => setDeliveryAddress(e.target.value)}
                     placeholder="Flat / House No., Society / Street, Landmark, Gurugram / Delhi NCR..."
-                    className={`w-full bg-white border border-[#211C17]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus} resize-none`}
+                    className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus} resize-none`}
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="payment-preference" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#211C17] mb-1">
+                  <label htmlFor="payment-preference" className="block text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#444444] mb-1">
                     Payment Method
                   </label>
                   <select
                     id="payment-preference"
                     value={paymentMethod}
                     onChange={(e) => setPaymentMethod(e.target.value)}
-                    className={`w-full bg-white border border-[#211C17]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
+                    className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
                   >
                     <option>UPI / QR Code on Chilled Handover</option>
                     <option>Credit / Debit Card (Online Dispatch Link)</option>
@@ -229,13 +229,13 @@ export const CartDrawer: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setCheckoutStep('cart')}
-                    className="px-4 py-3 border border-[#211C17]/20 text-[#211C17] text-xs font-['Cormorant_Garamond',serif] font-bold uppercase rounded-xs hover:bg-white"
+                    className="px-4 py-3 border border-[#444444]/20 text-[#444444] text-xs font-['Cormorant_Garamond',serif] font-bold uppercase rounded-xs hover:bg-[#D1C7B8]"
                   >
                     ← BACK
                   </button>
                   <button
                     type="submit"
-                    className={`flex-1 ${ctaBtn} text-[#211C17] py-3 rounded-xs font-['Cormorant_Garamond',serif] tracking-[0.16em] font-bold text-xs uppercase transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer border border-[#211C17]/20 focus:outline-none focus:ring-2`}
+                    className={`flex-1 ${ctaBtn} text-[#444444] py-3 rounded-xs font-['Cormorant_Garamond',serif] tracking-[0.16em] font-bold text-xs uppercase transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer border border-[#444444]/20 focus:outline-none focus:ring-2`}
                   >
                     <span>PLACE ATELIER DISPATCH (₹{grandTotal})</span>
                     <svg className="w-4 h-4 stroke-current fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -248,13 +248,13 @@ export const CartDrawer: React.FC = () => {
               /* Step: Empty Cart */
               <div className="py-20 text-center space-y-4">
                 <div className={`w-14 h-14 ${emptyIconCircle} rounded-full mx-auto flex items-center justify-center`}>
-                  <svg className="w-7 h-7 stroke-[#211C17] fill-none" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                  <svg className="w-7 h-7 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
                     <path d="M3 6h18" />
                     <path d="M16 10a4 4 0 0 1-8 0" />
                   </svg>
                 </div>
-                <h4 className="font-['Cormorant_Garamond',serif] text-xl font-bold text-[#211C17]">
+                <h4 className="font-['Cormorant_Garamond',serif] text-xl font-bold text-[#444444]">
                   Your Bag is Currently Empty
                 </h4>
                 <p className="text-xs text-[#5C5245] max-w-xs mx-auto">
@@ -271,26 +271,26 @@ export const CartDrawer: React.FC = () => {
               /* Step: Cart Items & Customization */
               <>
                 {/* 2-Hour Delivery Ribbon */}
-                <div className={`${dispatchBox} p-3 rounded-xs text-xs text-[#211C17] flex items-center gap-2`}>
-                  <span className="text-[#211C17] text-sm shrink-0">✦</span>
+                <div className={`${dispatchBox} p-3 rounded-xs text-xs text-[#444444] flex items-center gap-2`}>
+                  <span className="text-[#444444] text-sm shrink-0">✦</span>
                   <span>
                     <strong>Express Dispatch:</strong> Guaranteed chilled transit across Delhi NCR in 120 minutes.
                   </span>
                 </div>
 
                 {/* Items List */}
-                <div className="divide-y divide-[#211C17]/10">
+                <div className="divide-y divide-[#444444]/10">
                   {cartItems.map((item) => (
                     <div key={item.id} className="py-3.5 flex gap-3 items-center">
                       <img
                         src={item.product.image}
                         alt={item.product.name}
-                        className="w-16 h-16 rounded-xs object-cover border border-[#211C17]/10 shrink-0"
+                        className="w-16 h-16 rounded-xs object-cover border border-[#444444]/10 shrink-0"
                       />
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center gap-1.5">
                           <span className="veg-mark" title="100% Pure Vegetarian"></span>
-                          <h4 className="font-['Cormorant_Garamond',serif] font-bold text-sm text-[#211C17] truncate">
+                          <h4 className="font-['Cormorant_Garamond',serif] font-bold text-sm text-[#444444] truncate">
                             {item.product.name}
                           </h4>
                         </div>
@@ -300,22 +300,22 @@ export const CartDrawer: React.FC = () => {
 
                         {/* Quantity Controls with Accessible Touch Hitboxes */}
                         <div className="flex items-center gap-3 mt-2">
-                          <div className="flex items-center border border-[#211C17]/20 rounded-xs bg-white">
+                          <div className="flex items-center border border-[#444444]/20 rounded-xs bg-[#D1C7B8]">
                             <button
                               onClick={() => updateQuantity(item.id, -1)}
-                              className={`w-8 h-8 flex items-center justify-center text-[#5C5245] hover:text-[#211C17] ${qtyBtnHover} cursor-pointer focus:outline-none`}
+                              className={`w-8 h-8 flex items-center justify-center text-[#5C5245] hover:text-[#444444] ${qtyBtnHover} cursor-pointer focus:outline-none`}
                               aria-label={`Decrease quantity of ${item.product.name}`}
                             >
                               <svg className="w-3.5 h-3.5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                 <line x1="5" x2="19" y1="12" y2="12" />
                               </svg>
                             </button>
-                            <span className="px-2.5 text-xs font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#211C17]">
+                            <span className="px-2.5 text-xs font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#444444]">
                               {item.quantity}
                             </span>
                             <button
                               onClick={() => updateQuantity(item.id, 1)}
-                              className={`w-8 h-8 flex items-center justify-center text-[#5C5245] hover:text-[#211C17] ${qtyBtnHover} cursor-pointer focus:outline-none`}
+                              className={`w-8 h-8 flex items-center justify-center text-[#5C5245] hover:text-[#444444] ${qtyBtnHover} cursor-pointer focus:outline-none`}
                               aria-label={`Increase quantity of ${item.product.name}`}
                             >
                               <svg className="w-3.5 h-3.5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -337,7 +337,7 @@ export const CartDrawer: React.FC = () => {
                         </div>
                       </div>
 
-                      <div className="text-right font-['Plus_Jakarta_Sans',sans-serif] font-bold text-sm text-[#211C17]">
+                      <div className="text-right font-['Plus_Jakarta_Sans',sans-serif] font-bold text-sm text-[#444444]">
                         ₹{item.price * item.quantity}
                       </div>
                     </div>
@@ -346,7 +346,7 @@ export const CartDrawer: React.FC = () => {
 
                 {/* Cake Message / Instructions */}
                 <div className="pt-2">
-                  <label htmlFor="cake-inscription" className="block text-xs font-['Cormorant_Garamond',serif] tracking-wider uppercase font-bold text-[#211C17] mb-1">
+                  <label htmlFor="cake-inscription" className="block text-xs font-['Cormorant_Garamond',serif] tracking-wider uppercase font-bold text-[#444444] mb-1">
                     Complimentary Cake Inscription / Message:
                   </label>
                   <input
@@ -355,20 +355,20 @@ export const CartDrawer: React.FC = () => {
                     value={pipedMessage}
                     onChange={(e) => setPipedMessage(e.target.value)}
                     placeholder="e.g. Happy Anniversary Priya & Arjun"
-                    className={`w-full bg-white border border-[#211C17]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
+                    className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
                   />
                 </div>
 
                 {/* Delivery Time Selector */}
                 <div>
-                  <label htmlFor="delivery-slot" className="block text-xs font-['Cormorant_Garamond',serif] tracking-wider uppercase font-bold text-[#211C17] mb-1">
+                  <label htmlFor="delivery-slot" className="block text-xs font-['Cormorant_Garamond',serif] tracking-wider uppercase font-bold text-[#444444] mb-1">
                     Preferred Delivery Slot:
                   </label>
                   <select
                     id="delivery-slot"
                     value={deliveryDate}
                     onChange={(e) => setDeliveryDate(e.target.value)}
-                    className={`w-full bg-white border border-[#211C17]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
+                    className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
                   >
                     <option>Today · 2-Hour Express Dispatch</option>
                     <option>Today · Evening (6:00 PM - 9:00 PM)</option>
@@ -383,11 +383,11 @@ export const CartDrawer: React.FC = () => {
 
           {/* Footer Checkout Summary */}
           {cartItems.length > 0 && checkoutStep === 'cart' && (
-            <div className="p-5 bg-white border-t border-[#211C17]/15 space-y-3 shadow-lg">
+            <div className="p-5 bg-[#D1C7B8] border-t border-[#444444]/15 space-y-3 shadow-lg">
               <div className="space-y-1.5 text-xs text-[#5C5245]">
                 <div className="flex justify-between">
                   <span>Subtotal</span>
-                  <span className="font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#211C17]">₹{subtotal}</span>
+                  <span className="font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#444444]">₹{subtotal}</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Express Chilled Delivery</span>
@@ -399,7 +399,7 @@ export const CartDrawer: React.FC = () => {
                   <span>Handmade Sparkler Candle & Knife</span>
                   <span className="text-[#005243] font-semibold">Complimentary</span>
                 </div>
-                <div className="border-t border-[#211C17]/10 pt-2 flex justify-between text-base font-bold text-[#211C17]">
+                <div className="border-t border-[#444444]/10 pt-2 flex justify-between text-base font-bold text-[#444444]">
                   <span className="font-['Cormorant_Garamond',serif] text-lg uppercase tracking-wider">
                     Total
                   </span>
@@ -409,7 +409,7 @@ export const CartDrawer: React.FC = () => {
 
               <button
                 onClick={handleProceedToDetails}
-                className={`w-full ${ctaBtn} text-[#211C17] py-3.5 rounded-xs font-['Cormorant_Garamond',serif] tracking-[0.18em] font-bold text-sm uppercase transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer border border-[#211C17]/20 focus:outline-none focus:ring-2`}
+                className={`w-full ${ctaBtn} text-[#444444] py-3.5 rounded-xs font-['Cormorant_Garamond',serif] tracking-[0.18em] font-bold text-sm uppercase transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer border border-[#444444]/20 focus:outline-none focus:ring-2`}
               >
                 <span>PROCEED TO CONCIERGE DISPATCH</span>
                 <svg className="w-4 h-4 stroke-current fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

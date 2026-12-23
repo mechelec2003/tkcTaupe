@@ -12,24 +12,24 @@ export default function AnimationLabPage() {
   const [activeTab, setActiveTab] = useState<'all' | 'cloth' | 'wheel' | 'bezier' | 'lerp' | 'hamburger'>('all');
 
   return (
-    <div className="bg-[#F8F6F0] text-[#211C17] min-h-screen py-10 sm:py-16 px-4 sm:px-8">
+    <div className="bg-[#D1C7B8] text-[#444444] min-h-screen py-10 sm:py-16 px-4 sm:px-8">
       <div className="max-w-6xl mx-auto space-y-10 sm:space-y-14">
         
         {/* ========================================================
             1. EDITORIAL HEADER & ARCHITECTURAL SUMMARY
             ======================================================== */}
-        <div className="border-b border-[#211C17]/10 pb-8 sm:pb-12 text-center max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 bg-[#BBAA9A]/20 border border-[#BBAA9A]/40 px-3.5 py-1 rounded-full text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#211C17] mb-4">
+        <div className="border-b border-[#444444]/10 pb-8 sm:pb-12 text-center max-w-3xl mx-auto">
+          <div className="inline-flex items-center gap-2 bg-[#C8B9AA]/20 border border-[#C8B9AA]/40 px-3.5 py-1 rounded-full text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#444444] mb-4">
             <span className="w-2 h-2 rounded-full bg-[#005243]" />
             Animation Engineering Studio
           </div>
 
-          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-[0.18em] text-[#211C17] leading-tight mb-4">
+          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-[0.18em] text-[#444444] leading-tight mb-4">
             ATELIER ANIMATION LAB
           </h1>
 
           <p className="font-['EB_Garamond',serif] text-base sm:text-xl text-[#5C5245] leading-relaxed max-w-2xl mx-auto font-normal">
-            Interactive prototypes reverse-engineered from <code className="text-xs bg-[#FAF8F5] px-2 py-0.5 rounded border border-[#211C17]/15 not-italic font-mono">AnimationInspirations</code>. Synthesizing Verlet cloth physics, 3D projective drum geometry, SVG elastic Bezier morphing, and LERP cursor kinematics.
+            Interactive prototypes reverse-engineered from <code className="text-xs bg-[#D1C7B8] px-2 py-0.5 rounded border border-[#444444]/15 not-italic font-mono">AnimationInspirations</code>. Synthesizing Verlet cloth physics, 3D projective drum geometry, SVG elastic Bezier morphing, and LERP cursor kinematics.
           </p>
 
           {/* Tab Filter Strip */}
@@ -38,8 +38,8 @@ export default function AnimationLabPage() {
               onClick={() => setActiveTab('all')}
               className={`px-4 py-2 rounded-full border transition-all cursor-pointer ${
                 activeTab === 'all'
-                  ? 'bg-[#BBAA9A] text-[#211C17] font-bold shadow-xs border-[#211C17]/20'
-                  : 'bg-[#FAF8F5] text-[#5C5245] hover:text-[#211C17] hover:bg-[#BBAA9A]/20 border-[#211C17]/15'
+                  ? 'bg-[#C8B9AA] text-[#444444] font-bold shadow-xs border-[#444444]/20'
+                  : 'bg-[#D1C7B8] text-[#5C5245] hover:text-[#444444] hover:bg-[#C8B9AA]/20 border-[#444444]/15'
               }`}
             >
               All Engines (5)
@@ -48,8 +48,8 @@ export default function AnimationLabPage() {
               onClick={() => setActiveTab('cloth')}
               className={`px-4 py-2 rounded-full border transition-all cursor-pointer ${
                 activeTab === 'cloth'
-                  ? 'bg-[#BBAA9A] text-[#211C17] font-bold shadow-xs border-[#211C17]/20'
-                  : 'bg-[#FAF8F5] text-[#5C5245] hover:text-[#211C17] hover:bg-[#BBAA9A]/20 border-[#211C17]/15'
+                  ? 'bg-[#C8B9AA] text-[#444444] font-bold shadow-xs border-[#444444]/20'
+                  : 'bg-[#D1C7B8] text-[#5C5245] hover:text-[#444444] hover:bg-[#C8B9AA]/20 border-[#444444]/15'
               }`}
             >
               1. Verlet Silk Ribbon
@@ -58,8 +58,8 @@ export default function AnimationLabPage() {
               onClick={() => setActiveTab('wheel')}
               className={`px-4 py-2 rounded-full border transition-all cursor-pointer ${
                 activeTab === 'wheel'
-                  ? 'bg-[#BBAA9A] text-[#211C17] font-bold shadow-xs border-[#211C17]/20'
-                  : 'bg-[#FAF8F5] text-[#5C5245] hover:text-[#211C17] hover:bg-[#BBAA9A]/20 border-[#211C17]/15'
+                  ? 'bg-[#C8B9AA] text-[#444444] font-bold shadow-xs border-[#444444]/20'
+                  : 'bg-[#D1C7B8] text-[#5C5245] hover:text-[#444444] hover:bg-[#C8B9AA]/20 border-[#444444]/15'
               }`}
             >
               2. 3D Projective Drum
@@ -68,8 +68,8 @@ export default function AnimationLabPage() {
               onClick={() => setActiveTab('bezier')}
               className={`px-4 py-2 rounded-full border transition-all cursor-pointer ${
                 activeTab === 'bezier'
-                  ? 'bg-[#BBAA9A] text-[#211C17] font-bold shadow-xs border-[#211C17]/20'
-                  : 'bg-[#FAF8F5] text-[#5C5245] hover:text-[#211C17] hover:bg-[#BBAA9A]/20 border-[#211C17]/15'
+                  ? 'bg-[#C8B9AA] text-[#444444] font-bold shadow-xs border-[#444444]/20'
+                  : 'bg-[#D1C7B8] text-[#5C5245] hover:text-[#444444] hover:bg-[#C8B9AA]/20 border-[#444444]/15'
               }`}
             >
               3. Elastic Bezier Pull
@@ -78,8 +78,8 @@ export default function AnimationLabPage() {
               onClick={() => setActiveTab('lerp')}
               className={`px-4 py-2 rounded-full border transition-all cursor-pointer ${
                 activeTab === 'lerp'
-                  ? 'bg-[#BBAA9A] text-[#211C17] font-bold shadow-xs border-[#211C17]/20'
-                  : 'bg-[#FAF8F5] text-[#5C5245] hover:text-[#211C17] hover:bg-[#BBAA9A]/20 border-[#211C17]/15'
+                  ? 'bg-[#C8B9AA] text-[#444444] font-bold shadow-xs border-[#444444]/20'
+                  : 'bg-[#D1C7B8] text-[#5C5245] hover:text-[#444444] hover:bg-[#C8B9AA]/20 border-[#444444]/15'
               }`}
             >
               4. LERP Cursor Peeker
@@ -88,8 +88,8 @@ export default function AnimationLabPage() {
               onClick={() => setActiveTab('hamburger')}
               className={`px-4 py-2 rounded-full border transition-all cursor-pointer ${
                 activeTab === 'hamburger'
-                  ? 'bg-[#BBAA9A] text-[#211C17] font-bold shadow-xs border-[#211C17]/20'
-                  : 'bg-[#FAF8F5] text-[#5C5245] hover:text-[#211C17] hover:bg-[#BBAA9A]/20 border-[#211C17]/15'
+                  ? 'bg-[#C8B9AA] text-[#444444] font-bold shadow-xs border-[#444444]/20'
+                  : 'bg-[#D1C7B8] text-[#5C5245] hover:text-[#444444] hover:bg-[#C8B9AA]/20 border-[#444444]/15'
               }`}
             >
               5. Hamburger Morphs
@@ -142,7 +142,7 @@ export default function AnimationLabPage() {
         {/* ========================================================
             3. ENGINEERING SPECS & VERIFICATION FOOTER
             ======================================================== */}
-        <div className="border-t border-[#211C17]/10 pt-8 sm:pt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-['Plus_Jakarta_Sans',sans-serif] text-[#5C5245]">
+        <div className="border-t border-[#444444]/10 pt-8 sm:pt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-['Plus_Jakarta_Sans',sans-serif] text-[#5C5245]">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#005243]" />
             <span>Pure React 19 + TypeScript + Direct DOM rAF (Zero VDOM Re-render Thrash)</span>
@@ -151,13 +151,13 @@ export default function AnimationLabPage() {
           <div className="flex items-center gap-4">
             <Link
               href="/"
-              className="text-[#211C17] font-bold hover:text-[#BBAA9A] underline underline-offset-4"
+              className="text-[#444444] font-bold hover:text-[#C8B9AA] underline underline-offset-4"
             >
               Return to Homepage
             </Link>
             <Link
               href="/store"
-              className="text-[#211C17] font-bold hover:text-[#BBAA9A] underline underline-offset-4"
+              className="text-[#444444] font-bold hover:text-[#C8B9AA] underline underline-offset-4"
             >
               View Atelier Catalog
             </Link>

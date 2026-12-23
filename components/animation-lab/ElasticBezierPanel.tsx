@@ -52,13 +52,13 @@ export const ElasticBezierPanel: React.FC<{ className?: string }> = ({ className
   }, [isOpen]);
 
   return (
-    <div className={`relative w-full rounded-xl overflow-hidden border border-[#BBAA9A]/40 bg-[#F8F6F0] shadow-sm flex flex-col ${className}`}>
+    <div className={`relative w-full rounded-xl overflow-hidden border border-[#C8B9AA]/40 bg-[#D1C7B8] shadow-sm flex flex-col ${className}`}>
       {/* Header bar */}
-      <div className="p-4 sm:p-5 border-b border-[#211C17]/10 bg-white/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-20">
+      <div className="p-4 sm:p-5 border-b border-[#444444]/10 bg-[#D1C7B8]/70 backdrop-blur-sm flex flex-wrap items-center justify-between gap-3 z-20">
         <div>
           <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#B8B6A9] animate-pulse" />
-            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#211C17]">
+            <span className="w-2.5 h-2.5 rounded-full bg-[#C1BFB3] animate-pulse" />
+            <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.14em] uppercase text-[#444444]">
               3. Elastic SVG Bezier Morphing & Typographic Springs
             </h3>
           </div>
@@ -69,19 +69,19 @@ export const ElasticBezierPanel: React.FC<{ className?: string }> = ({ className
 
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="px-4 py-2 rounded-xs border border-[#211C17] bg-[#211C17] hover:bg-[#BBAA9A] hover:text-[#211C17] text-white transition-all text-xs font-['Cormorant_Garamond',serif] font-bold tracking-[0.16em] uppercase cursor-pointer"
+          className="px-4 py-2 rounded-xs border border-[#444444] bg-[#211C17] hover:bg-[#C8B9AA] hover:text-[#444444] text-white transition-all text-xs font-['Cormorant_Garamond',serif] font-bold tracking-[0.16em] uppercase cursor-pointer"
         >
           {isOpen ? 'Close Elastic Drawer' : 'Trigger Elastic Drawer'}
         </button>
       </div>
 
       {/* Interactive Demonstration Stage */}
-      <div className="relative w-full h-[460px] bg-gradient-to-r from-[#FAF8F5] to-[#EFECE4] overflow-hidden flex items-center justify-center p-6 sm:p-12">
+      <div className="relative w-full h-[460px] bg-gradient-to-r from-[#D1C7B8] to-[#C9BFAE] overflow-hidden flex items-center justify-center p-6 sm:p-12">
         <div className="text-center max-w-md">
-          <span className="text-xs uppercase tracking-[0.2em] font-['Cormorant_Garamond',serif] font-bold text-[#BBAA9A]">
+          <span className="text-xs uppercase tracking-[0.2em] font-['Cormorant_Garamond',serif] font-bold text-[#C8B9AA]">
             Interactive Showcase
           </span>
-          <h4 className="font-['Cormorant_Garamond',serif] text-3xl font-bold uppercase tracking-wider text-[#211C17] mt-1 mb-2">
+          <h4 className="font-['Cormorant_Garamond',serif] text-3xl font-bold uppercase tracking-wider text-[#444444] mt-1 mb-2">
             The Elastic Atelier Drawer
           </h4>
           <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245] italic leading-relaxed">
@@ -99,27 +99,27 @@ export const ElasticBezierPanel: React.FC<{ className?: string }> = ({ className
 
         {/* Sliding Elastic Drawer */}
         <div
-          className={`absolute top-0 right-0 h-full w-[360px] sm:w-[420px] bg-[#F8F6F0] z-40 shadow-2xl transition-transform duration-700 ease-[cubic-bezier(0.76,0,0.24,1)] flex flex-col justify-between p-8 border-l border-[#BBAA9A]/40 ${
+          className={`absolute top-0 right-0 h-full w-[360px] sm:w-[420px] bg-[#D1C7B8] z-40 shadow-2xl transition-transform duration-700 ease-[cubic-bezier(0.76,0,0.24,1)] flex flex-col justify-between p-8 border-l border-[#C8B9AA]/40 ${
             isOpen ? 'translate-x-0' : 'translate-x-[calc(100%+100px)]'
           }`}
         >
           {/* Elastic Bezier Leading Edge SVG */}
           <svg
             className="absolute top-0 -left-[99px] w-[100px] h-full stroke-none pointer-events-none"
-            style={{ fill: '#F8F6F0' }}
+            style={{ fill: '#D1C7B8' }}
           >
             <path d={curveD} />
           </svg>
 
           {/* Drawer Content */}
           <div className="relative z-10 space-y-6">
-            <div className="flex items-center justify-between border-b border-[#211C17]/10 pb-4">
-              <span className="text-xs uppercase tracking-[0.2em] font-['Cormorant_Garamond',serif] font-bold text-[#BBAA9A]">
+            <div className="flex items-center justify-between border-b border-[#444444]/10 pb-4">
+              <span className="text-xs uppercase tracking-[0.2em] font-['Cormorant_Garamond',serif] font-bold text-[#C8B9AA]">
                 Curated Selection
               </span>
               <button
                 onClick={() => setIsOpen(false)}
-                className="w-8 h-8 rounded-full border border-[#211C17]/20 flex items-center justify-center hover:bg-[#BBAA9A]/30 transition-colors cursor-pointer text-[#211C17]"
+                className="w-8 h-8 rounded-full border border-[#444444]/20 flex items-center justify-center hover:bg-[#C8B9AA]/30 transition-colors cursor-pointer text-[#444444]"
               >
                 ✕
               </button>
@@ -129,7 +129,7 @@ export const ElasticBezierPanel: React.FC<{ className?: string }> = ({ className
               {MENU_ITEMS.map((item, idx) => (
                 <div
                   key={item.id}
-                  className="group py-3 border-b border-[#211C17]/10 cursor-pointer"
+                  className="group py-3 border-b border-[#444444]/10 cursor-pointer"
                   style={{
                     transitionDelay: `${idx * 60}ms`,
                   }}
@@ -139,7 +139,7 @@ export const ElasticBezierPanel: React.FC<{ className?: string }> = ({ className
                   </span>
 
                   {/* Staggered Letter Spring Animation on Hover */}
-                  <h5 className="font-['Cormorant_Garamond',serif] text-xl font-bold text-[#211C17] group-hover:text-[#BBAA9A] transition-colors leading-snug flex flex-wrap mt-0.5">
+                  <h5 className="font-['Cormorant_Garamond',serif] text-xl font-bold text-[#444444] group-hover:text-[#C8B9AA] transition-colors leading-snug flex flex-wrap mt-0.5">
                     {item.title.split('').map((char, charIdx) => (
                       <span
                         key={charIdx}
@@ -162,7 +162,7 @@ export const ElasticBezierPanel: React.FC<{ className?: string }> = ({ className
           </div>
 
           {/* Drawer Footer */}
-          <div className="relative z-10 pt-4 border-t border-[#211C17]/10 flex items-center justify-between text-xs font-['Plus_Jakarta_Sans',sans-serif]">
+          <div className="relative z-10 pt-4 border-t border-[#444444]/10 flex items-center justify-between text-xs font-['Plus_Jakarta_Sans',sans-serif]">
             <span className="text-[#5C5245]">Handcrafted in Delhi NCR</span>
             <span className="font-bold text-[#005243]">100% Pure Veg</span>
           </div>
