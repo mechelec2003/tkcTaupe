@@ -148,13 +148,13 @@ export const ReviewTimeline: React.FC = () => {
     >
       <div className="max-w-6xl mx-auto">
         
-        {/* Section Heading (Clean, unhurried display heading - zero eyebrows, zero italics) */}
+        {/* Section Heading (matching Atelier Spotlight serif italic styling) */}
         <div className="text-center mb-10 sm:mb-14">
-          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl lg:text-4xl font-bold tracking-[0.04em] text-[#211C17] mb-2 sm:mb-3">
+          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl italic font-semibold leading-tight text-[#211C17] mb-2 sm:mb-3">
             A Year of Sweet Memories &amp; Celebrations
           </h2>
           <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#4A4036] max-w-xl mx-auto font-normal">
-            Handcrafted French entremets and trusted moments across Delhi NCR
+            Handcrafted French entremets and trusted moments across Gurugram &amp; Delhi NCR
           </p>
         </div>
 

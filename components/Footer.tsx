@@ -82,16 +82,17 @@ export const Footer: React.FC = () => {
         
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 pb-10 sm:pb-12">
           
-          {/* Brand Framed Logo Box on Left */}
+          {/* Brand Wordmark on Left (matching Header styling, no box) */}
           <div className="md:col-span-4 flex flex-col items-start">
             <Link
               href="/"
-              className="inline-block border-2 border-[#211C17]/30 bg-[#F8F6F0] px-4 py-3 sm:px-6 sm:py-4 tracking-[0.16em] sm:tracking-[0.2em] text-center mb-4 sm:mb-5 hover:bg-[#B8B6A9]/20 transition-colors shadow-sm rounded-xs"
+              className="group inline-block py-1 text-center mb-4 sm:mb-5 transition-opacity hover:opacity-90 max-w-full"
             >
-              <div className="text-lg sm:text-2xl font-['Cormorant_Garamond',serif] font-bold text-[#211C17] tracking-[0.18em] sm:tracking-[0.24em] leading-tight">
+              <div className="text-lg sm:text-2xl font-['Cormorant_Garamond',serif] font-bold tracking-[0.18em] sm:tracking-[0.22em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
                 THE KREME CAKERY
               </div>
-              <div className="text-[11px] sm:text-xs tracking-[0.16em] sm:tracking-[0.24em] font-semibold text-[#5C5245] uppercase pt-1">
+              <div className="h-[1px] w-4/5 mx-auto my-1 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
+              <div className="text-[10px] sm:text-xs tracking-[0.14em] sm:tracking-[0.20em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
                 Cakes, Pastries &amp; Desserts · Delhi NCR
               </div>
             </Link>
