@@ -59,12 +59,15 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Right: Hand-Drawn Solo Pastry Chef Outline Doodle Sketch */}
-          <div className="lg:col-span-6 relative overflow-hidden bg-[#D1C7B8] h-64 sm:h-80 lg:h-full">
+          {/* Right: Hand-Drawn Solo Pastry Chef Outline Doodle Sketch over Slate Studio Backdrop */}
+          <div
+            className="lg:col-span-6 relative overflow-hidden bg-[#C0BCB6] bg-cover bg-center bg-no-repeat h-72 sm:h-96 lg:h-full flex items-center justify-center p-4 sm:p-6"
+            style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
+          >
             <img
-              src="/assets/illustrations/about_hero_solo_chef_doodle.jpg"
+              src="/assets/illustrations/about_hero_solo_chef_doodle.png"
               alt="The Kreme Cakery Head Pastry Chef Outline Doodle Illustration"
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-contain object-center"
             />
           </div>
 
