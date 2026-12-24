@@ -29,7 +29,7 @@ const MIAM_MENU_CARDS = [
   },
   {
     id: 'artisanal-pastries',
-    title: 'ARTISANAL PASTRIES',
+    title: 'ARTISANAL CREATIONS',
     subtitle: 'Biscoff, Blueberry & Truffle slices',
     image: '/assets/menu/chocolate-biscoff-pastry.jpg',
     link: '/order?category=Pastries',
