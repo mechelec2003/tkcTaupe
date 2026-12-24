@@ -52,7 +52,7 @@ const POLICIES: Record<string, PolicyInfo> = {
       </svg>
     ),
     content: [
-      '100% Pure Vegetarian & Eggless facility: We have never permitted eggs, animal gelatin, or animal-based rennet into our bakery premises.',
+      '100% Pure Vegetarian & Eggfree facility: We have never permitted eggs, animal gelatin, or animal-based rennet into our bakery premises.',
       'FSSAI Central License compliant with daily temperature logs, organic flour sourcing, and batch-wise shelf-life audits.',
       'Glazes utilize premium citrus pectin and Belgian cocoa butter rather than animal-derived gelatin mirrors.',
     ],
@@ -114,7 +114,7 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link href="/store" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/order" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Online Patisserie Store
                 </Link>
               </li>
@@ -124,12 +124,12 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link href="/store?category=Festive" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
-                  Christmas &amp; New Year Menu
+                <Link href="/order?category=pudding-tubs" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                  Pudding Tubs &amp; Tres Leches
                 </Link>
               </li>
               <li>
-                <Link href="/store?category=Cakes" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                <Link href="/order?category=Cakes" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   Signature Celebration Cakes
                 </Link>
               </li>

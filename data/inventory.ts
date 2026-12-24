@@ -47,9 +47,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 312,
     description:
-      'Eggless dark cocoa sponge layered with caramelized Lotus Biscoff ganache, silky chocolate mousse, and crisp speculoos crumble—balancing warm spiced caramel with deep Belgian cocoa.',
+      'Eggfree dark cocoa sponge layered with caramelized Lotus Biscoff ganache, silky chocolate mousse, and crisp speculoos crumble—balancing warm spiced caramel with deep Belgian cocoa.',
     image: '/assets/menu/chocolate-biscoff-pastry.jpg',
-    ingredients: ['Lotus Biscoff Spread', 'Eggless Cocoa Sponge', 'Belgian Chocolate Ganache', 'Speculoos Crumble'],
+    ingredients: ['Lotus Biscoff Spread', 'Eggfree Cocoa Sponge', 'Belgian Chocolate Ganache', 'Speculoos Crumble'],
     suggestedPairingId: 'coffee-caramel',
   },
   {
@@ -78,9 +78,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 248,
     description:
-      'A classic German gâteau reimagined completely eggless—moist chocolate layers infused with tart sour cherry compote, whipped chantilly cream, and shaved dark chocolate curls.',
+      'A classic German gâteau reimagined completely eggfree—moist chocolate layers infused with tart sour cherry compote, whipped chantilly cream, and shaved dark chocolate curls.',
     image: '/assets/menu/black-forest-pastry.jpg',
-    ingredients: ['Sour Cherry Compote', 'Whipped Chantilly Cream', 'Eggless Cocoa Sponge', 'Dark Chocolate Curls'],
+    ingredients: ['Sour Cherry Compote', 'Whipped Chantilly Cream', 'Eggfree Cocoa Sponge', 'Dark Chocolate Curls'],
     suggestedPairingId: 'coffee-mocha',
   },
   {
@@ -95,7 +95,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Velvety Belgian chocolate pastry bright with a tangy wild blueberry compote insert that cuts cleanly through rich cocoa ganache for a balanced, refreshing finish.',
     image: '/assets/menu/chocolate-blueberry-pastry.jpg',
-    ingredients: ['Wild Blueberry Compote', 'Dark Chocolate Mousse', 'Eggless Cocoa Sponge', 'Citrus Pectin Glaze'],
+    ingredients: ['Wild Blueberry Compote', 'Dark Chocolate Mousse', 'Eggfree Cocoa Sponge', 'Citrus Pectin Glaze'],
     suggestedPairingId: 'coffee-vanilla',
   },
   {
@@ -110,7 +110,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Light pure vegetarian sponge layered with whipped coconut cream, sun-ripened pineapple confit, and delicately toasted coconut ribbons for a crisp tropical bite.',
     image: '/assets/menu/coconut-pineapple-pastry.jpg',
-    ingredients: ['Fresh Coconut Cream', 'Pineapple Confit', 'Eggless Vanilla Sponge', 'Toasted Coconut Flakes'],
+    ingredients: ['Fresh Coconut Cream', 'Pineapple Confit', 'Eggfree Vanilla Sponge', 'Toasted Coconut Flakes'],
     suggestedPairingId: 'coffee-coconut',
   },
   {
@@ -123,9 +123,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 290,
     description:
-      'Espresso-soaked eggless sponge layered between clouds of whipped mascarpone crème and dark chocolate ganache, finished with a generous dusting of French cocoa powder.',
+      'Espresso-soaked eggfree sponge layered between clouds of whipped mascarpone crème and dark chocolate ganache, finished with a generous dusting of French cocoa powder.',
     image: '/assets/menu/tiramisu-pastry.jpg',
-    ingredients: ['Italian Mascarpone', 'Fresh Arabica Espresso', 'Eggless Savoiardi Sponge', 'Raw Cocoa Dust'],
+    ingredients: ['Italian Mascarpone', 'Fresh Arabica Espresso', 'Eggfree Savoiardi Sponge', 'Raw Cocoa Dust'],
     suggestedPairingId: 'coffee-vietnamese',
   },
 
@@ -145,7 +145,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Our flagship 100% vegetarian celebration centerpiece uniting 54% Belgian dark chocolate ganache, roasted hazelnut praline, and crisp feuilletine layers that deliver crunch in every slice.',
     image: '/assets/menu/hazelnut-dark-chocolate-cake.jpg',
-    ingredients: ['54% Belgian Dark Chocolate', 'Roasted Piedmont Hazelnuts', 'Praline Feuilletine', 'Eggless Cocoa Sponge'],
+    ingredients: ['54% Belgian Dark Chocolate', 'Roasted Piedmont Hazelnuts', 'Praline Feuilletine', 'Eggfree Cocoa Sponge'],
     suggestedPairingId: 'coffee-vietnamese',
   },
   {
@@ -158,9 +158,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 318,
     description:
-      'Rich eggless dark chocolate sponge layered with house-simmered tart black cherries, whipped vanilla mascarpone cream, and hand-curled Belgian chocolate bark.',
+      'Rich eggfree dark chocolate sponge layered with house-simmered tart black cherries, whipped vanilla mascarpone cream, and hand-curled Belgian chocolate bark.',
     image: '/assets/menu/german-black-forest-cake.jpg',
-    ingredients: ['Tart Black Cherries', 'Vanilla Mascarpone Cream', 'Dark Chocolate Bark', 'Eggless Cocoa Chiffon'],
+    ingredients: ['Tart Black Cherries', 'Vanilla Mascarpone Cream', 'Dark Chocolate Bark', 'Eggfree Cocoa Chiffon'],
     suggestedPairingId: 'coffee-mocha',
   },
   {
@@ -173,9 +173,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 276,
     description:
-      'Moist eggless chocolate celebration gâteau enrobed in warm spiced Lotus Biscoff chocolate ganache and finished with caramelized speculoos biscuits around the crown.',
+      'Moist eggfree chocolate celebration gâteau enrobed in warm spiced Lotus Biscoff chocolate ganache and finished with caramelized speculoos biscuits around the crown.',
     image: '/assets/menu/chocolate-biscoff-cake.jpg',
-    ingredients: ['Lotus Biscoff Spread', 'Belgian Milk & Dark Ganache', 'Speculoos Biscuits', 'Eggless Chocolate Sponge'],
+    ingredients: ['Lotus Biscoff Spread', 'Belgian Milk & Dark Ganache', 'Speculoos Biscuits', 'Eggfree Chocolate Sponge'],
     suggestedPairingId: 'coffee-caramel',
   },
   {
@@ -190,7 +190,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Deep cocoa celebration cake filled with vibrant wild blueberry compote and silky chocolate crème—an effortless harmony of sweet-tart berries and dark chocolate.',
     image: '/assets/menu/chocolate-blueberry-cake.jpg',
-    ingredients: ['Wild Blueberry Compote', 'Dark Chocolate Ganache', 'Eggless Cocoa Sponge', 'Fresh Blueberries'],
+    ingredients: ['Wild Blueberry Compote', 'Dark Chocolate Ganache', 'Eggfree Cocoa Sponge', 'Fresh Blueberries'],
     suggestedPairingId: 'coffee-vanilla',
   },
   {
@@ -203,9 +203,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 164,
     description:
-      'Light, chilled celebration gâteau combining velvety coconut cream, bright pineapple confit chunks, and tender eggless vanilla sponge—refreshing for daytime gatherings.',
+      'Light, chilled celebration gâteau combining velvety coconut cream, bright pineapple confit chunks, and tender eggfree vanilla sponge—refreshing for daytime gatherings.',
     image: '/assets/menu/coconut-pineapple-cake.jpg',
-    ingredients: ['Whipped Coconut Cream', 'Roasted Pineapple Confit', 'Eggless Vanilla Sponge', 'Toasted Coconut'],
+    ingredients: ['Whipped Coconut Cream', 'Roasted Pineapple Confit', 'Eggfree Vanilla Sponge', 'Toasted Coconut'],
     suggestedPairingId: 'coffee-coconut',
   },
   {
@@ -218,9 +218,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 334,
     description:
-      'Handcrafted eggless celebration tiramisu built with freshly pulled espresso soak, delicate whipped mascarpone mousse, and rich French cocoa velvet finish.',
+      'Handcrafted eggfree celebration tiramisu built with freshly pulled espresso soak, delicate whipped mascarpone mousse, and rich French cocoa velvet finish.',
     image: '/assets/menu/tiramisu-cake.jpg',
-    ingredients: ['Whipped Mascarpone', 'Single-Origin Espresso', 'Eggless Sponge', 'Pure French Cocoa'],
+    ingredients: ['Whipped Mascarpone', 'Single-Origin Espresso', 'Eggfree Sponge', 'Pure French Cocoa'],
     suggestedPairingId: 'coffee-vietnamese',
   },
 
@@ -238,7 +238,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 289,
     description:
-      'Airy eggless sponge steeped in Damask rose-infused three-milk elixir, topped with lightly whipped vanilla chantilly cream, roasted pistachios, and dried rose petals.',
+      'Airy eggfree sponge steeped in Damask rose-infused three-milk elixir, topped with lightly whipped vanilla chantilly cream, roasted pistachios, and dried rose petals.',
     image: '/assets/menu/rose-tres-leches.jpg',
     ingredients: ['Rose-Infused Three Milk Soak', 'Chantilly Cream', 'Iranian Rose Petals', 'Pistachio Slivers'],
     suggestedPairingId: 'coffee-coconut',
@@ -255,7 +255,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Tender cocoa sponge generously soaked in chilled Belgian chocolate three-milk bath and crowned with whipped chocolate cream and dark cocoa curls.',
     image: '/assets/menu/chocolate-tres-leches.jpg',
-    ingredients: ['Chocolate Three-Milk Blend', 'Eggless Cocoa Sponge', 'Whipped Cream', 'Belgian Cocoa Flakes'],
+    ingredients: ['Chocolate Three-Milk Blend', 'Eggfree Cocoa Sponge', 'Whipped Cream', 'Belgian Cocoa Flakes'],
     suggestedPairingId: 'coffee-mocha',
   },
   {
@@ -270,7 +270,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Infused with freshly brewed Arabica espresso inside our signature chilled three-milk bath, crowned with espresso chantilly and fine dark cocoa.',
     image: '/assets/menu/coffee-tres-leches.jpg',
-    ingredients: ['Espresso Three-Milk Soak', 'Eggless Vanilla Sponge', 'Mascarpone Chantilly', 'Cocoa Dust'],
+    ingredients: ['Espresso Three-Milk Soak', 'Eggfree Vanilla Sponge', 'Mascarpone Chantilly', 'Cocoa Dust'],
     suggestedPairingId: 'coffee-vietnamese',
   },
   {
@@ -285,7 +285,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Ultra-moist pure vegetarian sponge drenched in velvety coconut cream, condensed milk, and whole milk, finished with delicately toasted coconut shreds.',
     image: '/assets/menu/coconut-tres-leches.jpg',
-    ingredients: ['Coconut Milk Cream', 'Sweetened Condensed Milk', 'Eggless Vanilla Sponge', 'Toasted Coconut'],
+    ingredients: ['Coconut Milk Cream', 'Sweetened Condensed Milk', 'Eggfree Vanilla Sponge', 'Toasted Coconut'],
     suggestedPairingId: 'coffee-coconut',
   },
   {
@@ -298,7 +298,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 218,
     description:
-      'The timeless classic crafted completely eggless—light golden sponge soaked in Madagascar vanilla bean three-milk blend and finished with soft whipped cream.',
+      'The timeless classic crafted completely eggfree—light golden sponge soaked in Madagascar vanilla bean three-milk blend and finished with soft whipped cream.',
     image: '/assets/menu/vanilla-tres-leches.jpg',
     ingredients: ['Madagascar Vanilla Bean', 'Classic Three-Milk Elixir', 'Chantilly Cream', 'Ground Cinnamon'],
     suggestedPairingId: 'coffee-caramel',
@@ -348,9 +348,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 245,
     description:
-      'Aerated mascarpone mousse layered over espresso-steeped eggless sponge cushions and finished with rich French cocoa dusting for effortless spoonable indulgence.',
+      'Aerated mascarpone mousse layered over espresso-steeped eggfree sponge cushions and finished with rich French cocoa dusting for effortless spoonable indulgence.',
     image: '/assets/menu/tiramisu-mousse.jpg',
-    ingredients: ['Whipped Mascarpone', 'Arabica Espresso', 'Eggless Sponge', 'Pure Dark Cocoa'],
+    ingredients: ['Whipped Mascarpone', 'Arabica Espresso', 'Eggfree Sponge', 'Pure Dark Cocoa'],
     suggestedPairingId: 'coffee-vietnamese',
   },
 
@@ -367,9 +367,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 278,
     description:
-      'Thick-cut house-baked eggless brioche steeped in Madagascar vanilla custard, caramelized in cultured butter, and drenched in warm 54% Belgian dark chocolate ganache.',
+      'Thick-cut house-baked eggfree brioche steeped in Madagascar vanilla custard, caramelized in cultured butter, and drenched in warm 54% Belgian dark chocolate ganache.',
     image: '/assets/menu/hot-chocolate-french-toast.jpg',
-    ingredients: ['Artisanal Eggless Brioche', 'Cultured Butter', '54% Dark Chocolate Pour', 'Cocoa Nibs'],
+    ingredients: ['Artisanal Eggfree Brioche', 'Cultured Butter', '54% Dark Chocolate Pour', 'Cocoa Nibs'],
     suggestedPairingId: 'coffee-caramel',
   },
   {
@@ -382,9 +382,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 215,
     description:
-      'Golden seared eggless brioche steeped in freshly brewed espresso custard, crowned with whipped mascarpone crème and dusted with dark French cocoa.',
+      'Golden seared eggfree brioche steeped in freshly brewed espresso custard, crowned with whipped mascarpone crème and dusted with dark French cocoa.',
     image: '/assets/menu/tiramisu-french-toast.jpg',
-    ingredients: ['Eggless Brioche Loaf', 'Espresso Custard Soak', 'Mascarpone Crème', 'Raw French Cocoa'],
+    ingredients: ['Eggfree Brioche Loaf', 'Espresso Custard Soak', 'Mascarpone Crème', 'Raw French Cocoa'],
     suggestedPairingId: 'coffee-vietnamese',
   },
 
@@ -401,7 +401,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 189,
     description:
-      'Tender, pure-butter eggless tea loaf studded throughout with dark and milk chocolate chips—crafted for effortless afternoon chai pairings or gifting.',
+      'Tender, pure-butter eggfree tea loaf studded throughout with dark and milk chocolate chips—crafted for effortless afternoon chai pairings or gifting.',
     image: '/assets/menu/chocochip-butter-cake.jpg',
     ingredients: ['Cultured Farm Butter', 'Semi-Sweet Chocolate Chips', 'Madagascar Vanilla', 'Organic Flour'],
     suggestedPairingId: 'coffee-vanilla',
@@ -416,7 +416,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 226,
     description:
-      'Rich, fudgy single-estate Dutch cocoa and melted dark chocolate butter loaf baked completely eggless for pure, dense chocolate satisfaction in every slice.',
+      'Rich, fudgy single-estate Dutch cocoa and melted dark chocolate butter loaf baked completely eggfree for pure, dense chocolate satisfaction in every slice.',
     image: '/assets/menu/intense-chocolate-cake.jpg',
     ingredients: ['Dutch-Processed Cocoa', 'Melted Dark Chocolate', 'Cultured Butter', 'Unrefined Cane Sugar'],
     suggestedPairingId: 'coffee-mocha',

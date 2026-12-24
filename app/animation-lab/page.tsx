@@ -156,7 +156,7 @@ export default function AnimationLabPage() {
               Return to Homepage
             </Link>
             <Link
-              href="/store"
+              href="/order"
               className="text-[#444444] font-bold hover:text-[#C8B9AA] underline underline-offset-4"
             >
               View Atelier Catalog

@@ -1,20 +1,33 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { Suspense, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { PRODUCTS, type Product } from '../../data/inventory';
 import { useCart } from '../../context/CartContext';
 
 type OrderStep = 'welcome' | 'location' | 'categories' | 'menu';
 type FulfillmentMode = 'delivery' | 'pickup';
 type CityChoice = 'Gurugram' | 'Delhi NCR';
-type OrderCategoryId = 'cakes' | 'strawberry' | 'pudding-tubs' | 'small-serves';
+type OrderCategoryId =
+  | 'cakes'
+  | 'strawberry'
+  | 'pudding-tubs'
+  | 'cheese-cakes'
+  | 'tea-cakes'
+  | 'swiss-rolls'
+  | 'small-serves';
 
 interface OrderCategory {
   id: OrderCategoryId;
   title: string;
   image: string;
   items: Product[];
+  seasonalNote?: {
+    heading: string;
+    description: string;
+    whatsappMessage: string;
+  };
 }
 
 const GURUGRAM_AREAS = [
@@ -25,6 +38,48 @@ const GURUGRAM_AREAS = [
   'DLF Cyber City & Phase 5',
   'Nirvana Country & Sector 50',
 ];
+
+const SESSION_PREFS_KEY = 'tkc_order_prefs_v1';
+
+function getOrderCategoryForProduct(product: Product): OrderCategoryId {
+  if (product.category === 'Cakes') return 'cakes';
+  if (product.category === 'Mousse & Pudding' || product.category === 'Tresleches') {
+    return 'pudding-tubs';
+  }
+  if (product.category === 'Buttercake') return 'tea-cakes';
+  return 'small-serves';
+}
+
+function resolveOrderCategoryFromParam(param: string | null): OrderCategoryId | null {
+  if (!param) return null;
+  const normalized = param.trim().toLowerCase();
+  if (normalized === 'cakes' || normalized === 'celebration cakes') return 'cakes';
+  if (normalized === 'strawberry' || normalized === 'strawberry menu') return 'strawberry';
+  if (
+    normalized === 'pudding-tubs' ||
+    normalized === 'pudding tubs' ||
+    normalized === 'mousse & pudding' ||
+    normalized === 'tresleches' ||
+    normalized === 'festive'
+  ) {
+    return 'pudding-tubs';
+  }
+  if (normalized === 'cheese-cakes' || normalized === 'cheese cakes') return 'cheese-cakes';
+  if (normalized === 'tea-cakes' || normalized === 'tea cakes' || normalized === 'buttercake') {
+    return 'tea-cakes';
+  }
+  if (normalized === 'swiss-rolls' || normalized === 'swiss rolls') return 'swiss-rolls';
+  if (
+    normalized === 'small-serves' ||
+    normalized === 'small serves' ||
+    normalized === 'pastries' ||
+    normalized === 'french toast' ||
+    normalized === 'cold coffee'
+  ) {
+    return 'small-serves';
+  }
+  return null;
+}
 
 function OrderHeader({
   fulfillmentMode,
@@ -157,8 +212,8 @@ function OrderHeader({
                 <Link href="/custom-cakes" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
                   Custom Cakes
                 </Link>
-                <Link href="/store" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
-                  Full Atelier Catalog
+                <Link href="/about" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
+                  About Us
                 </Link>
                 <Link href="/contact" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
                   Contact Us
@@ -178,8 +233,183 @@ function OrderHeader({
   );
 }
 
-export default function OrderPage() {
+function ProductQuickModal({
+  product,
+  onClose,
+  onAddToCart,
+}: {
+  product: Product;
+  onClose: () => void;
+  onAddToCart: (product: Product, qty: number, weight: string) => void;
+}) {
+  const defaultWeight =
+    product.category === 'Cakes'
+      ? `${product.weight || '650g'} (Standard)`
+      : product.weight || 'Single Portion';
+  const [selectedWeight, setSelectedWeight] = useState(defaultWeight);
+  const [qty, setQty] = useState(1);
+
+  return (
+    <div
+      className="fixed inset-0 z-50 bg-[#211C17]/60 backdrop-blur-[2px] flex items-end sm:items-center justify-center p-0 sm:p-4"
+      onClick={onClose}
+    >
+      <div
+        className="bg-[#FAF8F5] text-[#444444] w-full max-w-lg rounded-t-3xl sm:rounded-2xl overflow-hidden shadow-2xl border border-[#D1C7B8] max-h-[90vh] flex flex-col"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="relative h-56 sm:h-64 bg-[#D1C7B8]/30 shrink-0">
+          <img
+            src={product.image}
+            alt={product.name}
+            className="w-full h-full object-cover"
+          />
+          {product.isBestseller && (
+            <span className="absolute top-3 left-3 bg-[#6E5F51] text-[#FAF8F5] text-[10px] font-['Plus_Jakarta_Sans',sans-serif] font-bold tracking-[0.14em] uppercase px-2.5 py-1 shadow-xs">
+              BESTSELLER
+            </span>
+          )}
+          <button
+            type="button"
+            onClick={onClose}
+            className="absolute top-3 right-3 w-9 h-9 rounded-full bg-[#FAF8F5]/90 hover:bg-white text-[#444444] flex items-center justify-center shadow-sm cursor-pointer"
+            aria-label="Close item details"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div className="p-5 sm:p-6 overflow-y-auto space-y-4">
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <span className="font-['Cormorant_Garamond',serif] text-[11px] uppercase tracking-[0.18em] font-bold text-[#6E5F51]">
+                {product.category}
+              </span>
+              <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold uppercase tracking-[0.08em] text-[#444444] mt-0.5 leading-snug">
+                {product.name}
+              </h2>
+            </div>
+            {product.isVegetarian && (
+              <span
+                className="inline-flex items-center justify-center w-4 h-4 border border-[#005243] bg-white rounded-[2px] shrink-0 mt-1"
+                title="100% Pure Vegetarian"
+              >
+                <span className="w-2 h-2 rounded-full bg-[#005243]" />
+              </span>
+            )}
+          </div>
+
+          <div className="flex items-baseline gap-2">
+            <span className="font-['Plus_Jakarta_Sans',sans-serif] text-xl font-bold text-[#444444]">
+              ₹{product.price.toLocaleString('en-IN')}
+            </span>
+            <span className="font-['EB_Garamond',serif] text-xs italic text-[#5C5245]">
+              100% Pure Vegetarian &amp; Eggfree · Inclusive of taxes
+            </span>
+          </div>
+
+          <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#525252] leading-relaxed">
+            {product.description}
+          </p>
+
+          {product.category === 'Cakes' && (
+            <div>
+              <div className="text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.16em] font-bold text-[#444444] mb-2">
+                Select Size / Weight
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {[`${product.weight || '650g'} (Standard)`, '1.0kg (Celebration)'].map((w) => (
+                  <button
+                    key={w}
+                    type="button"
+                    onClick={() => setSelectedWeight(w)}
+                    className={`px-3.5 py-2 text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold rounded-xs border cursor-pointer transition-colors ${
+                      selectedWeight === w
+                        ? 'bg-[#C8B9AA] text-[#444444] border-[#444444]/30'
+                        : 'bg-white text-[#525252] border-[#D1C7B8] hover:border-[#C8B9AA]'
+                    }`}
+                  >
+                    {w}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {product.ingredients && product.ingredients.length > 0 && (
+            <div>
+              <div className="text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.16em] font-bold text-[#444444] mb-1.5">
+                Key Ingredients
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {product.ingredients.map((ing) => (
+                  <span
+                    key={ing}
+                    className="bg-[#EFEAE0] border border-[#D1C7B8] text-[#525252] px-2.5 py-0.5 rounded-xs text-[11px] font-['Cormorant_Garamond',serif] font-semibold uppercase tracking-wider"
+                  >
+                    {ing}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+
+        <div className="p-4 sm:px-6 border-t border-[#D1C7B8] bg-white flex items-center gap-3 shrink-0">
+          <div className="inline-flex items-center border border-[#C8B9AA] bg-[#FAF8F5] rounded-xs h-11">
+            <button
+              type="button"
+              onClick={() => setQty((q) => Math.max(1, q - 1))}
+              className="px-3 h-full text-base font-bold text-[#444444] hover:bg-[#D1C7B8]/40 cursor-pointer"
+              aria-label="Decrease quantity"
+            >
+              −
+            </button>
+            <span className="px-2.5 text-sm font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#444444]">
+              {qty}
+            </span>
+            <button
+              type="button"
+              onClick={() => setQty((q) => q + 1)}
+              className="px-3 h-full text-base font-bold text-[#444444] hover:bg-[#D1C7B8]/40 cursor-pointer"
+              aria-label="Increase quantity"
+            >
+              +
+            </button>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => onAddToCart(product, qty, selectedWeight)}
+            className="flex-1 h-11 bg-[#C8B9AA] hover:bg-[#C1BFB3] text-[#444444] border border-[#444444]/20 rounded-xs font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold tracking-[0.16em] uppercase cursor-pointer transition-colors"
+          >
+            ADD TO BAG · ₹{(product.price * qty).toLocaleString('en-IN')}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function OrderContent() {
+  const searchParams = useSearchParams();
+  const productParam = searchParams.get('product');
+  const categoryParam = searchParams.get('category');
+  const filterParam = searchParams.get('filter');
+
   const { cartItems, addToCart, updateQuantity, setIsCartOpen, totalCount, subtotal } = useCart();
+
+  const targetProduct = useMemo(
+    () => (productParam ? PRODUCTS.find((p) => p.id === productParam) || null : null),
+    [productParam]
+  );
+
+  const requestedCategory = useMemo(() => {
+    if (targetProduct) return getOrderCategoryForProduct(targetProduct);
+    return resolveOrderCategoryFromParam(categoryParam);
+  }, [targetProduct, categoryParam]);
+
+  const hasDeepLinkTarget = Boolean(targetProduct || requestedCategory || filterParam === 'bestseller');
 
   const [step, setStep] = useState<OrderStep>('welcome');
   const [fulfillmentMode, setFulfillmentMode] = useState<FulfillmentMode>('delivery');
@@ -192,25 +422,65 @@ export default function OrderPage() {
     cakes: true,
     strawberry: false,
     'pudding-tubs': false,
+    'cheese-cakes': false,
+    'tea-cakes': false,
+    'swiss-rolls': false,
     'small-serves': false,
   });
 
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuSearchQuery, setMenuSearchQuery] = useState('');
-  const [onlyBestsellers, setOnlyBestsellers] = useState(false);
+  const [onlyBestsellers, setOnlyBestsellers] = useState(filterParam === 'bestseller');
   const [navDrawerOpen, setNavDrawerOpen] = useState(false);
+  const [modalProduct, setModalProduct] = useState<Product | null>(null);
 
-  // Organize TKC catalog into the 4 requested categories
+  // If user already completed Welcome + Location in this tab session and arrives via a product/category link,
+  // carry their selected mode & location forward directly into the menu + target product modal.
+  useEffect(() => {
+    try {
+      const saved = sessionStorage.getItem(SESSION_PREFS_KEY);
+      if (saved && hasDeepLinkTarget) {
+        const parsed = JSON.parse(saved) as {
+          mode?: FulfillmentMode;
+          city?: CityChoice;
+          area?: string;
+        };
+        if (parsed.mode) setFulfillmentMode(parsed.mode);
+        if (parsed.city) setSelectedCity(parsed.city);
+        if (parsed.area) setSelectedOutletArea(parsed.area);
+
+        const targetCat = requestedCategory || 'cakes';
+        setExpandedCategories({
+          cakes: targetCat === 'cakes' || filterParam === 'bestseller',
+          strawberry: targetCat === 'strawberry',
+          'pudding-tubs': targetCat === 'pudding-tubs' || filterParam === 'bestseller',
+          'cheese-cakes': targetCat === 'cheese-cakes',
+          'tea-cakes': targetCat === 'tea-cakes',
+          'swiss-rolls': targetCat === 'swiss-rolls',
+          'small-serves': targetCat === 'small-serves' || filterParam === 'bestseller',
+        });
+        setOnlyBestsellers(filterParam === 'bestseller');
+        setStep('menu');
+        if (targetProduct) {
+          setModalProduct(targetProduct);
+        }
+      }
+    } catch {
+      // Ignore storage access errors
+    }
+  }, [hasDeepLinkTarget, requestedCategory, targetProduct, filterParam]);
+
+  // Organize TKC catalog into all 7 categories
   const orderCategories: OrderCategory[] = useMemo(() => {
     const cakes = PRODUCTS.filter((p) => p.category === 'Cakes');
     const puddingTubs = PRODUCTS.filter(
       (p) => p.category === 'Mousse & Pudding' || p.category === 'Tresleches'
     );
+    const teaCakes = PRODUCTS.filter((p) => p.category === 'Buttercake');
     const smallServes = PRODUCTS.filter(
       (p) =>
         p.category === 'Pastries' ||
         p.category === 'French Toast' ||
-        p.category === 'Buttercake' ||
         p.category === 'Cold Coffee'
     );
 
@@ -226,12 +496,51 @@ export default function OrderPage() {
         title: 'Strawberry Menu',
         image: '/assets/menu/rose-tres-leches.jpg',
         items: [],
+        seasonalNote: {
+          heading: 'Seasonal Strawberry Collection',
+          description:
+            'Our fresh Mahabaleshwar strawberry entremets and chilled berry tubs rotate seasonally. For pre-orders or bespoke strawberry celebration cakes, reach out directly to our Gurugram Atelier.',
+          whatsappMessage:
+            'Hi The Kreme Cakery! I would like to inquire about the Strawberry Menu.',
+        },
       },
       {
         id: 'pudding-tubs',
         title: 'Pudding Tubs',
         image: '/assets/menu/nutella-cheesecake-mousse.jpg',
         items: puddingTubs,
+      },
+      {
+        id: 'cheese-cakes',
+        title: 'Cheese Cakes',
+        image: '/assets/hero/hero_sculptural_entremet.jpg',
+        items: [],
+        seasonalNote: {
+          heading: 'Artisanal Eggfree Cheese Cakes',
+          description:
+            'Whipped cream-cheese and baked celebration cheesecakes prepared 100% pure vegetarian and gelatin-free. Message us on WhatsApp for today’s whole cheesecake flavors or check Nutella Cheesecake Mousse under Pudding Tubs.',
+          whatsappMessage:
+            'Hi The Kreme Cakery! I would like to order a Cheese Cake.',
+        },
+      },
+      {
+        id: 'tea-cakes',
+        title: 'Tea Cakes',
+        image: '/assets/menu/chocochip-butter-cake.jpg',
+        items: teaCakes,
+      },
+      {
+        id: 'swiss-rolls',
+        title: 'Swiss Rolls',
+        image: '/assets/menu/tiramisu-pastry.jpg',
+        items: [],
+        seasonalNote: {
+          heading: '100% Eggfree Swiss Rolls',
+          description:
+            'Light, hand-rolled cocoa and vanilla sponge roulades layered with Belgian ganache and whipped cream. Message our Gurugram Atelier on WhatsApp for daily Swiss Roll availability and flavors.',
+          whatsappMessage:
+            'Hi The Kreme Cakery! I would like to inquire about Swiss Rolls availability today.',
+        },
       },
       {
         id: 'small-serves',
@@ -255,7 +564,40 @@ export default function OrderPage() {
   };
 
   const handleSelectOutlet = (areaLabel?: string) => {
-    setSelectedOutletArea(areaLabel || 'Gurugram · DLF Phase 4');
+    const resolvedArea = areaLabel || 'Gurugram · DLF Phase 4';
+    setSelectedOutletArea(resolvedArea);
+    try {
+      sessionStorage.setItem(
+        SESSION_PREFS_KEY,
+        JSON.stringify({
+          mode: fulfillmentMode,
+          city: selectedCity,
+          area: resolvedArea,
+        })
+      );
+    } catch {
+      // Ignore storage write errors
+    }
+
+    if (hasDeepLinkTarget) {
+      const targetCat = requestedCategory || 'cakes';
+      setExpandedCategories({
+        cakes: targetCat === 'cakes' || filterParam === 'bestseller',
+        strawberry: targetCat === 'strawberry',
+        'pudding-tubs': targetCat === 'pudding-tubs' || filterParam === 'bestseller',
+        'cheese-cakes': targetCat === 'cheese-cakes',
+        'tea-cakes': targetCat === 'tea-cakes',
+        'swiss-rolls': targetCat === 'swiss-rolls',
+        'small-serves': targetCat === 'small-serves' || filterParam === 'bestseller',
+      });
+      setOnlyBestsellers(filterParam === 'bestseller');
+      setStep('menu');
+      if (targetProduct) {
+        setModalProduct(targetProduct);
+      }
+      return;
+    }
+
     setStep('categories');
   };
 
@@ -264,6 +606,9 @@ export default function OrderPage() {
       cakes: catId === 'cakes',
       strawberry: catId === 'strawberry',
       'pudding-tubs': catId === 'pudding-tubs',
+      'cheese-cakes': catId === 'cheese-cakes',
+      'tea-cakes': catId === 'tea-cakes',
+      'swiss-rolls': catId === 'swiss-rolls',
       'small-serves': catId === 'small-serves',
     });
     setStep('menu');
@@ -342,6 +687,12 @@ export default function OrderPage() {
               CAKES &amp; DESSERTS · GURUGRAM
             </div>
           </div>
+
+          {targetProduct && (
+            <div className="mb-4 px-4 py-1.5 rounded-full bg-[#FAF8F5]/30 border border-[#FAF8F5]/50 font-['EB_Garamond',serif] text-xs sm:text-sm text-[#444444]">
+              Selected: <span className="font-semibold">{targetProduct.name}</span>
+            </div>
+          )}
 
           <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[32px] font-bold text-[#444444] tracking-[0.03em] mb-8">
             Welcome to The Kreme Cakery!
@@ -522,7 +873,11 @@ export default function OrderPage() {
           <div className="space-y-4">
             <button
               type="button"
-              onClick={() => handleSelectOutlet(areaQuery.trim() ? `Gurugram · ${areaQuery.trim()}` : 'Gurugram · DLF Phase 4')}
+              onClick={() =>
+                handleSelectOutlet(
+                  areaQuery.trim() ? `Gurugram · ${areaQuery.trim()}` : 'Gurugram · DLF Phase 4'
+                )
+              }
               className="w-full text-left bg-white border border-[#D1C7B8] hover:border-[#C8B9AA] rounded-xl p-4 shadow-xs hover:shadow-md transition-all flex items-center gap-4 cursor-pointer group"
             >
               <div className="w-20 h-20 sm:w-24 sm:h-24 shrink-0 border border-[#C8B9AA]/70 bg-[#FAF8F5] flex flex-col items-center justify-center p-2 text-center">
@@ -548,7 +903,7 @@ export default function OrderPage() {
               </div>
             </button>
 
-            {/* Info Banner (matches Image 3 callout style in TKC's warm palette) */}
+            {/* Info Banner */}
             <div className="rounded-xl bg-[#D1C7B8]/45 border border-[#C8B9AA] px-4 py-3.5 flex items-start gap-3 text-sm font-['EB_Garamond',serif] text-[#444444]">
               <svg className="w-5 h-5 stroke-[#6E5F51] fill-none shrink-0 mt-0.5" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="12" cy="12" r="10" />
@@ -564,7 +919,7 @@ export default function OrderPage() {
           </div>
         </div>
 
-        {/* Select a City Modal / Bottom Sheet (Image 2) */}
+        {/* Select a City Modal / Bottom Sheet */}
         {cityModalOpen && (
           <div
             className="fixed inset-0 z-50 bg-[#211C17]/60 backdrop-blur-[1px] flex items-end sm:items-center justify-center"
@@ -595,7 +950,6 @@ export default function OrderPage() {
                     selectedCity === 'Gurugram' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
                   }`}
                 >
-                  {/* Minimal Landmark Sketch Icon */}
                   <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M6 30h24" />
                     <path d="M9 30V14h18v16" />
@@ -639,7 +993,7 @@ export default function OrderPage() {
   }
 
   // ============================================================================
-  // STEP 3: 4-CATEGORY BANNER MENU (Image 4)
+  // STEP 3: CATEGORY BANNER MENU
   // ============================================================================
   if (step === 'categories') {
     return (
@@ -710,7 +1064,7 @@ export default function OrderPage() {
   }
 
   // ============================================================================
-  // STEP 4: ACCORDION CATEGORY DROPDOWNS & HORIZONTAL SPLIT ITEM CARDS (Image 5)
+  // STEP 4: ACCORDION CATEGORY DROPDOWNS & HORIZONTAL SPLIT ITEM CARDS
   // ============================================================================
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#444444] pb-28">
@@ -804,7 +1158,7 @@ export default function OrderPage() {
           </div>
         )}
 
-        {/* 4 Category Dropdown Accordions */}
+        {/* Category Dropdown Accordions */}
         <div className="divide-y divide-[#D1C7B8]">
           {orderCategories.map((cat) => {
             const visibleItems = filterProducts(cat.items);
@@ -824,8 +1178,8 @@ export default function OrderPage() {
                       {cat.title}
                     </h2>
                     <span className="font-['EB_Garamond',serif] text-sm text-[#5C5245]">
-                      {cat.id === 'strawberry'
-                        ? '(Seasonal)'
+                      {cat.seasonalNote
+                        ? '(Pre-Order)'
                         : `(${hasActiveSearch ? visibleItems.length : cat.items.length})`}
                     </span>
                   </div>
@@ -845,21 +1199,21 @@ export default function OrderPage() {
 
                 {isOpen && (
                   <div className="pb-5 space-y-4">
-                    {cat.id === 'strawberry' ? (
+                    {cat.seasonalNote ? (
                       <div className="bg-white border border-[#D1C7B8] rounded-xl p-5 shadow-2xs space-y-3">
                         <div className="flex items-center justify-between gap-2">
                           <span className="font-['Cormorant_Garamond',serif] text-base font-bold uppercase tracking-[0.12em] text-[#444444]">
-                            Seasonal Strawberry Collection
+                            {cat.seasonalNote.heading}
                           </span>
                           <span className="inline-flex items-center justify-center w-3.5 h-3.5 border border-[#005243] bg-white rounded-[2px] shrink-0" title="100% Pure Vegetarian">
                             <span className="w-1.5 h-1.5 rounded-full bg-[#005243]" />
                           </span>
                         </div>
                         <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245] leading-relaxed">
-                          Our fresh Mahabaleshwar strawberry entremets and chilled berry tubs rotate seasonally. For pre-orders or bespoke strawberry celebration cakes, reach out directly to our Gurugram Atelier.
+                          {cat.seasonalNote.description}
                         </p>
                         <a
-                          href="https://wa.me/918510015799?text=Hi%20The%20Kreme%20Cakery!%20I%20would%20like%20to%20inquire%20about%20the%20Strawberry%20Menu."
+                          href={`https://wa.me/918510015799?text=${encodeURIComponent(cat.seasonalNote.whatsappMessage)}`}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="btn-miam-rose min-h-[40px] inline-flex items-center text-xs"
@@ -879,10 +1233,12 @@ export default function OrderPage() {
                             key={product.id}
                             className="bg-white border border-[#D1C7B8]/90 rounded-xl overflow-hidden shadow-2xs grid grid-cols-12 min-h-[155px]"
                           >
-                            {/* Left: Product Photo + Bestseller Tag */}
-                            <Link
-                              href={`/product/${product.id}`}
-                              className="col-span-5 relative bg-[#D1C7B8]/25 overflow-hidden block"
+                            {/* Left: Product Photo + Bestseller Tag -> Opens In-Flow Quick Modal */}
+                            <button
+                              type="button"
+                              onClick={() => setModalProduct(product)}
+                              className="col-span-5 relative bg-[#D1C7B8]/25 overflow-hidden block cursor-pointer text-left"
+                              aria-label={`View details for ${product.name}`}
                             >
                               <img
                                 src={product.image}
@@ -895,17 +1251,21 @@ export default function OrderPage() {
                                   BESTSELLER
                                 </span>
                               )}
-                            </Link>
+                            </button>
 
                             {/* Right: Title, Veg Dot, Description, Price & ADD */}
                             <div className="col-span-7 p-3.5 flex flex-col justify-between">
                               <div>
                                 <div className="flex items-start justify-between gap-2">
-                                  <Link href={`/product/${product.id}`} className="group/item">
+                                  <button
+                                    type="button"
+                                    onClick={() => setModalProduct(product)}
+                                    className="group/item text-left cursor-pointer"
+                                  >
                                     <h3 className="font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.06em] text-[#444444] group-hover/item:text-[#6E5F51] leading-snug">
                                       {product.name}
                                     </h3>
-                                  </Link>
+                                  </button>
                                   {product.isVegetarian && (
                                     <span
                                       className="inline-flex items-center justify-center w-3.5 h-3.5 border border-[#005243] bg-white rounded-[2px] shrink-0 mt-0.5"
@@ -978,6 +1338,18 @@ export default function OrderPage() {
         </div>
       </div>
 
+      {/* Product Detail Sheet inside the /order Flow */}
+      {modalProduct && (
+        <ProductQuickModal
+          product={modalProduct}
+          onClose={() => setModalProduct(null)}
+          onAddToCart={(prod, qty, weight) => {
+            addToCart(prod, qty, { weight });
+            setModalProduct(null);
+          }}
+        />
+      )}
+
       {/* Floating View Bag Bar */}
       {totalCount > 0 && (
         <div className="fixed bottom-4 inset-x-0 px-4 z-30 pointer-events-none">
@@ -996,5 +1368,19 @@ export default function OrderPage() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function OrderPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-screen bg-[#C8B9AA] flex items-center justify-center font-['Cormorant_Garamond',serif] text-lg text-[#444444]">
+          Loading Atelier Ordering...
+        </div>
+      }
+    >
+      <OrderContent />
+    </Suspense>
   );
 }

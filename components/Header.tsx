@@ -109,9 +109,9 @@ export const Header: React.FC = () => {
               >
                 <div className="flex items-center gap-0.5 whitespace-nowrap">
                   <Link
-                    href="/store"
+                    href="/order"
                     className={`py-2 px-1 transition-all text-[#444444] hover:opacity-75 ${
-                      pathname === '/store' ? 'border-b-2 border-[#444444]' : ''
+                      pathname === '/order' || pathname === '/store' ? 'border-b-2 border-[#444444]' : ''
                     }`}
                   >
                     STORE
@@ -137,22 +137,52 @@ export const Header: React.FC = () => {
                   >
                     <div className="bg-[#D1C7B8] border border-[#444444]/20 shadow-2xl py-2 px-1.5 text-[#444444] text-xs font-semibold tracking-[0.11em] uppercase rounded-xs">
                       <Link
-                        href="/store?category=Festive"
+                        href="/order?category=Cakes"
                         className={`block px-4 py-2 ${dropdownHover} transition-colors text-[#444444] font-bold`}
                       >
-                        Christmas &amp; New Year
+                        Cakes
                       </Link>
                       <Link
-                        href="/store?filter=bestseller"
+                        href="/order?category=Strawberry"
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
+                      >
+                        Strawberry Menu
+                      </Link>
+                      <Link
+                        href="/order?category=pudding-tubs"
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
+                      >
+                        Pudding Tubs
+                      </Link>
+                      <Link
+                        href="/order?category=cheese-cakes"
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
+                      >
+                        Cheese Cakes
+                      </Link>
+                      <Link
+                        href="/order?category=tea-cakes"
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
+                      >
+                        Tea Cakes
+                      </Link>
+                      <Link
+                        href="/order?category=swiss-rolls"
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
+                      >
+                        Swiss Rolls
+                      </Link>
+                      <Link
+                        href="/order?category=small-serves"
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
+                      >
+                        Small Serves
+                      </Link>
+                      <Link
+                        href="/order?filter=bestseller"
                         className={`block px-4 py-2 ${dropdownHover} transition-colors`}
                       >
                         Bestsellers
-                      </Link>
-                      <Link
-                        href="/store?category=Cakes"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Celebration Cakes
                       </Link>
                       <Link
                         href="/custom-cakes"
@@ -160,48 +190,12 @@ export const Header: React.FC = () => {
                       >
                         Customized Cakes Studio
                       </Link>
-                      <Link
-                        href="/store?category=Pastries"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Pastries
-                      </Link>
-                      <Link
-                        href="/store?category=Tresleches"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Tres Leches Collection
-                      </Link>
-                      <Link
-                        href="/store?category=Mousse%20%26%20Pudding"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Mousse &amp; Puddings
-                      </Link>
-                      <Link
-                        href="/store?category=French Toast"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Brioche French Toast
-                      </Link>
-                      <Link
-                        href="/store?category=Buttercake"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Pure Buttercakes
-                      </Link>
-                      <Link
-                        href="/store?category=Cold Coffee"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Cold Coffee &amp; Frappes
-                      </Link>
                       <div className="my-1 border-t border-[#444444]/10"></div>
                       <Link
-                        href="/store"
+                        href="/order"
                         className={`block px-4 py-2 ${dropdownHover} transition-colors font-bold text-[#444444]`}
                       >
-                        Shop All Delights →
+                        Order Online →
                       </Link>
                     </div>
                   </div>
@@ -307,7 +301,7 @@ export const Header: React.FC = () => {
         >
           <div className={`${navBg} text-[#444444] px-5 sm:px-6 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] font-['Cormorant_Garamond',serif] tracking-[0.16em] uppercase text-sm space-y-1`}>
             {[
-              { href: '/store', label: 'Store' },
+              { href: '/order', label: 'Store' },
               { href: '/about', label: 'About Us' },
               { href: '/founders-note', label: 'Founders Note' },
               { href: '/contact', label: 'Contact Us' },
@@ -393,7 +387,7 @@ export const Header: React.FC = () => {
                         key={item.id}
                         type="button"
                         onClick={() => {
-                          router.push(`/product/${item.id}`);
+                          router.push(`/order?product=${item.id}`);
                           setSearchOpen(false);
                         }}
                         className={`w-full text-left flex items-center gap-3 p-3 min-h-[52px] rounded-lg hover:bg-[#D1C7B8] transition-colors cursor-pointer border border-transparent ${searchResultHighlight}`}

@@ -11,7 +11,7 @@ export default function AboutPage() {
     'late-2025': {
       tag: 'THE BEGINNING · LATE 2025',
       heading: 'From First Test Bakes to Pure Vegetarian Pastry Craft',
-      text: 'The Kreme Cakery began in late 2025 with Head Chef Bhavvya Aggarwal perfecting eggless dessert recipes from a single oven. Refusing to compromise on lightness or flavor, every sponge, ganache, and fruit compote was crafted from scratch without eggs or animal gelatin.',
+      text: 'The Kreme Cakery began in late 2025 with Head Chef Bhavvya Aggarwal perfecting eggfree dessert recipes from a single oven. Refusing to compromise on lightness or flavor, every sponge, ganache, and fruit compote was crafted from scratch without eggs or animal gelatin.',
       image: '/assets/storefront-illustration.jpg',
     },
     'early-2026': {
@@ -115,7 +115,7 @@ export default function AboutPage() {
 
             <div className="pt-2">
               <Link
-                href="/store"
+                href="/order"
                 className="btn-miam-rose min-h-[44px] inline-flex items-center"
               >
                 <span>EXPLORE ATELIER STORE</span>

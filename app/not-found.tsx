@@ -13,7 +13,7 @@ export default function NotFound() {
         The pastry creation or atelier room you are searching for is unavailable or has been relocated.
       </p>
       <Link
-        href="/store"
+        href="/order"
         className="px-6 py-3 rounded-xs bg-[#C1BFB3] hover:bg-[#C8B9AA] text-[#444444] border border-[#C8B9AA] font-['Cormorant_Garamond',serif] uppercase tracking-widest text-xs font-bold transition-all shadow-xs"
       >
         Return to Atelier Store

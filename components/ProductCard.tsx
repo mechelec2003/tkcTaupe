@@ -26,7 +26,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
       
       {/* Product Image Frame (Zero white background leak, dark neutral underlay) */}
       <div className="relative aspect-square w-full bg-[#211C17]/10 overflow-hidden">
-        <Link href={`/product/${product.id}`} className="block w-full h-full">
+        <Link href={`/order?product=${product.id}`} className="block w-full h-full">
           <img
             src={product.image}
             alt={product.name}
@@ -89,7 +89,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             </span>
           </div>
 
-          <Link href={`/product/${product.id}`} className="block group/title">
+          <Link href={`/order?product=${product.id}`} className="block group/title">
             <h3 className={`font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#444444] ${titleHoverColor} leading-snug line-clamp-2 min-h-[2.4rem] sm:min-h-[2.8rem] transition-colors mb-2`}>
               {product.name}
             </h3>
@@ -124,7 +124,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             </button>
 
             <Link
-              href={`/product/${product.id}`}
+              href={`/order?product=${product.id}`}
               className="hidden sm:inline-flex px-2 py-2 min-h-[40px] items-center text-xs font-['Cormorant_Garamond',serif] tracking-[0.14em] uppercase font-bold text-[#5C5245] hover:text-[#444444] transition-colors"
               aria-label={`View details for ${product.name}`}
             >

@@ -29,7 +29,7 @@ export default function FoundersNotePage() {
             ======================================================== */}
         <div className="space-y-6 sm:space-y-7 text-left max-w-3xl mx-auto font-['EB_Garamond',serif] text-base sm:text-lg text-[#444444] leading-[1.8] sm:leading-[1.95] font-normal">
           <p>
-            The Kreme Cakery began in late 2025 with a focused vision, a single oven, and a heartfelt determination to elevate 100% pure vegetarian desserts. Too often, eggless cakes were treated as an afterthought: heavy, overly sweet, and lacking depth. I wanted to prove that cakes, pastries, and layered desserts crafted completely without eggs could rival the finest patisseries anywhere, uniting airy sponges, silky ganaches, and vibrant fruit compotes.
+            The Kreme Cakery began in late 2025 with a focused vision, a single oven, and a heartfelt determination to elevate 100% pure vegetarian desserts. Too often, eggfree cakes were treated as an afterthought: heavy, overly sweet, and lacking depth. I wanted to prove that cakes, pastries, and layered desserts crafted completely without eggs could rival the finest patisseries anywhere, uniting airy sponges, silky ganaches, and vibrant fruit compotes.
           </p>
 
           <p>
@@ -64,7 +64,7 @@ export default function FoundersNotePage() {
         {/* Explore Store Button */}
         <div className="pt-8 text-center">
           <Link
-            href="/store"
+            href="/order"
             className="btn-miam-rose min-h-[44px] inline-flex items-center"
           >
             EXPLORE OUR CREATIONS

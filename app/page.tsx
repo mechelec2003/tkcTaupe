@@ -18,42 +18,42 @@ const MIAM_MENU_CARDS = [
     title: 'CHRISTMAS & NEW YEAR',
     subtitle: 'Curated holiday menu & winter favorites',
     image: '/assets/festive/christmas_hamper_hero.jpg',
-    link: '/store?category=Festive',
+    link: '/order?category=Festive',
   },
   {
     id: 'celebration-cakes',
     title: 'CELEBRATION CAKES',
     subtitle: 'Centerpieces crafted 100% pure veg',
     image: '/assets/menu/hazelnut-dark-chocolate-cake.jpg',
-    link: '/store?category=Cakes',
+    link: '/order?category=Cakes',
   },
   {
     id: 'artisanal-pastries',
     title: 'ARTISANAL PASTRIES',
     subtitle: 'Biscoff, Blueberry & Truffle slices',
     image: '/assets/menu/chocolate-biscoff-pastry.jpg',
-    link: '/store?category=Pastries',
+    link: '/order?category=Pastries',
   },
   {
     id: 'tres-leches',
     title: 'TRES LECHES',
     subtitle: 'Rose, Chocolate, Coffee & Vanilla',
     image: '/assets/menu/rose-tres-leches.jpg',
-    link: '/store?category=Tresleches',
+    link: '/order?category=Tresleches',
   },
   {
     id: 'mousse-puddings',
     title: 'MOUSSE & PUDDINGS',
     subtitle: 'Nutella Cheesecake, Banoffee & Tiramisu',
     image: '/assets/menu/nutella-cheesecake-mousse.jpg',
-    link: '/store?category=Mousse%20%26%20Pudding',
+    link: '/order?category=Mousse%20%26%20Pudding',
   },
   {
     id: 'buttercakes-coffee',
-    title: 'BUTTERCAKES & COFFEE',
+    title: 'TEA CAKES & COFFEE',
     subtitle: 'Chocochip loaves, Brioche & Cold Brews',
     image: '/assets/menu/chocochip-butter-cake.jpg',
-    link: '/store?category=Buttercake',
+    link: '/order?category=Buttercake',
   },
 ];
 
@@ -149,7 +149,10 @@ export default function HomePage() {
       {/* ========================================================
           3. 3 PILLARS + 4. ATELIER SPOTLIGHT (Hero Tabletop Studio Background)
           ======================================================== */}
-      <div className="bg-gradient-to-b from-[#C0BCB6] via-[#B7B3AD] to-[#AFA9A2] border-y border-[#444444]/12">
+      <div
+        className="relative bg-[#C0BCB6] bg-cover bg-center bg-no-repeat border-y border-[#444444]/12"
+        style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
+      >
         <section className="py-14 sm:py-20 px-4 sm:px-12">
           <div className="max-w-6xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-14 text-center">
@@ -164,11 +167,11 @@ export default function HomePage() {
                 />
               </div>
               <div>
-                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
-                  PURE INGREDIENTS
+                  <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
+                  FINEST INGREDIENTS
                 </h3>
                 <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
-                  Pure seasonal fruits, roasted Piedmont hazelnuts &amp; 54% Belgian couverture chocolate.
+                  Crafted with premium-quality ingredients.
                 </p>
               </div>
             </div>
@@ -178,13 +181,13 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_family_sketch.png"
-                  alt="Family Heritage & Bespoke Care Outline Sketch"
+                  alt="Independently Built, Passionately Crafted Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
-                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
-                  FAMILY HERITAGE
+                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.16em] uppercase text-[#444444] mb-1.5 max-w-xs">
+                  INDEPENDENTLY BUILT, PASSIONATELY CRAFTED
                 </h3>
                 <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
                   Proudly independent, self-funded, and baked fresh daily in DLF Phase 4, Gurugram.
@@ -197,16 +200,16 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_craft_sketch.png"
-                  alt="Handcrafted Eggless Baking Outline Sketch"
+                  alt="Handcrafted Eggfree Baking Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
                 <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
-                  100% EGGLESS CRAFT
+                  100% EGGFREE CRAFT
                 </h3>
                 <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
-                  Handcrafted from scratch—100% eggless and gelatin-free for lighter, richer celebrations.
+                  Handcrafted from scratch - 100% eggfree and gelatin-free for indulgent and richer celebrations.
                 </p>
               </div>
             </div>
@@ -246,7 +249,7 @@ export default function HomePage() {
             </h2>
 
             <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#525252] max-w-xl leading-relaxed font-normal">
-              From slow-simmered berry compotes and velvety whipped cream rings to hand-placed 24K gold leaf, every cake leaves our Gurugram kitchen fresh and 100% eggless.
+              From slow-simmered berry compotes and velvety whipped cream rings to hand-placed 24K gold leaf, every cake leaves our Gurugram kitchen fresh and 100% eggfree.
             </p>
           </div>
 
@@ -266,7 +269,7 @@ export default function HomePage() {
           {bestsellers.map((product) => (
             <Link
               key={product.id}
-              href={`/product/${product.id}`}
+              href={`/order?product=${product.id}`}
               className="group block shrink-0 w-[62vw] max-w-[260px] md:w-auto md:max-w-none md:shrink snap-start"
             >
               <div className="w-full aspect-[4/5] overflow-hidden bg-[#C9BFAE] mb-2.5">
@@ -300,7 +303,7 @@ export default function HomePage() {
           </h2>
 
           <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-            The Kreme Cakery began in late 2025 with a single deck oven, an obsession with pure ingredients, and a refusal to cut corners. When Gurugram celebrations wanted lighter, 100% vegetarian desserts without heavy fondant or artificial shortcuts, we began crafting multi-layered cakes, Tres Leches, and pastries completely eggless from scratch.
+            The Kreme Cakery began in late 2025 with a single deck oven, an obsession with pure ingredients, and a refusal to cut corners. When Gurugram celebrations wanted lighter, 100% vegetarian desserts without heavy fondant or artificial shortcuts, we began crafting multi-layered cakes, Tres Leches, and pastries completely eggfree from scratch.
           </p>
 
           <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#5C5245] leading-relaxed font-normal">

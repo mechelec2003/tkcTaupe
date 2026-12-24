@@ -39,7 +39,7 @@ const CAKE_INSPIRATIONS: CakeInspiration[] = [
 
 const FAQS = [
   {
-    q: 'Are all customized cakes 100% pure vegetarian and eggless?',
+    q: 'Are all customized cakes 100% pure vegetarian and eggfree?',
     a: 'Yes, always. Every sponge, mousse, ganache, and fruit compote in our Gurugram kitchen is prepared strictly egg-free and gelatin-free.',
   },
   {
@@ -99,7 +99,7 @@ export default function CustomCakesPage() {
             </h1>
 
             <p className="font-['EB_Garamond',serif] text-base sm:text-xl text-[#525252] max-w-lg leading-relaxed">
-              Have a celebration in mind? Tell us what you&apos;re looking for directly on WhatsApp—our Gurugram pastry chefs craft every custom cake 100% pure vegetarian and eggless.
+              Have a celebration in mind? Tell us what you&apos;re looking for directly on WhatsApp—our Gurugram pastry chefs craft every custom cake 100% pure vegetarian and eggfree.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1 w-full sm:w-auto">
