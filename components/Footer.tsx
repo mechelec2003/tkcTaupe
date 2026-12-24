@@ -80,19 +80,19 @@ export const Footer: React.FC = () => {
     <footer className="bg-[#C8B9AA] text-[#444444] pt-12 sm:pt-16 pb-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-10">
         
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 pb-10 sm:pb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 pb-10 sm:pb-12">
           
           {/* Brand Wordmark on Left (matching Header styling, no box) */}
-          <div className="md:col-span-4 flex flex-col items-start">
+          <div className="sm:col-span-2 lg:col-span-4 min-w-0 flex flex-col items-start">
             <Link
               href="/"
               className="group inline-block py-1 text-center mb-4 sm:mb-5 transition-opacity hover:opacity-90 max-w-full"
             >
-              <div className="text-2xl sm:text-3xl lg:text-[34px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.14em] sm:tracking-[0.18em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
+              <div className="text-[22px] sm:text-2xl lg:text-[21px] xl:text-[26px] 2xl:text-[30px] font-['Cormorant_Garamond',serif] font-bold tracking-[0.10em] xl:tracking-[0.14em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
                 THE KREME CAKERY
               </div>
               <div className="h-[1px] w-4/5 mx-auto my-1 sm:my-1.5 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
-              <div className="text-[11px] sm:text-xs lg:text-[13px] tracking-[0.12em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
+              <div className="text-[10px] sm:text-[11px] lg:text-[9.5px] xl:text-[11px] tracking-[0.09em] xl:tracking-[0.14em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
                 Cakes, Pastries &amp; Desserts · Delhi NCR
               </div>
             </Link>
@@ -103,7 +103,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Quick Links */}
-          <div className="md:col-span-3">
+          <div className="lg:col-span-3 min-w-0">
             <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#444444] mb-2.5 sm:mb-3">
               QUICK LINKS
             </h4>
@@ -137,7 +137,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Information */}
-          <div className="md:col-span-2">
+          <div className="lg:col-span-2 min-w-0">
             <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#444444] mb-2.5 sm:mb-3">
               INFORMATION
             </h4>
@@ -175,7 +175,7 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Interactive Policies (Real Modals, eliminating dead AI links) */}
-          <div className="md:col-span-3">
+          <div className="sm:col-span-2 lg:col-span-3 min-w-0">
             <h4 className="font-['Cormorant_Garamond',serif] text-sm tracking-[0.22em] font-bold uppercase text-[#444444] mb-2.5 sm:mb-3">
               POLICIES & ASSURANCE
             </h4>

@@ -60,7 +60,7 @@ export const Header: React.FC = () => {
           <div className="w-full flex items-center justify-between gap-1.5 sm:gap-4">
             
             {/* Mobile Menu & Search Buttons (< lg) */}
-            <div className="flex items-center gap-1 sm:gap-2 lg:hidden shrink-0">
+            <div className="flex sm:flex-1 items-center sm:justify-start gap-1 sm:gap-2 lg:hidden shrink-0">
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}

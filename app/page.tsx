@@ -71,8 +71,8 @@ export default function HomePage() {
         <div className="grid grid-cols-1 md:grid-cols-12 min-h-0 md:min-h-[500px] lg:min-h-[650px]">
           
           {/* Left Hero Panel (Order 2 on mobile, Order 1 on desktop) */}
-          <div className="md:col-span-5 order-2 md:order-1 flex flex-col justify-center items-center text-center p-6 py-10 sm:p-10 md:p-8 lg:p-16 space-y-4 sm:space-y-5 lg:space-y-6">
-            <h1 className="font-['Cormorant_Garamond',serif] text-[21px] sm:text-4xl lg:text-5xl font-normal text-[#444444] tracking-[0.14em] sm:tracking-[0.18em] uppercase leading-tight max-w-md">
+          <div className="md:col-span-5 order-2 md:order-1 min-w-0 flex flex-col justify-center items-center text-center p-6 py-10 sm:p-10 md:p-6 lg:p-10 xl:p-16 space-y-4 sm:space-y-5 lg:space-y-6">
+            <h1 className="font-['Cormorant_Garamond',serif] text-[21px] sm:text-3xl md:text-[23px] lg:text-[32px] xl:text-5xl font-normal text-[#444444] tracking-[0.12em] sm:tracking-[0.14em] xl:tracking-[0.18em] uppercase leading-tight max-w-md w-full">
               ONE YEAR OF BEING A PART OF YOUR CELEBRATIONS!
             </h1>
 
