@@ -73,8 +73,7 @@ function resolveOrderCategoryFromParam(param: string | null): OrderCategoryId | 
     normalized === 'small-serves' ||
     normalized === 'small serves' ||
     normalized === 'pastries' ||
-    normalized === 'french toast' ||
-    normalized === 'cold coffee'
+    normalized === 'french toast'
   ) {
     return 'small-serves';
   }
@@ -161,7 +160,7 @@ function OrderHeader({
           >
             <div>
               <div className="flex items-center justify-between pb-4 border-b border-[#D1C7B8]">
-                <span className="font-['Cormorant_Garamond',serif] text-base font-bold tracking-[0.16em] uppercase text-[#6E5F51]">
+                <span className="font-['Cormorant_Garamond',serif] text-base font-bold tracking-[0.14em] uppercase whitespace-nowrap text-[#6E5F51]">
                   THE KREME CAKERY
                 </span>
                 <button
@@ -400,7 +399,10 @@ function OrderContent() {
   const { cartItems, addToCart, updateQuantity, setIsCartOpen, totalCount, subtotal } = useCart();
 
   const targetProduct = useMemo(
-    () => (productParam ? PRODUCTS.find((p) => p.id === productParam) || null : null),
+    () =>
+      productParam
+        ? PRODUCTS.find((p) => p.id === productParam && p.category !== 'Cold Coffee') || null
+        : null,
     [productParam]
   );
 
@@ -478,10 +480,7 @@ function OrderContent() {
     );
     const teaCakes = PRODUCTS.filter((p) => p.category === 'Buttercake');
     const smallServes = PRODUCTS.filter(
-      (p) =>
-        p.category === 'Pastries' ||
-        p.category === 'French Toast' ||
-        p.category === 'Cold Coffee'
+      (p) => p.category === 'Pastries' || p.category === 'French Toast'
     );
 
     return [
@@ -679,11 +678,11 @@ function OrderContent() {
 
         <div className="max-w-md w-full mx-auto flex flex-col items-center text-center my-auto py-8">
           {/* Framed Brand Wordmark Box */}
-          <div className="border border-[#FAF8F5]/80 px-8 sm:px-10 py-5 mb-9">
-            <div className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-normal tracking-[0.22em] uppercase text-[#FAF8F5]">
+          <div className="border border-[#FAF8F5]/80 px-5 sm:px-9 py-4 sm:py-5 mb-9 max-w-full">
+            <div className="font-['Cormorant_Garamond',serif] text-[17px] min-[360px]:text-[19px] min-[400px]:text-[21px] sm:text-3xl font-normal tracking-[0.12em] sm:tracking-[0.20em] uppercase whitespace-nowrap text-[#FAF8F5]">
               THE KREME CAKERY
             </div>
-            <div className="mt-1.5 font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] tracking-[0.26em] uppercase text-[#FAF8F5]/90">
+            <div className="mt-1.5 font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] tracking-[0.22em] sm:tracking-[0.26em] uppercase text-[#FAF8F5]/90">
               CAKES &amp; DESSERTS · GURUGRAM
             </div>
           </div>
@@ -694,8 +693,9 @@ function OrderContent() {
             </div>
           )}
 
-          <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[32px] font-bold text-[#444444] tracking-[0.03em] mb-8">
-            Welcome to The Kreme Cakery!
+          <h1 className="font-['Cormorant_Garamond',serif] text-[20px] min-[360px]:text-[22px] sm:text-[30px] font-bold text-[#444444] tracking-[0.03em] mb-8 leading-snug">
+            Welcome to{' '}
+            <span className="whitespace-nowrap">THE KREME CAKERY!</span>
           </h1>
 
           {/* Stacked Pill Buttons: DELIVERY / PICK UP */}
@@ -798,8 +798,8 @@ function OrderContent() {
 
           {/* Centered Framed Wordmark */}
           <div className="flex justify-center mb-7">
-            <div className="border border-[#C8B9AA] px-7 py-3.5 text-center">
-              <div className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold tracking-[0.2em] uppercase text-[#6E5F51]">
+            <div className="border border-[#C8B9AA] px-5 sm:px-7 py-3.5 text-center max-w-full">
+              <div className="font-['Cormorant_Garamond',serif] text-[15px] min-[360px]:text-[17px] sm:text-xl font-bold tracking-[0.14em] sm:tracking-[0.2em] uppercase whitespace-nowrap text-[#6E5F51]">
                 THE KREME CAKERY
               </div>
               <div className="font-['Cormorant_Garamond',serif] text-[9px] tracking-[0.24em] uppercase text-[#6E5F51]/85 mt-0.5">
@@ -1141,7 +1141,7 @@ function OrderContent() {
                 type="text"
                 value={menuSearchQuery}
                 onChange={(e) => setMenuSearchQuery(e.target.value)}
-                placeholder="Search cakes, chocolate, tiramisu, coffee..."
+                placeholder="Search cakes, chocolate, tiramisu, tea cakes..."
                 className="flex-1 text-sm font-['EB_Garamond',serif] text-[#444444] placeholder-[#5C5245]/70 bg-transparent focus:outline-none"
                 autoFocus
               />

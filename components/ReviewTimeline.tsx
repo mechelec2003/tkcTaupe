@@ -154,7 +154,7 @@ export const ReviewTimeline: React.FC = () => {
             Crafted for Moments, Remembered Forever
           </h2>
           <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#525252] max-w-xl mx-auto font-normal">
-            Handcrafted French entremets, trusted by many across Gurugram &amp; Delhi NCR
+            Timeless creations trusted by many across Gurugram &amp; Delhi NCR
           </p>
         </div>
 

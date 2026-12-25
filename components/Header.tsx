@@ -46,9 +46,10 @@ export const Header: React.FC = () => {
 
   const searchResults = searchQuery.trim()
     ? PRODUCTS.filter((p) =>
-        p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.category.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.description.toLowerCase().includes(searchQuery.toLowerCase())
+        p.category !== 'Cold Coffee' &&
+        (p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          p.category.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          p.description.toLowerCase().includes(searchQuery.toLowerCase()))
       ).slice(0, 5)
     : [];
 
@@ -368,7 +369,7 @@ export const Header: React.FC = () => {
                       Popular Searches
                     </p>
                     <div className="flex flex-wrap justify-center gap-2 mt-3">
-                      {['Hazelnut', 'Biscoff', 'Tiramisu', 'Rose Tres Leches', 'Nutella', 'Cold Coffee'].map((term) => (
+                      {['Hazelnut', 'Biscoff', 'Tiramisu', 'Rose Tres Leches', 'Nutella', 'Buttercake'].map((term) => (
                         <button
                           key={term}
                           type="button"

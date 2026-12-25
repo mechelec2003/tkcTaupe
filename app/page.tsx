@@ -49,9 +49,16 @@ const MIAM_MENU_CARDS = [
     link: '/order?category=Mousse%20%26%20Pudding',
   },
   {
+    id: 'swiss-rolls',
+    title: 'SWISS ROLLS',
+    subtitle: 'Hand-rolled eggfree cocoa & vanilla roulades',
+    image: '/assets/menu/tiramisu-pastry.jpg',
+    link: '/order?category=swiss-rolls',
+  },
+  {
     id: 'buttercakes-coffee',
-    title: 'TEA CAKES & COFFEE',
-    subtitle: 'Chocochip loaves, Brioche & Cold Brews',
+    title: 'TEA CAKES',
+    subtitle: 'Chocochip & dark chocolate butter tea loaves',
     image: '/assets/menu/chocochip-butter-cake.jpg',
     link: '/order?category=Buttercake',
   },
@@ -119,7 +126,7 @@ export default function HomePage() {
           </h2>
         </div>
 
-        <div className="flex md:grid md:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none scrollbar-none -mx-4 px-4 sm:-mx-8 sm:px-8 md:mx-0 md:px-0">
+        <div className="flex md:grid md:grid-cols-4 lg:grid-cols-7 gap-4 sm:gap-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none scrollbar-none -mx-4 px-4 sm:-mx-8 sm:px-8 md:mx-0 md:px-0">
           {MIAM_MENU_CARDS.map((cat) => (
             <Link
               key={cat.id}
@@ -181,16 +188,16 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_family_sketch.png"
-                  alt="Independently Built, Passionately Crafted Outline Sketch"
+                  alt="Heritage & Artisan Craftsmanship Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
-                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.16em] uppercase text-[#444444] mb-1.5 max-w-xs">
-                  INDEPENDENTLY BUILT, PASSIONATELY CRAFTED
+                <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
+                  HERITAGE
                 </h3>
                 <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
-                  Proudly independent, self-funded, and baked fresh daily in DLF Phase 4, Gurugram.
+                  Independently Built &amp; Passionately Crafted.
                 </p>
               </div>
             </div>
@@ -200,16 +207,16 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_craft_sketch.png"
-                  alt="Handcrafted Eggfree Baking Outline Sketch"
+                  alt="Placing Edible Gold Foil on Handcrafted Cake Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
                 <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.18em] uppercase text-[#444444] mb-1.5">
-                  100% EGGFREE CRAFT
+                  EXQUISITELY CRAFTED
                 </h3>
                 <p className="font-['EB_Garamond',serif] text-sm sm:text-base italic text-[#525252] max-w-xs leading-relaxed">
-                  Handcrafted from scratch - 100% eggfree and gelatin-free for indulgent and richer celebrations.
+                  Handcrafted from scratch - 100% eggfree and gelatin-free crafts.
                 </p>
               </div>
             </div>
@@ -245,11 +252,11 @@ export default function HomePage() {
             </span>
 
             <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl italic font-semibold leading-tight text-[#444444] max-w-2xl">
-              Atelier Kreme is a quiet devotion to pure vegetarian craftsmanship and honest French pastry.
+              Atelier Kreme is a quiet devotion to pure vegetarian craftsmanship. An expression of artisanal excellence.
             </h2>
 
             <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#525252] max-w-xl leading-relaxed font-normal">
-              From slow-simmered berry compotes and velvety whipped cream rings to hand-placed 24K gold leaf, every cake leaves our Gurugram kitchen fresh and 100% eggfree.
+              Slow-simmered in-house compotes, pure Belgian chocolate, French chantilly to hand-placed 24 carat gold leaf, every cake is handcrafted and made to perfection and to your doorstep.
             </p>
           </div>
 
