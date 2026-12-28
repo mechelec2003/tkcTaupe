@@ -186,12 +186,6 @@ export const Header: React.FC = () => {
                         Small Serves
                       </Link>
                       <Link
-                        href="/order?filter=bestseller"
-                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
-                      >
-                        Bestsellers
-                      </Link>
-                      <Link
                         href="/custom-cakes"
                         className={`block px-4 py-2 ${dropdownHover} transition-colors font-bold text-[#444444]`}
                       >
@@ -375,7 +369,7 @@ export const Header: React.FC = () => {
                       Popular Searches
                     </p>
                     <div className="flex flex-wrap justify-center gap-2 mt-3">
-                      {['Hazelnut', 'Biscoff', 'Tiramisu', 'Rose Tres Leches', 'Nutella', 'Buttercake'].map((term) => (
+                      {['Hazelnut', 'Strawberry', 'Tiramisu', 'Rose Tres Leches', 'Nutella', 'Buttercake'].map((term) => (
                         <button
                           key={term}
                           type="button"

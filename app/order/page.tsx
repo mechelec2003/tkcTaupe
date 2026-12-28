@@ -86,8 +86,7 @@ function resolveOrderCategoryFromParam(param: string | null): OrderCategoryId | 
   if (
     normalized === 'small-serves' ||
     normalized === 'small serves' ||
-    normalized === 'pastries' ||
-    normalized === 'french toast'
+    normalized === 'pastries'
   ) {
     return 'small-serves';
   }
@@ -277,11 +276,6 @@ function ProductQuickModal({
             alt={product.name}
             className="w-full h-full object-cover"
           />
-          {product.isBestseller && (
-            <span className="absolute top-3 left-3 bg-[#6E5F51] text-[#FAF8F5] text-[10px] font-['Plus_Jakarta_Sans',sans-serif] font-bold tracking-[0.14em] uppercase px-2.5 py-1 shadow-xs">
-              BESTSELLER
-            </span>
-          )}
           <button
             type="button"
             onClick={onClose}
@@ -408,7 +402,6 @@ function OrderContent() {
   const searchParams = useSearchParams();
   const productParam = searchParams.get('product');
   const categoryParam = searchParams.get('category');
-  const filterParam = searchParams.get('filter');
 
   const { cartItems, addToCart, updateQuantity, setIsCartOpen, totalCount, subtotal } = useCart();
 
@@ -425,7 +418,7 @@ function OrderContent() {
     return resolveOrderCategoryFromParam(categoryParam);
   }, [targetProduct, categoryParam]);
 
-  const hasDeepLinkTarget = Boolean(targetProduct || requestedCategory || filterParam === 'bestseller');
+  const hasDeepLinkTarget = Boolean(targetProduct || requestedCategory);
 
   const [step, setStep] = useState<OrderStep>('welcome');
   const [fulfillmentMode, setFulfillmentMode] = useState<FulfillmentMode>('delivery');
@@ -447,7 +440,6 @@ function OrderContent() {
 
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuSearchQuery, setMenuSearchQuery] = useState('');
-  const [onlyBestsellers, setOnlyBestsellers] = useState(filterParam === 'bestseller');
   const [navDrawerOpen, setNavDrawerOpen] = useState(false);
   const [modalProduct, setModalProduct] = useState<Product | null>(null);
 
@@ -468,16 +460,15 @@ function OrderContent() {
 
         const targetCat = requestedCategory || 'cakes';
         setExpandedCategories({
-          cakes: targetCat === 'cakes' || filterParam === 'bestseller',
+          cakes: targetCat === 'cakes',
           strawberry: targetCat === 'strawberry',
-          'pudding-tubs': targetCat === 'pudding-tubs' || filterParam === 'bestseller',
-          'tres-leches': targetCat === 'tres-leches' || filterParam === 'bestseller',
+          'pudding-tubs': targetCat === 'pudding-tubs',
+          'tres-leches': targetCat === 'tres-leches',
           'cheese-cakes': targetCat === 'cheese-cakes',
           'tea-cakes': targetCat === 'tea-cakes',
           'swiss-rolls': targetCat === 'swiss-rolls',
-          'small-serves': targetCat === 'small-serves' || filterParam === 'bestseller',
+          'small-serves': targetCat === 'small-serves',
         });
-        setOnlyBestsellers(filterParam === 'bestseller');
         setStep('menu');
         if (targetProduct) {
           setModalProduct(targetProduct);
@@ -486,7 +477,7 @@ function OrderContent() {
     } catch {
       // Ignore storage access errors
     }
-  }, [hasDeepLinkTarget, requestedCategory, targetProduct, filterParam]);
+  }, [hasDeepLinkTarget, requestedCategory, targetProduct]);
 
   // Organize TKC catalog into all 8 categories
   const orderCategories: OrderCategory[] = useMemo(() => {
@@ -498,15 +489,13 @@ function OrderContent() {
     const tresLeches = PRODUCTS.filter((p) => p.category === 'Tresleches');
     const cheesecakes = PRODUCTS.filter((p) => p.category === 'Cheesecakes');
     const teaCakes = PRODUCTS.filter((p) => p.category === 'Buttercake');
-    const smallServes = PRODUCTS.filter(
-      (p) => p.category === 'Pastries' || p.category === 'French Toast'
-    );
+    const smallServes = PRODUCTS.filter((p) => p.category === 'Pastries');
 
     return [
       {
         id: 'cakes',
         title: 'Cakes',
-        image: '/assets/menu/hazelnut-dark-chocolate-cake.jpg',
+        image: '/assets/menu/german-black-forest-cake.jpg',
         items: cakes,
       },
       {
@@ -536,13 +525,13 @@ function OrderContent() {
       {
         id: 'tea-cakes',
         title: 'Tea Cakes',
-        image: '/assets/menu/chocochip-butter-cake.jpg',
+        image: '/assets/menu/intense-chocolate-cake.jpg',
         items: teaCakes,
       },
       {
         id: 'swiss-rolls',
         title: 'Swiss Rolls',
-        image: '/assets/menu/tiramisu-pastry.jpg',
+        image: '/assets/menu/strawberry-cheesecake.jpg',
         items: [],
         seasonalNote: {
           heading: '100% Eggfree Swiss Rolls',
@@ -555,7 +544,7 @@ function OrderContent() {
       {
         id: 'small-serves',
         title: 'Small Serves',
-        image: '/assets/menu/chocolate-biscoff-pastry.jpg',
+        image: '/assets/menu/hazelnut-chocolate-pastry.jpg',
         items: smallServes,
       },
     ];
@@ -592,16 +581,15 @@ function OrderContent() {
     if (hasDeepLinkTarget) {
       const targetCat = requestedCategory || 'cakes';
       setExpandedCategories({
-        cakes: targetCat === 'cakes' || filterParam === 'bestseller',
+        cakes: targetCat === 'cakes',
         strawberry: targetCat === 'strawberry',
-        'pudding-tubs': targetCat === 'pudding-tubs' || filterParam === 'bestseller',
-        'tres-leches': targetCat === 'tres-leches' || filterParam === 'bestseller',
+        'pudding-tubs': targetCat === 'pudding-tubs',
+        'tres-leches': targetCat === 'tres-leches',
         'cheese-cakes': targetCat === 'cheese-cakes',
         'tea-cakes': targetCat === 'tea-cakes',
         'swiss-rolls': targetCat === 'swiss-rolls',
-        'small-serves': targetCat === 'small-serves' || filterParam === 'bestseller',
+        'small-serves': targetCat === 'small-serves',
       });
-      setOnlyBestsellers(filterParam === 'bestseller');
       setStep('menu');
       if (targetProduct) {
         setModalProduct(targetProduct);
@@ -637,20 +625,14 @@ function OrderContent() {
     cartItems.find((item) => item.product.id === productId);
 
   const filterProducts = (items: Product[]) => {
-    let result = items;
-    if (onlyBestsellers) {
-      result = result.filter((p) => p.isBestseller);
-    }
-    if (menuSearchQuery.trim()) {
-      const q = menuSearchQuery.toLowerCase();
-      result = result.filter(
-        (p) =>
-          p.name.toLowerCase().includes(q) ||
-          p.description.toLowerCase().includes(q) ||
-          p.category.toLowerCase().includes(q)
-      );
-    }
-    return result;
+    if (!menuSearchQuery.trim()) return items;
+    const q = menuSearchQuery.toLowerCase();
+    return items.filter(
+      (p) =>
+        p.name.toLowerCase().includes(q) ||
+        p.description.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q)
+    );
   };
 
   // ============================================================================
@@ -706,8 +688,8 @@ function OrderContent() {
             </div>
           )}
 
-          <h1 className="font-['Cormorant_Garamond',serif] text-[20px] min-[360px]:text-[22px] sm:text-[30px] font-bold text-[#444444] tracking-[0.03em] mb-8 leading-snug">
-            Welcome to{' '}
+          <h1 className="font-['Cormorant_Garamond',serif] text-[18px] min-[360px]:text-[20px] sm:text-[28px] font-bold uppercase text-[#444444] tracking-[0.05em] sm:tracking-[0.06em] mb-8 leading-snug">
+            WELCOME TO{' '}
             <span className="whitespace-nowrap">THE KREME CAKERY!</span>
           </h1>
 
@@ -1066,7 +1048,7 @@ function OrderContent() {
       />
 
       <div className="max-w-lg mx-auto px-4 pt-4">
-        {/* Top Utility Bar: Search + Filter + Menu Pill */}
+        {/* Top Utility Bar: Search + Menu Pill */}
         <div className="flex items-center justify-between gap-2 pb-3 border-b border-[#D1C7B8]/70">
           <div className="flex items-center gap-2">
             <button
@@ -1083,31 +1065,6 @@ function OrderContent() {
                 <circle cx="11" cy="11" r="8" />
                 <path d="m21 21-4.3-4.3" />
               </svg>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setOnlyBestsellers((prev) => !prev)}
-              className={`h-10 px-3 rounded-full border flex items-center gap-1.5 cursor-pointer transition-colors text-xs font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.12em] ${
-                onlyBestsellers
-                  ? 'bg-[#C8B9AA] border-[#C8B9AA] text-[#444444]'
-                  : 'bg-[#EFEAE0] border-[#D1C7B8] text-[#444444] hover:bg-[#D1C7B8]/50'
-              }`}
-              aria-label="Filter bestsellers"
-              aria-pressed={onlyBestsellers}
-            >
-              <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-                <line x1="4" y1="21" x2="4" y2="14" />
-                <line x1="4" y1="10" x2="4" y2="3" />
-                <line x1="12" y1="21" x2="12" y2="12" />
-                <line x1="12" y1="8" x2="12" y2="3" />
-                <line x1="20" y1="21" x2="20" y2="16" />
-                <line x1="20" y1="12" x2="20" y2="3" />
-                <line x1="1" y1="14" x2="7" y2="14" />
-                <line x1="9" y1="8" x2="15" y2="8" />
-                <line x1="17" y1="16" x2="23" y2="16" />
-              </svg>
-              {onlyBestsellers && <span>Bestsellers</span>}
             </button>
           </div>
 
@@ -1149,7 +1106,7 @@ function OrderContent() {
         <div className="divide-y divide-[#D1C7B8]">
           {orderCategories.map((cat) => {
             const visibleItems = filterProducts(cat.items);
-            const hasActiveSearch = menuSearchQuery.trim().length > 0 || onlyBestsellers;
+            const hasActiveSearch = menuSearchQuery.trim().length > 0;
             const isOpen = hasActiveSearch ? visibleItems.length > 0 : expandedCategories[cat.id];
 
             return (
@@ -1220,7 +1177,7 @@ function OrderContent() {
                             key={`${cat.id}-${product.id}`}
                             className="bg-white border border-[#D1C7B8]/90 rounded-xl overflow-hidden shadow-2xs grid grid-cols-12 min-h-[155px]"
                           >
-                            {/* Left: Product Photo + Bestseller Tag -> Opens In-Flow Quick Modal */}
+                            {/* Left: Product Photo -> Opens In-Flow Quick Modal */}
                             <button
                               type="button"
                               onClick={() => setModalProduct(product)}
@@ -1233,11 +1190,6 @@ function OrderContent() {
                                 className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
                                 loading="lazy"
                               />
-                              {product.isBestseller && (
-                                <span className="absolute top-0 left-0 bg-[#6E5F51] text-[#FAF8F5] text-[9px] font-['Plus_Jakarta_Sans',sans-serif] font-bold tracking-[0.14em] uppercase px-2.5 py-1 shadow-xs">
-                                  BESTSELLER
-                                </span>
-                              )}
                             </button>
 
                             {/* Right: Title, Veg Dot, Description, Price & ADD */}

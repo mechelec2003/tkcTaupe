@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { PRODUCTS } from '../data/inventory';
@@ -14,17 +14,10 @@ const HERO_IMAGE = {
 
 const MIAM_MENU_CARDS = [
   {
-    id: 'holiday-hampers',
-    title: 'CHRISTMAS & NEW YEAR',
-    subtitle: 'Curated holiday menu & winter favorites',
-    image: '/assets/festive/christmas_hamper_hero.jpg',
-    link: '/order?category=Festive',
-  },
-  {
     id: 'celebration-cakes',
     title: 'CELEBRATION CAKES',
     subtitle: 'Centerpieces crafted 100% pure veg',
-    image: '/assets/menu/hazelnut-dark-chocolate-cake.jpg',
+    image: '/assets/menu/german-black-forest-cake.jpg',
     link: '/order?category=Cakes',
   },
   {
@@ -37,8 +30,8 @@ const MIAM_MENU_CARDS = [
   {
     id: 'artisanal-pastries',
     title: 'ARTISANAL CREATIONS',
-    subtitle: 'Biscoff, Blueberry & Truffle slices',
-    image: '/assets/menu/chocolate-biscoff-pastry.jpg',
+    subtitle: 'Hazelnut, Blueberry & Tiramisu slices',
+    image: '/assets/menu/hazelnut-chocolate-pastry.jpg',
     link: '/order?category=Pastries',
   },
   {
@@ -66,22 +59,57 @@ const MIAM_MENU_CARDS = [
     id: 'swiss-rolls',
     title: 'SWISS ROLLS',
     subtitle: 'Hand-rolled eggfree cocoa & vanilla roulades',
-    image: '/assets/menu/tiramisu-pastry.jpg',
+    image: '/assets/menu/strawberry-cheesecake.jpg',
     link: '/order?category=swiss-rolls',
   },
   {
     id: 'buttercakes-coffee',
     title: 'TEA CAKES',
-    subtitle: 'Chocochip & dark chocolate butter tea loaves',
-    image: '/assets/menu/chocochip-butter-cake.jpg',
+    subtitle: 'Intense chocolate & chocochip butter loaves',
+    image: '/assets/menu/intense-chocolate-cake.jpg',
     link: '/order?category=Buttercake',
   },
+];
+
+const FEATURED_PRODUCT_IDS = [
+  'cake-hazelnut-dark',
+  'cake-german-black-forest',
+  'tres-rose',
+  'mousse-nutella-cheesecake',
 ];
 
 export default function HomePage() {
   const router = useRouter();
   const [orderClicked, setOrderClicked] = useState(false);
-  const bestsellers = PRODUCTS.filter((p) => p.isBestseller).slice(0, 4);
+  const menuScrollRef = useRef<HTMLDivElement>(null);
+  const [canScrollPrev, setCanScrollPrev] = useState(false);
+  const [canScrollNext, setCanScrollNext] = useState(true);
+  const bestsellers = FEATURED_PRODUCT_IDS.map((id) => PRODUCTS.find((p) => p.id === id)).filter(
+    (p): p is NonNullable<typeof p> => Boolean(p)
+  );
+
+  const updateMenuScrollState = () => {
+    const el = menuScrollRef.current;
+    if (!el) return;
+    setCanScrollPrev(el.scrollLeft > 8);
+    setCanScrollNext(el.scrollLeft + el.clientWidth < el.scrollWidth - 8);
+  };
+
+  useEffect(() => {
+    updateMenuScrollState();
+    window.addEventListener('resize', updateMenuScrollState);
+    return () => window.removeEventListener('resize', updateMenuScrollState);
+  }, []);
+
+  const scrollMenuRow = (dir: 'prev' | 'next') => {
+    const el = menuScrollRef.current;
+    if (!el) return;
+    const distance = Math.max(el.clientWidth * 0.65, 280);
+    el.scrollBy({
+      left: dir === 'next' ? distance : -distance,
+      behavior: 'smooth',
+    });
+  };
 
   return (
     <div className="bg-[#D1C7B8] text-[#444444] overflow-hidden landing-theme-swap">
@@ -140,21 +168,58 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================
-          2. OUR MENU — MIAM 6-CARD EDITORIAL PORTRAIT GRID
+          2. OUR MENU — SINGLE-ROW HORIZONTAL EDITORIAL CAROUSEL
           ======================================================== */}
       <section className="py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
-        <div className="mb-8 sm:mb-12">
+        <div className="mb-8 sm:mb-12 flex items-center justify-between gap-4">
           <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.18em] text-[#444444]">
             OUR MENU
           </h2>
+
+          <div className="hidden md:flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => scrollMenuRow('prev')}
+              disabled={!canScrollPrev}
+              aria-label="Scroll menu left"
+              className={`w-10 h-10 rounded-full border border-[#444444]/25 flex items-center justify-center transition-all ${
+                canScrollPrev
+                  ? 'bg-[#FAF8F5] text-[#444444] hover:bg-[#C8B9AA] cursor-pointer shadow-xs'
+                  : 'bg-[#D1C7B8]/50 text-[#444444]/35 cursor-default'
+              }`}
+            >
+              <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              onClick={() => scrollMenuRow('next')}
+              disabled={!canScrollNext}
+              aria-label="Scroll menu right"
+              className={`w-10 h-10 rounded-full border border-[#444444]/25 flex items-center justify-center transition-all ${
+                canScrollNext
+                  ? 'bg-[#FAF8F5] text-[#444444] hover:bg-[#C8B9AA] cursor-pointer shadow-xs'
+                  : 'bg-[#D1C7B8]/50 text-[#444444]/35 cursor-default'
+              }`}
+            >
+              <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
         </div>
 
-        <div className="flex md:grid md:grid-cols-4 lg:grid-cols-7 gap-4 sm:gap-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none scrollbar-none -mx-4 px-4 sm:-mx-8 sm:px-8 md:mx-0 md:px-0">
+        <div
+          ref={menuScrollRef}
+          onScroll={updateMenuScrollState}
+          className="flex flex-nowrap gap-4 sm:gap-5 overflow-x-auto snap-x snap-mandatory scrollbar-none scroll-smooth -mx-4 px-4 sm:-mx-8 sm:px-8 md:mx-0 md:px-0"
+        >
           {MIAM_MENU_CARDS.map((cat) => (
             <Link
               key={cat.id}
               href={cat.link}
-              className="group flex flex-col items-start cursor-pointer shrink-0 w-[56vw] max-w-[220px] snap-start md:w-auto md:max-w-none md:shrink"
+              className="group flex flex-col items-start cursor-pointer shrink-0 w-[56vw] max-w-[220px] md:w-[190px] lg:w-[196px] md:max-w-none snap-start"
             >
               <div className="w-full aspect-[4/5] overflow-hidden bg-[#C1BFB3] mb-3 relative">
                 <img

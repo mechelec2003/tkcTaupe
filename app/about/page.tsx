@@ -7,17 +7,33 @@ import { ParisianAtelierDivider } from '../../components/ParisianAtelierDivider'
 export default function AboutPage() {
   const [activeEra, setActiveEra] = useState<'year-one' | 'future'>('year-one');
 
-  const eraStories = {
+  const eraStories: Record<
+    'year-one' | 'future',
+    {
+      tag: string;
+      heading: string;
+      paragraphs: string[];
+      image: string;
+    }
+  > = {
     'year-one': {
       tag: 'ONE YEAR OF DELIGHT',
       heading: 'Celebrating Year One at Our Flagship Gurugram Studio',
-      text: 'Marking one remarkable year of The Kreme Cakery, Head Chef Bhavvya Aggarwal and our pastry artisans bake fresh daily at B-234, DLF Super Mart - 1 in DLF City Phase 4, Gurugram—crafting celebration cakes, Tres Leches, and festive keepsake boxes prepared 100% pure vegetarian, eggfree, and gelatin-free from scratch.',
+      paragraphs: [
+        'What began as a humble dream in late 2025 has blossomed into a remarkable journey. From our beginnings to opening the doors of our flagship store at DLF Super Mart 1, DLF City Phase 4, Gurugram, in early 2026, every milestone has been shaped by passion, patience and an unwavering love for the art of patisserie.',
+        'Every recipe was refined, batch by batch, one celebration at a time — through birthdays, anniversaries and festive gatherings. Across Gurugram and Delhi NCR, our patrons welcomed our creations into their homes, not simply because they were pure vegetarian, but because every bite felt unforgettable.',
+        'Throughout this extraordinary first year, our dedicated team has poured immense care, craftsmanship and commitment into every creation. From thoughtfully sourced ingredients to carefully perfected flavours and textures, every detail reflects our belief that 100% pure vegetarian patisserie can be every bit as refined, indulgent and memorable.',
+      ],
       image: '/assets/illustrations/about_year_one_chef_coat_doodle.png',
     },
     'future': {
       tag: 'THE HORIZON',
-      heading: 'Expanding Seasonal Botanicals & Artisanal Desserts',
-      text: 'Looking ahead into year two, our kitchen is exploring seasonal Indian harvests—Kashmiri saffron infusions, Malabar dark cocoa, and fresh orchard fruit compotes—while staying devoted to unhurried craft for every celebration.',
+      heading: 'Crafting Tomorrow’s Celebrations Across Delhi NCR',
+      paragraphs: [
+        'As we step into our next chapter from our Gurugram flagship, our devotion remains unchanged — pairing the rigour of fine patisserie craftsmanship with distinctive flavour combinations crafted 100% pure vegetarian and eggfree.',
+        'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections — from slow-simmered fruit compotes and French Chantilly entremets to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
+        'No matter how many tables our keepsake boxes reach, every batch will continue to be shaped with the same patience, precision and uncompromising attention to detail that defined our very first year.',
+      ],
       image: '/assets/hero/about_future_desserts.jpg',
     },
   };
@@ -72,7 +88,7 @@ export default function AboutPage() {
           </h2>
 
           <p className="font-['EB_Garamond',serif] text-lg sm:text-2xl italic text-[#444444] leading-relaxed font-normal max-w-2xl mx-auto">
-            "The Kreme Cakery started as a humble dream—to make beautiful cakes with uncompromising ingredients and technique. We are here to make cakes that are rooted in craft and bold in flavour."
+            "At The Kreme Cakery, we believe in the beauty of craftsmanship and the art of distinctive flavours. Each creation is thoughtfully handcrafted, blending refined techniques with unique flavour combinations to make every celebration truly special."
           </p>
 
           {/* Center Artisan Mission Emblem */}
@@ -100,9 +116,17 @@ export default function AboutPage() {
               OUR CRAFT
             </h2>
 
-            <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-              We take technique seriously. Each layer, glaze, and texture is deliberate. Our wonderful bakers work with precision and patience, balancing rigor and creativity with each bake. The result is pastry that is modern yet timeless—beloved for its style and quality.
-            </p>
+            <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal">
+              <p>
+                Every layer has a purpose — from our in-house, slow-simmered compotes to delicate French Chantilly. Every texture is intentional, every flavour thoughtfully balanced.
+              </p>
+              <p>
+                Our team works with precision, patience and an unwavering attention to detail, bringing together the rigour of fine craftsmanship and the creativity of modern patisserie.
+              </p>
+              <p>
+                The result is a collection of cakes that feel modern yet timeless — celebrated for their distinctive style, exceptional flavours and uncompromising quality.
+              </p>
+            </div>
 
             <div className="pt-2">
               <Link
@@ -173,9 +197,11 @@ export default function AboutPage() {
                 {currentEra.heading}
               </h3>
 
-              <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-                {currentEra.text}
-              </p>
+              <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal">
+                {currentEra.paragraphs.map((paragraph, index) => (
+                  <p key={index}>{paragraph}</p>
+                ))}
+              </div>
             </div>
 
             {/* Era Image */}

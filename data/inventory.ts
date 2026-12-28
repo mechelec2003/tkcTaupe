@@ -7,7 +7,6 @@ export interface Product {
     | 'Tresleches'
     | 'Mousse & Pudding'
     | 'Cheesecakes'
-    | 'French Toast'
     | 'Buttercake'
     | 'Cold Coffee';
   price: number;
@@ -29,31 +28,14 @@ export const CATEGORIES = [
   { id: 'Tresleches', label: 'Tres Leches' },
   { id: 'Mousse & Pudding', label: 'Mousse & Puddings' },
   { id: 'Cheesecakes', label: 'Cheesecakes' },
-  { id: 'French Toast', label: 'Brioche French Toast' },
   { id: 'Buttercake', label: 'Buttercakes' },
   { id: 'Cold Coffee', label: 'Cold Coffee & Frappes' },
 ];
 
 export const PRODUCTS: Product[] = [
   // ========================================================
-  // PASTRIES (6 items)
+  // PASTRIES (4 items)
   // ========================================================
-  {
-    id: 'pastry-biscoff',
-    name: 'Chocolate Biscoff Pastry',
-    category: 'Pastries',
-    price: 375,
-    weight: '175g',
-    isVegetarian: true,
-    isBestseller: true,
-    rating: 4.9,
-    reviewCount: 312,
-    description:
-      'Eggfree dark cocoa sponge layered with caramelized Lotus Biscoff ganache, silky chocolate mousse, and crisp speculoos crumble—balancing warm spiced caramel with deep Belgian cocoa.',
-    image: '/assets/menu/chocolate-biscoff-pastry.jpg',
-    ingredients: ['Lotus Biscoff Spread', 'Eggfree Cocoa Sponge', 'Belgian Chocolate Ganache', 'Speculoos Crumble'],
-    suggestedPairingId: 'coffee-caramel',
-  },
   {
     id: 'pastry-hazelnut',
     name: 'Hazelnut Chocolate Pastry',
@@ -61,7 +43,6 @@ export const PRODUCTS: Product[] = [
     price: 325,
     weight: '180g',
     isVegetarian: true,
-    isBestseller: true,
     rating: 4.9,
     reviewCount: 384,
     description:
@@ -69,21 +50,6 @@ export const PRODUCTS: Product[] = [
     image: '/assets/menu/hazelnut-chocolate-pastry.jpg',
     ingredients: ['54% Dark Couverture', 'Piedmont Hazelnut Praline', 'Feuilletine Crunch', 'Rich Chocolate Ganache'],
     suggestedPairingId: 'coffee-vietnamese',
-  },
-  {
-    id: 'pastry-black-forest',
-    name: 'Black Forest Pastry',
-    category: 'Pastries',
-    price: 310,
-    weight: '190g',
-    isVegetarian: true,
-    rating: 4.8,
-    reviewCount: 248,
-    description:
-      'A classic German gâteau reimagined completely eggfree—moist chocolate layers infused with tart sour cherry compote, whipped chantilly cream, and shaved dark chocolate curls.',
-    image: '/assets/menu/black-forest-pastry.jpg',
-    ingredients: ['Sour Cherry Compote', 'Whipped Chantilly Cream', 'Eggfree Cocoa Sponge', 'Dark Chocolate Curls'],
-    suggestedPairingId: 'coffee-mocha',
   },
   {
     id: 'pastry-blueberry',
@@ -132,7 +98,7 @@ export const PRODUCTS: Product[] = [
   },
 
   // ========================================================
-  // CELEBRATION CAKES (8 items)
+  // CELEBRATION CAKES (7 items)
   // ========================================================
   {
     id: 'cake-hazelnut-dark',
@@ -141,7 +107,6 @@ export const PRODUCTS: Product[] = [
     price: 1195,
     weight: '650g',
     isVegetarian: true,
-    isBestseller: true,
     rating: 5.0,
     reviewCount: 412,
     description:
@@ -164,21 +129,6 @@ export const PRODUCTS: Product[] = [
     image: '/assets/menu/german-black-forest-cake.jpg',
     ingredients: ['Tart Black Cherries', 'Vanilla Mascarpone Cream', 'Dark Chocolate Bark', 'Eggfree Cocoa Chiffon'],
     suggestedPairingId: 'coffee-mocha',
-  },
-  {
-    id: 'cake-biscoff',
-    name: 'Chocolate Biscoff Cake',
-    category: 'Cakes',
-    price: 1195,
-    weight: '650g',
-    isVegetarian: true,
-    rating: 4.9,
-    reviewCount: 276,
-    description:
-      'Moist eggfree chocolate celebration gâteau enrobed in warm spiced Lotus Biscoff chocolate ganache and finished with caramelized speculoos biscuits around the crown.',
-    image: '/assets/menu/chocolate-biscoff-cake.jpg',
-    ingredients: ['Lotus Biscoff Spread', 'Belgian Milk & Dark Ganache', 'Speculoos Biscuits', 'Eggfree Chocolate Sponge'],
-    suggestedPairingId: 'coffee-caramel',
   },
   {
     id: 'cake-blueberry',
@@ -266,7 +216,6 @@ export const PRODUCTS: Product[] = [
     price: 425,
     weight: '250g',
     isVegetarian: true,
-    isBestseller: true,
     rating: 4.9,
     reviewCount: 289,
     description:
@@ -361,7 +310,6 @@ export const PRODUCTS: Product[] = [
     price: 475,
     weight: '190g',
     isVegetarian: true,
-    isBestseller: true,
     rating: 4.9,
     reviewCount: 356,
     description:
@@ -436,15 +384,15 @@ export const PRODUCTS: Product[] = [
   // ========================================================
   {
     id: 'cheesecake-salted-caramel',
-    name: 'Salted Caramel Cheesecake',
+    name: 'Salted Caramel Cheesecake Slice',
     category: 'Cheesecakes',
-    price: 995,
-    weight: '500g',
+    price: 345,
+    weight: '180g',
     isVegetarian: true,
     rating: 4.9,
     reviewCount: 158,
     description:
-      'Velvety 100% eggfree chocolate cream-cheese cheesecake over a dark cocoa cookie crust, crowned with piped chocolate ganache, slow-simmered salted caramel pool, caramelized hazelnuts, and 24K gold leaf.',
+      'Individual slice of velvety 100% eggfree chocolate cream-cheese cheesecake over a dark cocoa cookie crust, finished with piped chocolate ganache, slow-simmered salted caramel, caramelized hazelnuts, and 24K gold leaf.',
     image: '/assets/menu/salted-caramel-cheesecake.jpg',
     ingredients: ['Whipped Cream Cheese', 'Belgian Chocolate', 'House Salted Caramel', 'Dark Cocoa Cookie Base'],
     suggestedPairingId: 'coffee-caramel',
@@ -463,40 +411,6 @@ export const PRODUCTS: Product[] = [
     image: '/assets/menu/strawberry-cheesecake.jpg',
     ingredients: ['Artisanal Cream Cheese', 'Fresh Strawberries', 'Butter Biscuit Base', 'Madagascar Vanilla'],
     suggestedPairingId: 'coffee-vanilla',
-  },
-
-  // ========================================================
-  // BRIOCHE FRENCH TOAST (2 items)
-  // ========================================================
-  {
-    id: 'ft-hot-chocolate',
-    name: 'Hot Chocolate French Toast',
-    category: 'French Toast',
-    price: 425,
-    weight: '260g',
-    isVegetarian: true,
-    rating: 4.9,
-    reviewCount: 278,
-    description:
-      'Thick-cut house-baked eggfree brioche steeped in Madagascar vanilla custard, caramelized in cultured butter, and drenched in warm 54% Belgian dark chocolate ganache.',
-    image: '/assets/menu/hot-chocolate-french-toast.jpg',
-    ingredients: ['Artisanal Eggfree Brioche', 'Cultured Butter', '54% Dark Chocolate Pour', 'Cocoa Nibs'],
-    suggestedPairingId: 'coffee-caramel',
-  },
-  {
-    id: 'ft-tiramisu',
-    name: 'Tiramisu French Toast',
-    category: 'French Toast',
-    price: 425,
-    weight: '260g',
-    isVegetarian: true,
-    rating: 4.8,
-    reviewCount: 215,
-    description:
-      'Golden seared eggfree brioche steeped in freshly brewed espresso custard, crowned with whipped mascarpone crème and dusted with dark French cocoa.',
-    image: '/assets/menu/tiramisu-french-toast.jpg',
-    ingredients: ['Eggfree Brioche Loaf', 'Espresso Custard Soak', 'Mascarpone Crème', 'Raw French Cocoa'],
-    suggestedPairingId: 'coffee-vietnamese',
   },
 
   // ========================================================
@@ -579,7 +493,7 @@ export const PRODUCTS: Product[] = [
       'Smooth cold-shaken Arabica coffee swirled with house-made salted caramel and crowned with cold velvety milk foam.',
     image: '/assets/menu/caramel-cold-coffee.jpg',
     ingredients: ['Arabica Coffee Brew', 'House Salted Caramel', 'Chilled Milk Foam'],
-    suggestedPairingId: 'pastry-biscoff',
+    suggestedPairingId: 'pastry-hazelnut',
   },
   {
     id: 'coffee-coconut',
@@ -609,7 +523,7 @@ export const PRODUCTS: Product[] = [
       'Roasted espresso blended smoothly with Belgian dark chocolate ganache, chilled milk, and crushed ice under cocoa dust.',
     image: '/assets/menu/mocha-frappuccino.jpg',
     ingredients: ['Arabica Espresso', 'Dark Chocolate Ganache', 'Chilled Milk'],
-    suggestedPairingId: 'pastry-black-forest',
+    suggestedPairingId: 'cake-german-black-forest',
   },
   {
     id: 'coffee-vanilla',
