@@ -13,6 +13,7 @@ type OrderCategoryId =
   | 'cakes'
   | 'strawberry'
   | 'pudding-tubs'
+  | 'tres-leches'
   | 'cheese-cakes'
   | 'tea-cakes'
   | 'swiss-rolls'
@@ -43,9 +44,9 @@ const SESSION_PREFS_KEY = 'tkc_order_prefs_v1';
 
 function getOrderCategoryForProduct(product: Product): OrderCategoryId {
   if (product.category === 'Cakes') return 'cakes';
-  if (product.category === 'Mousse & Pudding' || product.category === 'Tresleches') {
-    return 'pudding-tubs';
-  }
+  if (product.category === 'Tresleches') return 'tres-leches';
+  if (product.category === 'Mousse & Pudding') return 'pudding-tubs';
+  if (product.category === 'Cheesecakes') return 'cheese-cakes';
   if (product.category === 'Buttercake') return 'tea-cakes';
   return 'small-serves';
 }
@@ -59,12 +60,25 @@ function resolveOrderCategoryFromParam(param: string | null): OrderCategoryId | 
     normalized === 'pudding-tubs' ||
     normalized === 'pudding tubs' ||
     normalized === 'mousse & pudding' ||
-    normalized === 'tresleches' ||
     normalized === 'festive'
   ) {
     return 'pudding-tubs';
   }
-  if (normalized === 'cheese-cakes' || normalized === 'cheese cakes') return 'cheese-cakes';
+  if (
+    normalized === 'tres-leches' ||
+    normalized === 'tres leches' ||
+    normalized === 'tresleches'
+  ) {
+    return 'tres-leches';
+  }
+  if (
+    normalized === 'cheese-cakes' ||
+    normalized === 'cheese cakes' ||
+    normalized === 'cheesecake' ||
+    normalized === 'cheesecakes'
+  ) {
+    return 'cheese-cakes';
+  }
   if (normalized === 'tea-cakes' || normalized === 'tea cakes' || normalized === 'buttercake') {
     return 'tea-cakes';
   }
@@ -424,6 +438,7 @@ function OrderContent() {
     cakes: true,
     strawberry: false,
     'pudding-tubs': false,
+    'tres-leches': false,
     'cheese-cakes': false,
     'tea-cakes': false,
     'swiss-rolls': false,
@@ -456,6 +471,7 @@ function OrderContent() {
           cakes: targetCat === 'cakes' || filterParam === 'bestseller',
           strawberry: targetCat === 'strawberry',
           'pudding-tubs': targetCat === 'pudding-tubs' || filterParam === 'bestseller',
+          'tres-leches': targetCat === 'tres-leches' || filterParam === 'bestseller',
           'cheese-cakes': targetCat === 'cheese-cakes',
           'tea-cakes': targetCat === 'tea-cakes',
           'swiss-rolls': targetCat === 'swiss-rolls',
@@ -472,12 +488,15 @@ function OrderContent() {
     }
   }, [hasDeepLinkTarget, requestedCategory, targetProduct, filterParam]);
 
-  // Organize TKC catalog into all 7 categories
+  // Organize TKC catalog into all 8 categories
   const orderCategories: OrderCategory[] = useMemo(() => {
     const cakes = PRODUCTS.filter((p) => p.category === 'Cakes');
-    const puddingTubs = PRODUCTS.filter(
-      (p) => p.category === 'Mousse & Pudding' || p.category === 'Tresleches'
+    const strawberryItems = PRODUCTS.filter((p) =>
+      p.name.toLowerCase().includes('strawberry')
     );
+    const puddingTubs = PRODUCTS.filter((p) => p.category === 'Mousse & Pudding');
+    const tresLeches = PRODUCTS.filter((p) => p.category === 'Tresleches');
+    const cheesecakes = PRODUCTS.filter((p) => p.category === 'Cheesecakes');
     const teaCakes = PRODUCTS.filter((p) => p.category === 'Buttercake');
     const smallServes = PRODUCTS.filter(
       (p) => p.category === 'Pastries' || p.category === 'French Toast'
@@ -493,34 +512,26 @@ function OrderContent() {
       {
         id: 'strawberry',
         title: 'Strawberry Menu',
-        image: '/assets/menu/rose-tres-leches.jpg',
-        items: [],
-        seasonalNote: {
-          heading: 'Seasonal Strawberry Collection',
-          description:
-            'Our fresh Mahabaleshwar strawberry entremets and chilled berry tubs rotate seasonally. For pre-orders or bespoke strawberry celebration cakes, reach out directly to our Gurugram Atelier.',
-          whatsappMessage:
-            'Hi The Kreme Cakery! I would like to inquire about the Strawberry Menu.',
-        },
+        image: '/assets/menu/strawberry-charlotte-cake.jpg',
+        items: strawberryItems,
       },
       {
         id: 'pudding-tubs',
         title: 'Pudding Tubs',
-        image: '/assets/menu/nutella-cheesecake-mousse.jpg',
+        image: '/assets/menu/matilda-tub.jpg',
         items: puddingTubs,
+      },
+      {
+        id: 'tres-leches',
+        title: 'Tres Leches',
+        image: '/assets/menu/strawberry-tres-leches.jpg',
+        items: tresLeches,
       },
       {
         id: 'cheese-cakes',
         title: 'Cheese Cakes',
-        image: '/assets/hero/hero_sculptural_entremet.jpg',
-        items: [],
-        seasonalNote: {
-          heading: 'Artisanal Eggfree Cheese Cakes',
-          description:
-            'Whipped cream-cheese and baked celebration cheesecakes prepared 100% pure vegetarian and gelatin-free. Message us on WhatsApp for today’s whole cheesecake flavors or check Nutella Cheesecake Mousse under Pudding Tubs.',
-          whatsappMessage:
-            'Hi The Kreme Cakery! I would like to order a Cheese Cake.',
-        },
+        image: '/assets/menu/salted-caramel-cheesecake.jpg',
+        items: cheesecakes,
       },
       {
         id: 'tea-cakes',
@@ -584,6 +595,7 @@ function OrderContent() {
         cakes: targetCat === 'cakes' || filterParam === 'bestseller',
         strawberry: targetCat === 'strawberry',
         'pudding-tubs': targetCat === 'pudding-tubs' || filterParam === 'bestseller',
+        'tres-leches': targetCat === 'tres-leches' || filterParam === 'bestseller',
         'cheese-cakes': targetCat === 'cheese-cakes',
         'tea-cakes': targetCat === 'tea-cakes',
         'swiss-rolls': targetCat === 'swiss-rolls',
@@ -605,6 +617,7 @@ function OrderContent() {
       cakes: catId === 'cakes',
       strawberry: catId === 'strawberry',
       'pudding-tubs': catId === 'pudding-tubs',
+      'tres-leches': catId === 'tres-leches',
       'cheese-cakes': catId === 'cheese-cakes',
       'tea-cakes': catId === 'tea-cakes',
       'swiss-rolls': catId === 'swiss-rolls',
@@ -1204,7 +1217,7 @@ function OrderContent() {
                         const cartLine = getCartLineForProduct(product.id);
                         return (
                           <div
-                            key={product.id}
+                            key={`${cat.id}-${product.id}`}
                             className="bg-white border border-[#D1C7B8]/90 rounded-xl overflow-hidden shadow-2xs grid grid-cols-12 min-h-[155px]"
                           >
                             {/* Left: Product Photo + Bestseller Tag -> Opens In-Flow Quick Modal */}

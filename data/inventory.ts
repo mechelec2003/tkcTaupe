@@ -6,6 +6,7 @@ export interface Product {
     | 'Cakes'
     | 'Tresleches'
     | 'Mousse & Pudding'
+    | 'Cheesecakes'
     | 'French Toast'
     | 'Buttercake'
     | 'Cold Coffee';
@@ -27,6 +28,7 @@ export const CATEGORIES = [
   { id: 'Pastries', label: 'Pastries' },
   { id: 'Tresleches', label: 'Tres Leches' },
   { id: 'Mousse & Pudding', label: 'Mousse & Puddings' },
+  { id: 'Cheesecakes', label: 'Cheesecakes' },
   { id: 'French Toast', label: 'Brioche French Toast' },
   { id: 'Buttercake', label: 'Buttercakes' },
   { id: 'Cold Coffee', label: 'Cold Coffee & Frappes' },
@@ -130,7 +132,7 @@ export const PRODUCTS: Product[] = [
   },
 
   // ========================================================
-  // CELEBRATION CAKES (6 items)
+  // CELEBRATION CAKES (8 items)
   // ========================================================
   {
     id: 'cake-hazelnut-dark',
@@ -223,9 +225,39 @@ export const PRODUCTS: Product[] = [
     ingredients: ['Whipped Mascarpone', 'Single-Origin Espresso', 'Eggfree Sponge', 'Pure French Cocoa'],
     suggestedPairingId: 'coffee-vietnamese',
   },
+  {
+    id: 'cake-chocolate-strawberry',
+    name: 'Chocolate Strawberry Cake',
+    category: 'Cakes',
+    price: 1095,
+    weight: '500g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 142,
+    description:
+      'Layers of moist eggfree dark chocolate sponge and bright diced strawberry compote crowned with piped Belgian chocolate ganache rosettes, glazed berries, and 24K gold leaf.',
+    image: '/assets/menu/chocolate-strawberry-cake.jpg',
+    ingredients: ['54% Belgian Dark Chocolate', 'Fresh Seasonal Strawberries', 'Strawberry Compote', 'Eggfree Cocoa Sponge'],
+    suggestedPairingId: 'coffee-mocha',
+  },
+  {
+    id: 'cake-strawberry-charlotte',
+    name: 'Strawberry Charlotte Cake',
+    category: 'Cakes',
+    price: 1145,
+    weight: '500g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 128,
+    description:
+      'Classic French charlotte crafted completely eggfree—velvety vanilla mascarpone mousse encircled by crisp golden savoiardi biscuits and brimming with halved strawberries and 24K gold leaf.',
+    image: '/assets/menu/strawberry-charlotte-cake.jpg',
+    ingredients: ['Eggfree Ladyfinger Biscuits', 'Fresh Halved Strawberries', 'Whipped Mascarpone Mousse', 'Madagascar Vanilla'],
+    suggestedPairingId: 'coffee-vanilla',
+  },
 
   // ========================================================
-  // TRES LECHES (5 items)
+  // TRES LECHES (6 items)
   // ========================================================
   {
     id: 'tres-rose',
@@ -303,9 +335,24 @@ export const PRODUCTS: Product[] = [
     ingredients: ['Madagascar Vanilla Bean', 'Classic Three-Milk Elixir', 'Chantilly Cream', 'Ground Cinnamon'],
     suggestedPairingId: 'coffee-caramel',
   },
+  {
+    id: 'tres-strawberry',
+    name: 'Strawberry Tres Leches',
+    category: 'Tresleches',
+    price: 425,
+    weight: '250g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 164,
+    description:
+      'Soft golden eggfree sponge bathed in chilled three-milk elixir, finished with cloud-soft vanilla chantilly cream, glazed fresh strawberry, and 24K edible gold leaf.',
+    image: '/assets/menu/strawberry-tres-leches.jpg',
+    ingredients: ['Three-Milk Vanilla Elixir', 'Fresh Strawberries', 'Whipped Chantilly Cream', 'Eggfree Vanilla Sponge'],
+    suggestedPairingId: 'coffee-vanilla',
+  },
 
   // ========================================================
-  // MOUSSE & PUDDING (3 items)
+  // MOUSSE & PUDDING (5 items)
   // ========================================================
   {
     id: 'mousse-nutella-cheesecake',
@@ -352,6 +399,70 @@ export const PRODUCTS: Product[] = [
     image: '/assets/menu/tiramisu-mousse.jpg',
     ingredients: ['Whipped Mascarpone', 'Arabica Espresso', 'Eggfree Sponge', 'Pure Dark Cocoa'],
     suggestedPairingId: 'coffee-vietnamese',
+  },
+  {
+    id: 'mousse-matilda-tub',
+    name: 'Matilda Tub',
+    category: 'Mousse & Pudding',
+    price: 445,
+    weight: '200g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 192,
+    description:
+      'Indulgent chocolate-on-chocolate spoonable tub layering moist eggfree dark fudge sponge under warm-setting glossy Callebaut milk and dark ganache finished with 24K gold leaf.',
+    image: '/assets/menu/matilda-tub.jpg',
+    ingredients: ['Belgian Chocolate Ganache', 'Eggfree Dark Fudge Sponge', 'Cocoa Crumble', '24K Edible Gold Leaf'],
+    suggestedPairingId: 'coffee-mocha',
+  },
+  {
+    id: 'mousse-strawberry-matilda-tub',
+    name: 'Strawberry Matilda Tub',
+    category: 'Mousse & Pudding',
+    price: 475,
+    weight: '220g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 176,
+    description:
+      'Deep eggfree chocolate fudge base layered with ruby-red strawberry compote and fresh diced berries beneath silky Belgian chocolate mousse, finished with fresh strawberry and gold leaf.',
+    image: '/assets/menu/strawberry-matilda-tub.jpg',
+    ingredients: ['Belgian Chocolate Mousse', 'Fresh Diced Strawberries', 'Eggfree Fudge Base', 'Strawberry Compote'],
+    suggestedPairingId: 'coffee-vanilla',
+  },
+
+  // ========================================================
+  // CHEESECAKES (2 items)
+  // ========================================================
+  {
+    id: 'cheesecake-salted-caramel',
+    name: 'Salted Caramel Cheesecake',
+    category: 'Cheesecakes',
+    price: 995,
+    weight: '500g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 158,
+    description:
+      'Velvety 100% eggfree chocolate cream-cheese cheesecake over a dark cocoa cookie crust, crowned with piped chocolate ganache, slow-simmered salted caramel pool, caramelized hazelnuts, and 24K gold leaf.',
+    image: '/assets/menu/salted-caramel-cheesecake.jpg',
+    ingredients: ['Whipped Cream Cheese', 'Belgian Chocolate', 'House Salted Caramel', 'Dark Cocoa Cookie Base'],
+    suggestedPairingId: 'coffee-caramel',
+  },
+  {
+    id: 'cheesecake-strawberry',
+    name: 'Strawberry Cheesecake',
+    category: 'Cheesecakes',
+    price: 995,
+    weight: '500g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 144,
+    description:
+      'Creamy 100% eggfree Madagascar vanilla cream-cheese cheesecake set on a buttery digestive biscuit crust, filled with glazed fresh strawberries, piped cream cheese swirls, and 24K gold leaf.',
+    image: '/assets/menu/strawberry-cheesecake.jpg',
+    ingredients: ['Artisanal Cream Cheese', 'Fresh Strawberries', 'Butter Biscuit Base', 'Madagascar Vanilla'],
+    suggestedPairingId: 'coffee-vanilla',
   },
 
   // ========================================================

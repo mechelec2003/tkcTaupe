@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { PRODUCTS } from '../data/inventory';
@@ -28,6 +28,13 @@ const MIAM_MENU_CARDS = [
     link: '/order?category=Cakes',
   },
   {
+    id: 'strawberry-menu',
+    title: 'STRAWBERRY MENU',
+    subtitle: 'Charlotte, Chocolate Strawberry & Tubs',
+    image: '/assets/menu/strawberry-charlotte-cake.jpg',
+    link: '/order?category=Strawberry',
+  },
+  {
     id: 'artisanal-pastries',
     title: 'ARTISANAL CREATIONS',
     subtitle: 'Biscoff, Blueberry & Truffle slices',
@@ -37,16 +44,23 @@ const MIAM_MENU_CARDS = [
   {
     id: 'tres-leches',
     title: 'TRES LECHES',
-    subtitle: 'Rose, Chocolate, Coffee & Vanilla',
-    image: '/assets/menu/rose-tres-leches.jpg',
+    subtitle: 'Strawberry, Rose, Chocolate, Coffee & Vanilla',
+    image: '/assets/menu/strawberry-tres-leches.jpg',
     link: '/order?category=Tresleches',
   },
   {
     id: 'mousse-puddings',
     title: 'MOUSSE & PUDDINGS',
-    subtitle: 'Nutella Cheesecake, Banoffee & Tiramisu',
-    image: '/assets/menu/nutella-cheesecake-mousse.jpg',
+    subtitle: 'Matilda Tubs, Nutella, Banoffee & Tiramisu',
+    image: '/assets/menu/matilda-tub.jpg',
     link: '/order?category=Mousse%20%26%20Pudding',
+  },
+  {
+    id: 'cheese-cakes',
+    title: 'CHEESECAKES',
+    subtitle: 'Salted Caramel & Strawberry Cream Cheese',
+    image: '/assets/menu/salted-caramel-cheesecake.jpg',
+    link: '/order?category=cheese-cakes',
   },
   {
     id: 'swiss-rolls',
@@ -66,6 +80,7 @@ const MIAM_MENU_CARDS = [
 
 export default function HomePage() {
   const router = useRouter();
+  const [orderClicked, setOrderClicked] = useState(false);
   const bestsellers = PRODUCTS.filter((p) => p.isBestseller).slice(0, 4);
 
   return (
@@ -90,8 +105,16 @@ export default function HomePage() {
             <div className="pt-2">
               <button
                 type="button"
-                onClick={() => router.push('/order')}
-                className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-[#EFEAE0] !border-[#444444]/20 min-h-[44px]"
+                onClick={() => {
+                  setOrderClicked(true);
+                  router.push('/order');
+                }}
+                aria-pressed={orderClicked}
+                className={`btn-miam-rect min-h-[44px] ${
+                  orderClicked
+                    ? '!bg-[#D1C7B8] !border-[#444444]'
+                    : '!bg-[#FAF8F5] hover:!bg-[#D1C7B8] active:!bg-[#D1C7B8] focus:!bg-[#D1C7B8] !border-[#444444]/25'
+                }`}
               >
                 ORDER NOW
               </button>
@@ -336,7 +359,7 @@ export default function HomePage() {
           <div className="pt-2">
             <Link
               href="/founders-note"
-              className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-[#EFEAE0] !border-[#444444]/20 min-h-[44px] inline-flex items-center"
+              className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-[#C8B9AA] active:!bg-[#C8B9AA] !border-[#444444]/25 min-h-[44px] inline-flex items-center"
             >
               READ MORE HERE
             </Link>

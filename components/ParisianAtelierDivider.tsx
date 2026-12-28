@@ -24,7 +24,7 @@ export const ParisianAtelierDivider: React.FC<ParisianAtelierDividerProps> = ({
       aria-hidden="true"
     >
       <img
-        src="/assets/parisian_patisserie_divider_sleek.png"
+        src="/assets/parisian_atelier_divider_cake.png"
         alt=""
         className="w-full h-auto max-h-20 sm:max-h-24 md:max-h-28 lg:max-h-32 object-contain mx-auto select-none"
         loading="lazy"

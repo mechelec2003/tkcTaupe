@@ -156,6 +156,12 @@ export const Header: React.FC = () => {
                         Pudding Tubs
                       </Link>
                       <Link
+                        href="/order?category=Tresleches"
+                        className={`block px-4 py-2 ${dropdownHover} transition-colors`}
+                      >
+                        Tres Leches
+                      </Link>
+                      <Link
                         href="/order?category=cheese-cakes"
                         className={`block px-4 py-2 ${dropdownHover} transition-colors`}
                       >

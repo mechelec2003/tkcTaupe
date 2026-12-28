@@ -12,13 +12,13 @@ export default function AboutPage() {
       tag: 'ONE YEAR OF DELIGHT',
       heading: 'Celebrating Year One at Our Flagship Gurugram Studio',
       text: 'Marking one remarkable year of The Kreme Cakery, Head Chef Bhavvya Aggarwal and our pastry artisans bake fresh daily at B-234, DLF Super Mart - 1 in DLF City Phase 4, Gurugram—crafting celebration cakes, Tres Leches, and festive keepsake boxes prepared 100% pure vegetarian, eggfree, and gelatin-free from scratch.',
-      image: '/assets/hero/tkc_main_photo_hd.jpg',
+      image: '/assets/illustrations/about_year_one_chef_coat_doodle.png',
     },
     'future': {
       tag: 'THE HORIZON',
       heading: 'Expanding Seasonal Botanicals & Artisanal Desserts',
       text: 'Looking ahead into year two, our kitchen is exploring seasonal Indian harvests—Kashmiri saffron infusions, Malabar dark cocoa, and fresh orchard fruit compotes—while staying devoted to unhurried craft for every celebration.',
-      image: '/assets/hero/hero_chocolate_pour.png',
+      image: '/assets/hero/about_future_desserts.jpg',
     },
   };
 
@@ -179,11 +179,26 @@ export default function AboutPage() {
             </div>
 
             {/* Era Image */}
-            <div className="lg:col-span-6 rounded-xl overflow-hidden border border-[#444444]/15 shadow-xl max-h-[380px]">
+            <div
+              className={`lg:col-span-6 rounded-xl overflow-hidden border border-[#444444]/15 shadow-xl max-h-[380px] ${
+                activeEra === 'year-one'
+                  ? 'bg-[#C0BCB6] bg-cover bg-center bg-no-repeat h-[280px] sm:h-[340px] flex items-center justify-center p-4'
+                  : ''
+              }`}
+              style={
+                activeEra === 'year-one'
+                  ? { backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }
+                  : undefined
+              }
+            >
               <img
                 src={currentEra.image}
                 alt={currentEra.heading}
-                className="w-full h-full object-cover object-center"
+                className={
+                  activeEra === 'year-one'
+                    ? 'w-full h-full object-contain object-center'
+                    : 'w-full h-full object-cover object-center'
+                }
               />
             </div>
 

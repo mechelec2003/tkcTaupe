@@ -125,7 +125,12 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href="/order?category=pudding-tubs" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
-                  Pudding Tubs &amp; Tres Leches
+                  Pudding Tubs
+                </Link>
+              </li>
+              <li>
+                <Link href="/order?category=Tresleches" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
+                  Tres Leches
                 </Link>
               </li>
               <li>
