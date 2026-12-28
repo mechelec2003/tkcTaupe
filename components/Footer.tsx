@@ -153,11 +153,6 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link href="/founders-note" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
-                  Founder's Note
-                </Link>
-              </li>
-              <li>
                 <Link href="/contact#atelier" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
                   B-234, DLF Super Mart - 1, Phase 4, Gurugram
                 </Link>

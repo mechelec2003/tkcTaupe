@@ -127,7 +127,7 @@ export default function HomePage() {
             </h1>
 
             <p className="font-['EB_Garamond',serif] text-base sm:text-lg italic text-[#525252] max-w-sm leading-relaxed font-normal">
-              Handcrafted pure vegetarian cakes &amp; desserts delivered chilled across Gurugram &amp; Delhi NCR.
+              Handcrafted pure vegetarian Cakes &amp; Desserts delivered across Gurugram &amp; Delhi NCR.
             </p>
 
             <div className="pt-2">
@@ -168,7 +168,7 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================
-          2. OUR MENU — SINGLE-ROW HORIZONTAL EDITORIAL CAROUSEL
+          2. OUR MENU: SINGLE-ROW HORIZONTAL EDITORIAL CAROUSEL
           ======================================================== */}
       <section className="py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
         <div className="mb-8 sm:mb-12 flex items-center justify-between gap-4">
@@ -344,7 +344,7 @@ export default function HomePage() {
             </h2>
 
             <p className="font-['EB_Garamond',serif] text-sm sm:text-base xl:text-lg text-[#525252] max-w-md leading-relaxed font-normal">
-              Slow-simmered in-house compotes, pure Belgian chocolate, French chantilly to hand-placed 24 carat gold leaf, every cake is handcrafted and made to perfection and to your doorstep.
+              Slow-simmered in-house compotes, pure Belgian chocolate, French chantilly to hand-placed gold leaf, every cake is handcrafted and made to perfection and to your doorstep.
             </p>
           </div>
 
@@ -414,20 +414,20 @@ export default function HomePage() {
           </h2>
 
           <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-            One remarkable year of choosing authentic craft over convention—100% vegetarian creations with unhurried precision. The Kreme Cakery began in 2026 with a focused vision and a heartfelt determination to elevate 100% pure vegetarian desserts.
+            One remarkable year of choosing authentic craft over convention, crafting 100% vegetarian creations with unhurried precision. The Kreme Cakery began in 2026 with a focused vision and a heartfelt determination to elevate 100% pure vegetarian desserts.
           </p>
 
           <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-            As we celebrate one full year of The Kreme Cakery, we remain proudly independent, hands-on, and rooted in honest ingredients. Thank you for welcoming our artisanal boxes onto your celebration tables throughout our very first year—our sweetest chapters are still ahead.
+            As we celebrate one full year of The Kreme Cakery, we remain proudly independent, hands-on, and rooted in honest ingredients. Thank you for welcoming our artisanal boxes onto your celebration tables throughout our very first year. Our sweetest chapters are still ahead.
           </p>
 
-          <div className="pt-2">
-            <Link
-              href="/founders-note"
-              className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-[#C8B9AA] active:!bg-[#C8B9AA] !border-[#444444]/25 min-h-[44px] inline-flex items-center"
-            >
-              READ MORE HERE
-            </Link>
+          <div className="pt-3 sm:pt-4 space-y-1">
+            <div className="font-['Alex_Brush',cursive] text-4xl sm:text-5xl text-[#444444] tracking-wide select-none">
+              Bhavvya Aggarwal
+            </div>
+            <div className="text-[11px] sm:text-xs font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#5C5245]">
+              Founder &amp; Chef · The Kreme Cakery
+            </div>
           </div>
         </div>
       </section>

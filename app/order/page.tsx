@@ -906,7 +906,7 @@ function OrderContent() {
                 <path d="M12 8h.01" />
               </svg>
               <span>
-                {`Fresh chilled ${fulfillmentMode === 'delivery' ? 'delivery across Gurugram' : 'atelier pick up in DLF Phase 4'} · 1:00 PM – 11:00 PM.`}
+                {`Fresh ${fulfillmentMode === 'delivery' ? 'delivery across Gurugram' : 'atelier pick up in DLF Phase 4'} · 1:00 PM – 11:00 PM.`}
               </span>
             </div>
           </div>

@@ -241,15 +241,6 @@ export const Header: React.FC = () => {
             {/* Desktop Right Navigation */}
             <div className="flex items-center flex-1 justify-end gap-1.5 sm:gap-3 xl:gap-4 text-[#444444] text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] font-['Cormorant_Garamond',serif] tracking-[0.10em] xl:tracking-[0.14em] font-bold whitespace-nowrap">
               <Link
-                href="/founders-note"
-                className={`hidden xl:inline-block py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 uppercase ${
-                  pathname === '/founders-note' ? 'border-b-2 border-[#444444]' : ''
-                }`}
-              >
-                FOUNDERS NOTE
-              </Link>
-
-              <Link
                 href="/contact"
                 className={`hidden lg:inline-block py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 uppercase ${
                   pathname === '/contact' ? 'border-b-2 border-[#444444]' : ''
@@ -304,7 +295,6 @@ export const Header: React.FC = () => {
             {[
               { href: '/order', label: 'Store' },
               { href: '/about', label: 'About Us' },
-              { href: '/founders-note', label: 'Founders Note' },
               { href: '/contact', label: 'Contact Us' },
             ].map((item, idx) => (
               <Link

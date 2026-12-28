@@ -140,7 +140,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 205,
     description:
-      'Deep cocoa celebration cake filled with vibrant wild blueberry compote and silky chocolate crème—an effortless harmony of sweet-tart berries and dark chocolate.',
+      'Deep cocoa celebration cake filled with vibrant wild blueberry compote and silky chocolate crème, creating an effortless harmony of sweet-tart berries and dark chocolate.',
     image: '/assets/menu/chocolate-blueberry-cake.jpg',
     ingredients: ['Wild Blueberry Compote', 'Dark Chocolate Ganache', 'Eggfree Cocoa Sponge', 'Fresh Blueberries'],
     suggestedPairingId: 'coffee-vanilla',
@@ -155,7 +155,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 164,
     description:
-      'Light, chilled celebration gâteau combining velvety coconut cream, bright pineapple confit chunks, and tender eggfree vanilla sponge—refreshing for daytime gatherings.',
+      'Light, chilled celebration gâteau combining velvety coconut cream, bright pineapple confit chunks, and tender eggfree vanilla sponge, refreshing for daytime gatherings.',
     image: '/assets/menu/coconut-pineapple-cake.jpg',
     ingredients: ['Whipped Coconut Cream', 'Roasted Pineapple Confit', 'Eggfree Vanilla Sponge', 'Toasted Coconut'],
     suggestedPairingId: 'coffee-coconut',
@@ -185,7 +185,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 142,
     description:
-      'Layers of moist eggfree dark chocolate sponge and bright diced strawberry compote crowned with piped Belgian chocolate ganache rosettes, glazed berries, and 24K gold leaf.',
+      'Layers of moist eggfree dark chocolate sponge and bright diced strawberry compote crowned with piped Belgian chocolate ganache rosettes, glazed berries, and edible gold leaf.',
     image: '/assets/menu/chocolate-strawberry-cake.jpg',
     ingredients: ['54% Belgian Dark Chocolate', 'Fresh Seasonal Strawberries', 'Strawberry Compote', 'Eggfree Cocoa Sponge'],
     suggestedPairingId: 'coffee-mocha',
@@ -200,7 +200,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 128,
     description:
-      'Classic French charlotte crafted completely eggfree—velvety vanilla mascarpone mousse encircled by crisp golden savoiardi biscuits and brimming with halved strawberries and 24K gold leaf.',
+      'Classic French charlotte crafted completely eggfree, with velvety vanilla mascarpone mousse encircled by crisp golden savoiardi biscuits and brimming with halved strawberries and edible gold leaf.',
     image: '/assets/menu/strawberry-charlotte-cake.jpg',
     ingredients: ['Eggfree Ladyfinger Biscuits', 'Fresh Halved Strawberries', 'Whipped Mascarpone Mousse', 'Madagascar Vanilla'],
     suggestedPairingId: 'coffee-vanilla',
@@ -279,7 +279,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 218,
     description:
-      'The timeless classic crafted completely eggfree—light golden sponge soaked in Madagascar vanilla bean three-milk blend and finished with soft whipped cream.',
+      'The timeless classic crafted completely eggfree: light golden sponge soaked in Madagascar vanilla bean three-milk blend and finished with soft whipped cream.',
     image: '/assets/menu/vanilla-tres-leches.jpg',
     ingredients: ['Madagascar Vanilla Bean', 'Classic Three-Milk Elixir', 'Chantilly Cream', 'Ground Cinnamon'],
     suggestedPairingId: 'coffee-caramel',
@@ -294,7 +294,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 164,
     description:
-      'Soft golden eggfree sponge bathed in chilled three-milk elixir, finished with cloud-soft vanilla chantilly cream, glazed fresh strawberry, and 24K edible gold leaf.',
+      'Soft golden eggfree sponge bathed in chilled three-milk elixir, finished with cloud-soft vanilla chantilly cream, glazed fresh strawberry, and edible gold leaf.',
     image: '/assets/menu/strawberry-tres-leches.jpg',
     ingredients: ['Three-Milk Vanilla Elixir', 'Fresh Strawberries', 'Whipped Chantilly Cream', 'Eggfree Vanilla Sponge'],
     suggestedPairingId: 'coffee-vanilla',
@@ -358,9 +358,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 192,
     description:
-      'Indulgent chocolate-on-chocolate spoonable tub layering moist eggfree dark fudge sponge under warm-setting glossy Callebaut milk and dark ganache finished with 24K gold leaf.',
+      'Indulgent chocolate-on-chocolate spoonable tub layering moist eggfree dark fudge sponge under warm-setting glossy Callebaut milk and dark ganache finished with edible gold leaf.',
     image: '/assets/menu/matilda-tub.jpg',
-    ingredients: ['Belgian Chocolate Ganache', 'Eggfree Dark Fudge Sponge', 'Cocoa Crumble', '24K Edible Gold Leaf'],
+    ingredients: ['Belgian Chocolate Ganache', 'Eggfree Dark Fudge Sponge', 'Cocoa Crumble', 'Edible Gold Leaf'],
     suggestedPairingId: 'coffee-mocha',
   },
   {
@@ -392,7 +392,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 158,
     description:
-      'Individual slice of velvety 100% eggfree chocolate cream-cheese cheesecake over a dark cocoa cookie crust, finished with piped chocolate ganache, slow-simmered salted caramel, caramelized hazelnuts, and 24K gold leaf.',
+      'Individual slice of velvety 100% eggfree chocolate cream-cheese cheesecake over a dark cocoa cookie crust, finished with piped chocolate ganache, slow-simmered salted caramel, caramelized hazelnuts, and edible gold leaf.',
     image: '/assets/menu/salted-caramel-cheesecake.jpg',
     ingredients: ['Whipped Cream Cheese', 'Belgian Chocolate', 'House Salted Caramel', 'Dark Cocoa Cookie Base'],
     suggestedPairingId: 'coffee-caramel',
@@ -407,7 +407,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 144,
     description:
-      'Creamy 100% eggfree Madagascar vanilla cream-cheese cheesecake set on a buttery digestive biscuit crust, filled with glazed fresh strawberries, piped cream cheese swirls, and 24K gold leaf.',
+      'Creamy 100% eggfree Madagascar vanilla cream-cheese cheesecake set on a buttery digestive biscuit crust, filled with glazed fresh strawberries, piped cream cheese swirls, and edible gold leaf.',
     image: '/assets/menu/strawberry-cheesecake.jpg',
     ingredients: ['Artisanal Cream Cheese', 'Fresh Strawberries', 'Butter Biscuit Base', 'Madagascar Vanilla'],
     suggestedPairingId: 'coffee-vanilla',
@@ -426,7 +426,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 189,
     description:
-      'Tender, pure-butter eggfree tea loaf studded throughout with dark and milk chocolate chips—crafted for effortless afternoon chai pairings or gifting.',
+      'Tender, pure-butter eggfree tea loaf studded throughout with dark and milk chocolate chips, crafted for effortless afternoon chai pairings or gifting.',
     image: '/assets/menu/chocochip-butter-cake.jpg',
     ingredients: ['Cultured Farm Butter', 'Semi-Sweet Chocolate Chips', 'Madagascar Vanilla', 'Organic Flour'],
     suggestedPairingId: 'coffee-vanilla',
@@ -460,7 +460,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 234,
     description:
-      'Freshly pulled espresso blended with roasted hazelnut Nutella spread, chilled cream, and ice—topped with whipped cocoa cream.',
+      'Freshly pulled espresso blended with roasted hazelnut Nutella spread, chilled cream, and ice, topped with whipped cocoa cream.',
     image: '/assets/menu/nutella-frappuccino.jpg',
     ingredients: ['Arabica Espresso', 'Nutella Hazelnut Spread', 'Chilled Milk', 'Whipped Cream'],
     suggestedPairingId: 'pastry-hazelnut',
@@ -505,7 +505,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 168,
     description:
-      'Velvety coconut cream shaken with balanced cold-brew coffee over ice—subtle tropical sweetness built to pair with light pastries.',
+      'Velvety coconut cream shaken with balanced cold-brew coffee over ice, offering subtle tropical sweetness built to pair with light pastries.',
     image: '/assets/menu/coconut-cold-coffee.jpg',
     ingredients: ['Cold Brew Coffee', 'Fresh Coconut Cream', 'Light Cane Syrup'],
     suggestedPairingId: 'tres-coconut',

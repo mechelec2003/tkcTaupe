@@ -3,7 +3,7 @@ import './globals.css';
 import { ClientShell } from '../components/ClientShell';
 
 export const metadata: Metadata = {
-  title: 'The Kreme Cakery — Haute Pâtisserie & Bespoke Cake Studio · Delhi NCR',
+  title: 'The Kreme Cakery | Haute Pâtisserie & Bespoke Cake Studio · Delhi NCR',
   description:
     '100% Pure Vegetarian & Eggfree French Haute Pâtisserie, artisanal entremets, festive hampers, and celebration cakes in Delhi NCR.',
   icons: {

@@ -21,17 +21,17 @@ export default function AboutPage() {
       heading: 'Celebrating Year One at Our Flagship Gurugram Studio',
       paragraphs: [
         'What began as a humble dream in late 2025 has blossomed into a remarkable journey. From our beginnings to opening the doors of our flagship store at DLF Super Mart 1, DLF City Phase 4, Gurugram, in early 2026, every milestone has been shaped by passion, patience and an unwavering love for the art of patisserie.',
-        'Every recipe was refined, batch by batch, one celebration at a time — through birthdays, anniversaries and festive gatherings. Across Gurugram and Delhi NCR, our patrons welcomed our creations into their homes, not simply because they were pure vegetarian, but because every bite felt unforgettable.',
+        'Every recipe was refined, batch by batch, one celebration at a time, through birthdays, anniversaries and festive gatherings. Across Gurugram and Delhi NCR, our patrons welcomed our creations into their homes, not simply because they were pure vegetarian, but because every bite felt unforgettable.',
         'Throughout this extraordinary first year, our dedicated team has poured immense care, craftsmanship and commitment into every creation. From thoughtfully sourced ingredients to carefully perfected flavours and textures, every detail reflects our belief that 100% pure vegetarian patisserie can be every bit as refined, indulgent and memorable.',
       ],
-      image: '/assets/illustrations/about_year_one_chef_coat_doodle.png',
+      image: '/assets/hero/tkc_main_photo_hd.jpg',
     },
     'future': {
       tag: 'THE HORIZON',
       heading: 'Crafting Tomorrow’s Celebrations Across Delhi NCR',
       paragraphs: [
-        'As we step into our next chapter from our Gurugram flagship, our devotion remains unchanged — pairing the rigour of fine patisserie craftsmanship with distinctive flavour combinations crafted 100% pure vegetarian and eggfree.',
-        'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections — from slow-simmered fruit compotes and French Chantilly entremets to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
+        'As we step into our next chapter from our Gurugram flagship, our devotion remains unchanged: pairing the rigour of fine patisserie craftsmanship with distinctive flavour combinations crafted 100% pure vegetarian and eggfree.',
+        'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections, from slow-simmered fruit compotes and French Chantilly entremets to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
         'No matter how many tables our keepsake boxes reach, every batch will continue to be shaped with the same patience, precision and uncompromising attention to detail that defined our very first year.',
       ],
       image: '/assets/hero/about_future_desserts.jpg',
@@ -118,13 +118,13 @@ export default function AboutPage() {
 
             <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal">
               <p>
-                Every layer has a purpose — from our in-house, slow-simmered compotes to delicate French Chantilly. Every texture is intentional, every flavour thoughtfully balanced.
+                Every layer has a purpose, from our in-house, slow-simmered compotes to delicate French Chantilly. Every texture is intentional, every flavour thoughtfully balanced.
               </p>
               <p>
                 Our team works with precision, patience and an unwavering attention to detail, bringing together the rigour of fine craftsmanship and the creativity of modern patisserie.
               </p>
               <p>
-                The result is a collection of cakes that feel modern yet timeless — celebrated for their distinctive style, exceptional flavours and uncompromising quality.
+                The result is a collection of cakes that feel modern yet timeless, celebrated for their distinctive style, exceptional flavours and uncompromising quality.
               </p>
             </div>
 
@@ -205,26 +205,11 @@ export default function AboutPage() {
             </div>
 
             {/* Era Image */}
-            <div
-              className={`lg:col-span-6 rounded-xl overflow-hidden border border-[#444444]/15 shadow-xl max-h-[380px] ${
-                activeEra === 'year-one'
-                  ? 'bg-[#C0BCB6] bg-cover bg-center bg-no-repeat h-[280px] sm:h-[340px] flex items-center justify-center p-4'
-                  : ''
-              }`}
-              style={
-                activeEra === 'year-one'
-                  ? { backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }
-                  : undefined
-              }
-            >
+            <div className="lg:col-span-6 rounded-xl overflow-hidden border border-[#444444]/15 shadow-xl max-h-[380px]">
               <img
                 src={currentEra.image}
                 alt={currentEra.heading}
-                className={
-                  activeEra === 'year-one'
-                    ? 'w-full h-full object-contain object-center'
-                    : 'w-full h-full object-cover object-center'
-                }
+                className="w-full h-full object-cover object-center"
               />
             </div>
 

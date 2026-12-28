@@ -13,7 +13,7 @@ interface CakeInspiration {
 const CAKE_INSPIRATIONS: CakeInspiration[] = [
   {
     id: 'chocolate-gold',
-    title: 'Belgian Chocolate & 24K Gold',
+    title: 'Belgian Chocolate & Edible Gold',
     subtitle: 'Rich hazelnut praline & dark couverture ganache',
     image: '/assets/menu/hazelnut-dark-chocolate-cake.jpg',
   },
@@ -99,7 +99,7 @@ export default function CustomCakesPage() {
             </h1>
 
             <p className="font-['EB_Garamond',serif] text-base sm:text-xl text-[#525252] max-w-lg leading-relaxed">
-              Have a celebration in mind? Tell us what you&apos;re looking for directly on WhatsApp—our Gurugram pastry chefs craft every custom cake 100% pure vegetarian and eggfree.
+              Have a celebration in mind? Tell us what you&apos;re looking for directly on WhatsApp; our Gurugram pastry chefs craft every custom cake 100% pure vegetarian and eggfree.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1 w-full sm:w-auto">
@@ -204,7 +204,7 @@ export default function CustomCakesPage() {
               EXPLAIN YOUR CAKE ON WHATSAPP
             </h2>
             <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] max-w-xl mx-auto leading-relaxed">
-              Tell us about the occasion, flavors you love, celebration date, or any theme you have in mind—we&apos;ll take it from there on WhatsApp.
+              Tell us about the occasion, flavors you love, celebration date, or any theme you have in mind, and we&apos;ll take it from there on WhatsApp.
             </p>
           </div>
 

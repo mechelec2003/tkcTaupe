@@ -3,42 +3,42 @@ import React from 'react';
 const HERITAGE_OPTIONS = [
   {
     id: 1,
-    title: 'Option 1 — Heirloom Recipe Ledger & Fountain Pen',
+    title: 'Option 1: Heirloom Recipe Ledger & Fountain Pen',
     src: '/assets/heritage-options/option-1.png',
   },
   {
     id: 2,
-    title: 'Option 2 — First Arched Deck Oven Hearth',
+    title: 'Option 2: First Arched Deck Oven Hearth',
     src: '/assets/heritage-options/option-2.png',
   },
   {
     id: 3,
-    title: "Option 3 — Vintage Baker's Balance Scale & Mixing Bowl",
+    title: "Option 3: Vintage Baker's Balance Scale & Mixing Bowl",
     src: '/assets/heritage-options/option-3.png',
   },
   {
     id: 4,
-    title: 'Option 4 — Boutique Atelier Doorway & Lantern',
+    title: 'Option 4: Boutique Atelier Doorway & Lantern',
     src: '/assets/heritage-options/option-4.png',
   },
   {
     id: 5,
-    title: 'Option 5 — Heirloom Botanical Wreath & Wax Seal',
+    title: 'Option 5: Heirloom Botanical Wreath & Wax Seal',
     src: '/assets/heritage-options/option-5.png',
   },
   {
     id: 6,
-    title: 'Option 6 — Porcelain Cloche, Tea Cups & Family Table',
+    title: 'Option 6: Porcelain Cloche, Tea Cups & Family Table',
     src: '/assets/heritage-options/option-6.png',
   },
   {
     id: 7,
-    title: 'Option 7 — Wooden Rolling Pin, Brass Mortar & Spice Jar',
+    title: 'Option 7: Wooden Rolling Pin, Brass Mortar & Spice Jar',
     src: '/assets/heritage-options/option-7.png',
   },
   {
     id: 8,
-    title: 'Option 8 — Antique Pocket Watch, Key & Olive Branch',
+    title: 'Option 8: Antique Pocket Watch, Key & Olive Branch',
     src: '/assets/heritage-options/option-8.png',
   },
 ];
@@ -52,7 +52,7 @@ export default function HeritageOptionsPage() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-10 sm:mb-14 space-y-2">
           <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.18em] text-[#444444]">
-            HERITAGE — ICON OPTIONS (1 TO 8)
+            HERITAGE · ICON OPTIONS (1 TO 8)
           </h1>
           <p className="font-['EB_Garamond',serif] text-base sm:text-lg italic text-[#525252]">
             Previewed directly over the studio backdrop with “Independently Built &amp; Passionately Crafted.”

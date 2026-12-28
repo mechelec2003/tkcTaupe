@@ -28,7 +28,7 @@ export default function ContactPage() {
     city: 'GURUGRAM ATELIER',
     sub: 'DLF Super Mart - 1 · DLF City Phase 4',
     address: 'B-234, DLF Super Mart - 1, DLF City Phase 4, Gurugram, Haryana, 122002',
-    timing: 'Open Daily: 9:00 AM – 11:00 PM',
+    timing: 'Open Daily: 1:00 PM – 11:00 PM',
     mapUrl: 'https://maps.app.goo.gl/84aYFPqxcU7HTiEk7',
   };
 
@@ -132,7 +132,7 @@ export default function ContactPage() {
           </p>
         </div>
 
-        <div className="bg-[#D1C7B8] rounded-2xl border border-[#444444]/15 shadow-xs hover:shadow-md transition-shadow duration-300 overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div className="bg-[#FAF8F5] rounded-2xl border border-[#444444]/15 shadow-xs hover:shadow-md transition-shadow duration-300 overflow-hidden grid grid-cols-1 md:grid-cols-12">
           {/* Left: Flagship Address & Map CTA */}
           <div className="md:col-span-7 p-7 sm:p-10 flex flex-col justify-between space-y-6 text-center md:text-left">
             <div>
@@ -170,7 +170,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right: Atelier Hours & Services */}
-          <div className="md:col-span-5 bg-[#D1C7B8] border-t md:border-t-0 md:border-l border-[#444444]/10 p-7 sm:p-10 flex flex-col justify-center space-y-5 text-center md:text-left">
+          <div className="md:col-span-5 bg-[#C8B9AA]/35 border-t md:border-t-0 md:border-l border-[#444444]/12 p-7 sm:p-10 flex flex-col justify-center space-y-5 text-center md:text-left">
             <div>
               <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#5C5245] mb-1">
                 Atelier Hours

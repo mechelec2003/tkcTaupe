@@ -14,7 +14,7 @@ const REVIEWS: Review[] = [
   {
     id: 'r1',
     quote:
-      '"First time ordering from The Kreme Cakery and honestly, it’s the best decision I’ve ever made in Delhi NCR! I’m blown away by the quality, freshness, and sheer deliciousness of the Belgian Chocolate Truffle and French pastries. Highly recommend to anyone who appreciates top-notch baked goods — trust me, it’s out of this world!"',
+      '"First time ordering from The Kreme Cakery and honestly, it’s the best decision I’ve ever made in Delhi NCR! I’m blown away by the quality, freshness, and sheer deliciousness of the Belgian Chocolate Truffle and French pastries. Highly recommend to anyone who appreciates top-notch baked goods, trust me, it’s out of this world!"',
     author: 'Kinley Sam',
     details: 'Picked up at DLF Phase 4 Atelier, Small Serve Desserts',
     rating: 5,
