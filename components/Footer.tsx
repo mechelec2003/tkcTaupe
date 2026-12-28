@@ -28,7 +28,7 @@ const POLICIES: Record<string, PolicyInfo> = {
     ],
   },
   shipping: {
-    title: 'Express 2-Hour Chilled Dispatch',
+    title: 'Express 2-Hour Dispatch',
     icon: (
       <svg className="w-6 h-6 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="1" y="3" width="15" height="13" />
@@ -38,7 +38,7 @@ const POLICIES: Record<string, PolicyInfo> = {
       </svg>
     ),
     content: [
-      'Orders across Delhi, Gurgaon, and Noida are delivered using dedicated refrigerated vans to maintain an optimal 4°C temperature.',
+      'Orders across Delhi, Gurgaon, and Noida are carefully packed in insulated boxes and dispatched quickly from our kitchen to preserve freshness.',
       'Delicate multi-layered French entremets and mousse gâteaux arrive completely intact without melting or shifting.',
       'Real-time SMS and WhatsApp driver tracking links are dispatched the moment your cake leaves our atelier kitchen.',
     ],
@@ -67,7 +67,7 @@ const POLICIES: Record<string, PolicyInfo> = {
     ),
     content: [
       'Milestone Celebration Guarantee: If your centerpiece cake arrives damaged during transit, notify our concierge within 60 minutes for immediate same-day priority remaking or 100% refund.',
-      'Bespoke and customized wedding cakes can be cancelled up to 48 hours prior to the scheduled delivery slot.',
+      'Bespoke and customised wedding cakes can be cancelled up to 48 hours prior to the scheduled delivery slot.',
       'Same-day online store orders can be cancelled or rescheduled up to 3 hours before dispatch time.',
     ],
   },
@@ -120,7 +120,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href="/custom-cakes" className="hover:text-[#444444] hover:underline underline-offset-4 transition-colors py-0.5 inline-block">
-                  Customized Cakes &amp; Tiers
+                  Customised Cakes &amp; Tiers
                 </Link>
               </li>
               <li>

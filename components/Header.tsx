@@ -189,7 +189,7 @@ export const Header: React.FC = () => {
                         href="/custom-cakes"
                         className={`block px-4 py-2 ${dropdownHover} transition-colors font-bold text-[#444444]`}
                       >
-                        Customized Cakes Studio
+                        Customised Cakes
                       </Link>
                       <div className="my-1 border-t border-[#444444]/10"></div>
                       <Link

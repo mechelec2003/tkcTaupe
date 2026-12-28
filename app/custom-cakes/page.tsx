@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from 'react';
-import { ParisianAtelierDivider } from '../../components/ParisianAtelierDivider';
 
 interface CakeInspiration {
   id: string;
@@ -39,7 +38,7 @@ const CAKE_INSPIRATIONS: CakeInspiration[] = [
 
 const FAQS = [
   {
-    q: 'Are all customized cakes 100% pure vegetarian and eggfree?',
+    q: 'Are all customised cakes 100% pure vegetarian and eggfree?',
     a: 'Yes, always. Every sponge, mousse, ganache, and fruit compote in our Gurugram kitchen is prepared strictly egg-free and gelatin-free.',
   },
   {
@@ -47,8 +46,8 @@ const FAQS = [
     a: 'Reach out 48–72 hours ahead for single celebration cakes, and 5–7 days ahead for larger multi-tier centerpieces.',
   },
   {
-    q: 'Do you deliver across Delhi NCR or offer studio pickup?',
-    a: 'Both. We deliver chilled at 4°C across Gurugram, Delhi, and Noida, or you can collect directly from B-234, DLF Super Mart - 1, DLF City Phase 4, Gurugram.',
+    q: 'Do you deliver across Delhi NCR or offer atelier pickup?',
+    a: 'Both. We deliver fresh across Gurugram, Delhi, and Noida, or you can collect directly from B-234, DLF Super Mart - 1, DLF City Phase 4, Gurugram.',
   },
 ];
 
@@ -87,7 +86,7 @@ export default function CustomCakesPage() {
       <section className="bg-[#C8B9AA] border-b border-[#444444]/15">
         <div className="grid grid-cols-1 lg:grid-cols-12 min-h-0 lg:min-h-[440px]">
           <div className="lg:col-span-6 flex flex-col justify-center items-center lg:items-start text-center lg:text-left p-6 py-10 sm:p-12 lg:p-16 space-y-4 sm:space-y-5">
-            <div className="inline-flex items-center gap-2 border border-[#444444]/20 bg-[#D1C7B8] px-3.5 py-1.5 rounded-full">
+            <div className="inline-flex items-center gap-2">
               <span className="veg-mark" title="100% Pure Vegetarian" />
               <span className="font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.16em] text-[#444444]">
                 100% Pure Veg · Made Fresh to Order
@@ -107,7 +106,7 @@ export default function CustomCakesPage() {
                 href={buildWhatsAppLink()}
                 target="_blank"
                 rel="noreferrer"
-                className={`inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] bg-[#005243] hover:bg-[#003E33] text-white font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold uppercase tracking-[0.16em] transition-colors rounded-xs ${FOCUS_RING}`}
+                className={`inline-flex items-center justify-center gap-2 px-6 py-3 min-h-[44px] bg-[#FAF8F5] hover:bg-[#C8B9AA] text-[#444444] border border-[#444444]/25 font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold uppercase tracking-[0.16em] transition-colors rounded-xs shadow-xs ${FOCUS_RING}`}
               >
                 <svg className="w-4 h-4 stroke-current fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
@@ -180,8 +179,10 @@ export default function CustomCakesPage() {
 
                   <div className="pt-2.5 border-t border-[#444444]/10 flex justify-end">
                     <span
-                      className={`font-['Cormorant_Garamond',serif] text-xs uppercase tracking-[0.14em] font-bold px-2.5 py-1 rounded-xs ${
-                        isSelected ? 'bg-[#C8B9AA] text-[#444444]' : 'bg-[#C1BFB3]/45 text-[#444444]'
+                      className={`font-['Cormorant_Garamond',serif] text-xs uppercase tracking-[0.14em] font-bold px-3.5 py-1 rounded-full transition-colors ${
+                        isSelected
+                          ? 'bg-[#C8B9AA] text-[#444444] border border-[#444444]/20'
+                          : 'bg-white text-[#444444] border border-[#444444]/15 group-hover:bg-[#FAF8F5]'
                       }`}
                     >
                       {isSelected ? 'Selected ✓' : 'Use as Inspiration'}
@@ -241,7 +242,7 @@ export default function CustomCakesPage() {
             href={buildWhatsAppLink()}
             target="_blank"
             rel="noreferrer"
-            className={`w-full min-h-[48px] inline-flex items-center justify-center gap-2.5 rounded-xs bg-[#005243] hover:bg-[#003E33] text-white font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold uppercase tracking-[0.16em] transition-colors shadow-xs px-6 py-3 ${FOCUS_RING}`}
+            className={`w-full min-h-[48px] inline-flex items-center justify-center gap-2.5 rounded-xs bg-[#FAF8F5] hover:bg-[#C8B9AA] text-[#444444] border border-[#444444]/25 font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold uppercase tracking-[0.16em] transition-colors shadow-xs px-6 py-3 ${FOCUS_RING}`}
           >
             <svg className="w-4 h-4 stroke-current fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
@@ -295,8 +296,6 @@ export default function CustomCakesPage() {
           })}
         </div>
       </section>
-
-      <ParisianAtelierDivider />
     </div>
   );
 }

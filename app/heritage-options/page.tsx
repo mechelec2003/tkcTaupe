@@ -18,7 +18,7 @@ const HERITAGE_OPTIONS = [
   },
   {
     id: 4,
-    title: 'Option 4: Boutique Atelier Doorway & Lantern',
+    title: 'Option 4: Atelier Doorway & Lantern',
     src: '/assets/heritage-options/option-4.png',
   },
   {
@@ -55,7 +55,7 @@ export default function HeritageOptionsPage() {
             HERITAGE · ICON OPTIONS (1 TO 8)
           </h1>
           <p className="font-['EB_Garamond',serif] text-base sm:text-lg italic text-[#525252]">
-            Previewed directly over the studio backdrop with “Independently Built &amp; Passionately Crafted.”
+            Previewed directly over the atelier backdrop with “Independently Built &amp; Passionately Crafted.”
           </p>
         </div>
 

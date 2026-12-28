@@ -15,7 +15,7 @@ export const DEFAULT_FESTIVE_CARDS: ShowcaseCard[] = [
     id: 'christmas-grandeur',
     titleLine1: 'CHRISTMAS GRANDEUR',
     subtitle: 'Roasted Hazelnuts, Pure Butter Cakes & Belgian Pralines',
-    description: 'Curated Christmas keepsake hampers delivered chilled across Delhi NCR.',
+    description: 'Curated Christmas keepsake hampers delivered fresh across Delhi NCR.',
     buttonText: 'ORDER CHRISTMAS HAMPER',
     buttonLink: '/gifting',
     bgImage: '/assets/festive/christmas_soft_ecru_bg.jpg',

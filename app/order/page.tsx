@@ -8,7 +8,7 @@ import { useCart } from '../../context/CartContext';
 
 type OrderStep = 'welcome' | 'location' | 'categories' | 'menu';
 type FulfillmentMode = 'delivery' | 'pickup';
-type CityChoice = 'Gurugram';
+type CityChoice = 'Gurugram' | 'Delhi NCR';
 type OrderCategoryId =
   | 'cakes'
   | 'strawberry'
@@ -40,9 +40,23 @@ const GURUGRAM_AREAS = [
   'Nirvana Country & Sector 50',
 ];
 
+const DELHI_NCR_AREAS = [
+  'South Delhi (GK, Defence Colony & Hauz Khas)',
+  'Vasant Kunj & Saket',
+  'Lutyens & Central Delhi',
+  'West Delhi & Punjabi Bagh',
+  'Noida & NCR',
+];
+
 const SESSION_PREFS_KEY = 'tkc_order_prefs_v1';
 
 function getOrderCategoryForProduct(product: Product): OrderCategoryId {
+  if (
+    product.id === 'cake-chocolate-strawberry' ||
+    product.id === 'cake-strawberry-charlotte'
+  ) {
+    return 'strawberry';
+  }
   if (product.category === 'Cakes') return 'cakes';
   if (product.category === 'Tresleches') return 'tres-leches';
   if (product.category === 'Mousse & Pudding') return 'pudding-tubs';
@@ -602,7 +616,12 @@ function OrderContent() {
 
   // Organize TKC catalog into all 8 categories
   const orderCategories: OrderCategory[] = useMemo(() => {
-    const cakes = PRODUCTS.filter((p) => p.category === 'Cakes');
+    const cakes = PRODUCTS.filter(
+      (p) =>
+        p.category === 'Cakes' &&
+        p.id !== 'cake-chocolate-strawberry' &&
+        p.id !== 'cake-strawberry-charlotte'
+    );
     const strawberryItems = PRODUCTS.filter((p) =>
       p.name.toLowerCase().includes('strawberry')
     );
@@ -666,10 +685,11 @@ function OrderContent() {
   }, []);
 
   const filteredAreaSuggestions = useMemo(() => {
+    const list = selectedCity === 'Gurugram' ? GURUGRAM_AREAS : DELHI_NCR_AREAS;
     const q = areaQuery.trim().toLowerCase();
-    if (!q) return GURUGRAM_AREAS;
-    return GURUGRAM_AREAS.filter((area) => area.toLowerCase().includes(q));
-  }, [areaQuery]);
+    if (!q) return list;
+    return list.filter((area) => area.toLowerCase().includes(q));
+  }, [areaQuery, selectedCity]);
 
   const handleSelectFulfillment = (mode: FulfillmentMode) => {
     setFulfillmentMode(mode);
@@ -945,10 +965,12 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => {
-                if (!areaQuery.trim()) setAreaQuery('DLF Phase 4');
+                if (!areaQuery.trim()) {
+                  setAreaQuery(selectedCity === 'Gurugram' ? 'Gurugram' : 'Delhi');
+                }
               }}
               className="px-3.5 border-l border-[#D1C7B8]/60 flex items-center justify-center hover:bg-[#FAF8F5] cursor-pointer transition-colors"
-              aria-label="Use Gurugram Atelier area"
+              aria-label={`Use ${selectedCity} location`}
             >
               <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none">
                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#6E5F51" />
@@ -979,51 +1001,44 @@ function OrderContent() {
             </div>
           )}
 
-          {/* Active Gurugram Outlet Card */}
+          {/* Store Outlet Cards */}
           <div className="space-y-4">
-            <button
-              type="button"
-              onClick={() =>
-                handleSelectOutlet(
-                  areaQuery.trim() ? `Gurugram · ${areaQuery.trim()}` : 'Gurugram · DLF Phase 4'
-                )
-              }
-              className="w-full text-left bg-white border border-[#D1C7B8] hover:border-[#C8B9AA] rounded-xl p-4 shadow-xs hover:shadow-md transition-all flex items-center gap-4 cursor-pointer group"
-            >
-              <div className="w-20 h-20 sm:w-24 sm:h-24 shrink-0 border border-[#C8B9AA]/70 bg-[#FAF8F5] flex flex-col items-center justify-center p-2 text-center">
-                <span className="font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-[#6E5F51] leading-tight">
-                  THE KREME
-                </span>
-                <span className="font-['Cormorant_Garamond',serif] text-[10px] tracking-[0.18em] uppercase text-[#6E5F51] mt-0.5">
-                  CAKERY
-                </span>
-              </div>
-
-              <div className="flex-1 min-w-0">
-                <h2 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold text-[#444444] group-hover:text-[#6E5F51] transition-colors">
-                  The Kreme Cakery, Gurugram
-                </h2>
-                <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245] mt-1">
-                  DLF Super Mart - 1, DLF City Phase 4
-                </p>
-                <div className="mt-2 inline-flex items-center gap-2 text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#6E5F51] font-semibold">
-                  <span className="w-2 h-2 rounded-full bg-[#005243]" />
-                  <span>Open · 1:00 PM – 11:00 PM</span>
+            {(selectedCity === 'Gurugram'
+              ? [
+                  { id: 'gurugram', name: 'THE KREME CAKERY, GURUGRAM', city: 'Gurugram' as CityChoice },
+                  { id: 'delhi', name: 'THE KREME CAKERY, DELHI', city: 'Delhi NCR' as CityChoice },
+                ]
+              : [
+                  { id: 'delhi', name: 'THE KREME CAKERY, DELHI', city: 'Delhi NCR' as CityChoice },
+                  { id: 'gurugram', name: 'THE KREME CAKERY, GURUGRAM', city: 'Gurugram' as CityChoice },
+                ]
+            ).map((outlet) => (
+              <button
+                key={outlet.id}
+                type="button"
+                onClick={() => {
+                  setSelectedCity(outlet.city);
+                  handleSelectOutlet(
+                    areaQuery.trim()
+                      ? `${outlet.city} · ${areaQuery.trim()}`
+                      : outlet.city === 'Gurugram'
+                      ? 'Gurugram'
+                      : 'Delhi'
+                  );
+                }}
+                className="w-full text-left bg-white border border-[#D1C7B8] hover:border-[#C8B9AA] rounded-xl p-4 sm:p-5 shadow-xs hover:shadow-md transition-all cursor-pointer group"
+              >
+                <div className="min-w-0">
+                  <h2 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold uppercase tracking-[0.04em] text-[#444444] group-hover:text-[#6E5F51] transition-colors">
+                    {outlet.name}
+                  </h2>
+                  <div className="mt-2 inline-flex items-center gap-2 text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#6E5F51] font-semibold">
+                    <span className="w-2 h-2 rounded-full bg-[#005243]" />
+                    <span>Open · 1:00 PM – 11:00 PM</span>
+                  </div>
                 </div>
-              </div>
-            </button>
-
-            {/* Info Banner */}
-            <div className="rounded-xl bg-[#D1C7B8]/45 border border-[#C8B9AA] px-4 py-3.5 flex items-start gap-3 text-sm font-['EB_Garamond',serif] text-[#444444]">
-              <svg className="w-5 h-5 stroke-[#6E5F51] fill-none shrink-0 mt-0.5" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M12 16v-4" />
-                <path d="M12 8h.01" />
-              </svg>
-              <span>
-                {`Fresh ${fulfillmentMode === 'delivery' ? 'delivery across Gurugram' : 'atelier pick up in DLF Phase 4'} · 1:00 PM – 11:00 PM.`}
-              </span>
-            </div>
+              </button>
+            ))}
           </div>
         </div>
 
@@ -1047,14 +1062,16 @@ function OrderContent() {
                 </h2>
               </div>
 
-              <div className="border border-[#D1C7B8] rounded-xl overflow-hidden">
+              <div className="grid grid-cols-2 divide-x divide-[#D1C7B8] border border-[#D1C7B8] rounded-xl overflow-hidden">
                 <button
                   type="button"
                   onClick={() => {
                     setSelectedCity('Gurugram');
                     setCityModalOpen(false);
                   }}
-                  className="w-full py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors bg-[#FAF8F5] hover:bg-[#EFEAE0]/50"
+                  className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
+                    selectedCity === 'Gurugram' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
+                  }`}
                 >
                   <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M6 30h24" />
@@ -1066,6 +1083,29 @@ function OrderContent() {
                   </svg>
                   <span className="font-['EB_Garamond',serif] text-base text-[#444444]">
                     Gurugram <span className="text-xs text-[#5C5245]">(1)</span>
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedCity('Delhi NCR');
+                    setCityModalOpen(false);
+                  }}
+                  className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
+                    selectedCity === 'Delhi NCR' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
+                  }`}
+                >
+                  <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M6 30h24" />
+                    <path d="M10 30V12h16v18" />
+                    <path d="M15 30v-7a3 3 0 0 1 6 0v7" />
+                    <path d="M8 12h20" />
+                    <path d="M12 8h12v4H12z" />
+                    <path d="M18 5v3" />
+                  </svg>
+                  <span className="font-['EB_Garamond',serif] text-base text-[#444444]">
+                    Delhi NCR <span className="text-xs text-[#5C5245]">(1)</span>
                   </span>
                 </button>
               </div>

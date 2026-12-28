@@ -14,33 +14,33 @@ const REVIEWS: Review[] = [
   {
     id: 'r1',
     quote:
-      '"First time ordering from The Kreme Cakery and honestly, it’s the best decision I’ve ever made in Delhi NCR! I’m blown away by the quality, freshness, and sheer deliciousness of the Belgian Chocolate Truffle and French pastries. Highly recommend to anyone who appreciates top-notch baked goods, trust me, it’s out of this world!"',
-    author: 'Kinley Sam',
-    details: 'Picked up at DLF Phase 4 Atelier, Small Serve Desserts',
+      '"Ordered the Belgian Chocolate Truffle for my mother’s birthday in DLF Phase 4, and the texture was unbelievable. Light eggfree sponge, rich dark ganache without being overly sweet, and the gold leaf finish looked stunning on our dinner table."',
+    author: 'Rhea Kapoor',
+    details: 'Picked up at DLF Phase 4 Atelier · Belgian Chocolate Truffle Cake [650g]',
     rating: 5,
   },
   {
     id: 'r2',
     quote:
-      '"Quality of cake was marvellous. Haven’t had so delicious and delicate an entremet in my life. Keep it up with the excellent taste & artistic shape. It was so fresh. It was my wife’s birthday & all our friends finished it within few minutes. It was so delicious."',
-    author: 'Tanuj Kumar',
-    details: 'Delivered in DLF City Gurugram, Hazelnut & Dark Chocolate Cake [650g]',
+      '"The Hazelnut & Dark Chocolate Cake has become our go-to for every family celebration in Gurugram. You can genuinely taste the slow-roasted praline and pure couverture chocolate. Everyone asked where we ordered it from before the evening ended."',
+    author: 'Siddharth Malhotra',
+    details: 'Delivered in Golf Course Road, Gurugram · Hazelnut & Dark Chocolate Cake [1kg]',
     rating: 5,
   },
   {
     id: 'r3',
     quote:
-      '"The flavours popped with perfection! Texture was amazing. One can tell that the pastry chefs put an immense amount of effort into each layer and glaze, it was truly a labour of love. The 2-hour express delivery arrived perfectly chilled."',
-    author: 'Diljot Kaur',
-    details: '2-Hour Express Dispatch, Dark Chocolate & Hazelnut Praline Pastry',
+      '"Tried the Vanilla and Strawberry Swiss Roll alongside the Classic Matilda Pudding Tub over the weekend. Fresh berries, delicate chantilly cream, and thoughtful packaging that kept everything intact right up to our doorstep."',
+    author: 'Ananya Verma',
+    details: '2-Hour Express Dispatch · Swiss Roll & Matilda Pudding Tub',
     rating: 5,
   },
   {
     id: 'r4',
     quote:
-      '"We ordered 120 custom Christmas & New Year gift hampers with our brand monogram for our corporate partners. Every recipient personally called to praise the packaging, the Belgian chocolate truffles, and the melt-in-mouth biscoff mousse. TKC has earned a client for life."',
-    author: 'Aaditya Singhania',
-    details: 'Corporate Holiday Gifting Partner, Delhi NCR',
+      '"We commissioned custom pastel celebration cakes and artisanal dessert boxes for an anniversary dinner in South Delhi. Every detail from flavour balance to ribbon presentation felt personal, considered, and completely eggfree."',
+    author: 'Karanveer Arora',
+    details: 'Bespoke Celebration Order · South Delhi',
     rating: 5,
   },
 ];

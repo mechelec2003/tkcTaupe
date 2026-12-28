@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { ParisianAtelierDivider } from '../../components/ParisianAtelierDivider';
 
 export default function AboutPage() {
   const [activeEra, setActiveEra] = useState<'year-one' | 'future'>('year-one');
@@ -18,7 +17,7 @@ export default function AboutPage() {
   > = {
     'year-one': {
       tag: 'ONE YEAR OF DELIGHT',
-      heading: 'Celebrating Year One at Our Flagship Gurugram Studio',
+      heading: 'Celebrating Year One at Our Flagship Gurugram Atelier',
       paragraphs: [
         'What began as a humble dream in late 2025 has blossomed into a remarkable journey. From our beginnings to opening the doors of our flagship store at DLF Super Mart 1, DLF City Phase 4, Gurugram, in early 2026, every milestone has been shaped by passion, patience and an unwavering love for the art of patisserie.',
         'Every recipe was refined, batch by batch, one celebration at a time, through birthdays, anniversaries and festive gatherings. Across Gurugram and Delhi NCR, our patrons welcomed our creations into their homes, not simply because they were pure vegetarian, but because every bite felt unforgettable.',
@@ -63,7 +62,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Right: Hand-Drawn Solo Pastry Chef Outline Doodle Sketch over Slate Studio Backdrop */}
+          {/* Right: Hand-Drawn Solo Pastry Chef Outline Doodle Sketch over Slate Atelier Backdrop */}
           <div
             className="lg:col-span-6 relative overflow-hidden bg-[#C0BCB6] bg-cover bg-center bg-no-repeat h-72 sm:h-96 lg:h-full flex items-center justify-center p-4 sm:p-6"
             style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
@@ -90,17 +89,6 @@ export default function AboutPage() {
           <p className="font-['EB_Garamond',serif] text-lg sm:text-2xl italic text-[#444444] leading-relaxed font-normal max-w-2xl mx-auto">
             "At The Kreme Cakery, we believe in the beauty of craftsmanship and the art of distinctive flavours. Each creation is thoughtfully handcrafted, blending refined techniques with unique flavour combinations to make every celebration truly special."
           </p>
-
-          {/* Center Artisan Mission Emblem */}
-          <div className="pt-2 sm:pt-4 flex justify-center">
-            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#D1C7B8] border-2 border-[#C1BFB3] flex items-center justify-center p-1 shadow-md transform hover:scale-105 transition-transform duration-300">
-              <img
-                src="/assets/emblems/about_mission_emblem.png"
-                alt="The Kreme Cakery Artisan Mission Crest"
-                className="w-full h-full object-contain rounded-full"
-              />
-            </div>
-          </div>
         </div>
       </section>
 
@@ -131,7 +119,7 @@ export default function AboutPage() {
             <div className="pt-2">
               <Link
                 href="/order"
-                className="btn-miam-rose min-h-[44px] inline-flex items-center"
+                className="btn-miam-rose !bg-white hover:!bg-[#FAF8F5] !text-[#444444] !border-[#444444]/20 shadow-sm min-h-[44px] inline-flex items-center"
               >
                 <span>EXPLORE ATELIER STORE</span>
                 <svg className="w-4 h-4 stroke-current fill-none transition-transform group-hover:translate-x-0.5 ml-1" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -152,9 +140,6 @@ export default function AboutPage() {
 
         </div>
       </section>
-
-      {/* Parisian Atelier Divider Ribbon */}
-      <ParisianAtelierDivider />
 
       {/* ========================================================
           4. INTERACTIVE JOURNEY TIMELINE TABS (Soft Ecru Surface)
@@ -217,9 +202,6 @@ export default function AboutPage() {
 
         </div>
       </section>
-
-      {/* Bottom Parisian Atelier Divider Ribbon */}
-      <ParisianAtelierDivider />
 
     </div>
   );

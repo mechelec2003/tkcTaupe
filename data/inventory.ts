@@ -37,11 +37,11 @@ export const CATEGORIES = [
 
 export const PRODUCTS: Product[] = [
   // ========================================================
-  // PASTRIES (4 items)
+  // PASTRIES / SOLO CAKES (4 items)
   // ========================================================
   {
     id: 'pastry-hazelnut',
-    name: 'Hazelnut Chocolate Pastry',
+    name: 'Hazelnut Chocolate Solo Cake',
     category: 'Pastries',
     price: 325,
     weight: '180g',
@@ -49,14 +49,14 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 384,
     description:
-      'Pure vegetarian dark chocolate pastry layered with roasted Piedmont hazelnut praline, salted caramel undertones, and glossy couverture ganache with a delicate feuilletine crunch.',
+      'Pure vegetarian dark chocolate solo cake layered with roasted Piedmont hazelnut praline, salted caramel undertones, and glossy couverture ganache with a delicate feuilletine crunch.',
     image: '/assets/menu/hazelnut-chocolate-pastry.jpg',
     ingredients: ['54% Dark Couverture', 'Piedmont Hazelnut Praline', 'Feuilletine Crunch', 'Rich Chocolate Ganache'],
     suggestedPairingId: 'coffee-vietnamese',
   },
   {
     id: 'pastry-blueberry',
-    name: 'Chocolate Blueberry Pastry',
+    name: 'Chocolate Blueberry Solo Cake',
     category: 'Pastries',
     price: 325,
     weight: '185g',
@@ -64,14 +64,14 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 196,
     description:
-      'Velvety Belgian chocolate pastry bright with a tangy wild blueberry compote insert that cuts cleanly through rich cocoa ganache for a balanced, refreshing finish.',
+      'Velvety Belgian chocolate solo cake bright with a tangy wild blueberry compote insert that cuts cleanly through rich cocoa ganache for a balanced, refreshing finish.',
     image: '/assets/menu/chocolate-blueberry-pastry.jpg',
     ingredients: ['Wild Blueberry Compote', 'Dark Chocolate Mousse', 'Eggfree Cocoa Sponge', 'Citrus Pectin Glaze'],
     suggestedPairingId: 'coffee-vanilla',
   },
   {
     id: 'pastry-coconut-pineapple',
-    name: 'Coconut Pineapple Pastry',
+    name: 'Coconut Pineapple Solo Cake',
     category: 'Pastries',
     price: 295,
     weight: '180g',
@@ -86,7 +86,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'pastry-tiramisu',
-    name: 'Tiramisu Pastry',
+    name: 'Tiramisu Solo Cake',
     category: 'Pastries',
     price: 295,
     weight: '180g',
@@ -94,7 +94,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 290,
     description:
-      'Espresso-soaked eggfree sponge layered between clouds of whipped mascarpone crème and dark chocolate ganache, finished with a generous dusting of French cocoa powder.',
+      'Espresso-soaked eggfree solo cake layered between clouds of whipped mascarpone crème and dark chocolate ganache, finished with a generous dusting of French cocoa powder.',
     image: '/assets/menu/tiramisu-pastry.jpg',
     ingredients: ['Italian Mascarpone', 'Fresh Arabica Espresso', 'Eggfree Savoiardi Sponge', 'Raw Cocoa Dust'],
     suggestedPairingId: 'coffee-vietnamese',
@@ -158,7 +158,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 164,
     description:
-      'Light, chilled celebration gâteau combining velvety coconut cream, bright pineapple confit chunks, and tender eggfree vanilla sponge, refreshing for daytime gatherings.',
+      'Light celebration gâteau combining velvety coconut cream, bright pineapple confit chunks, and tender eggfree vanilla sponge, refreshing for daytime gatherings.',
     image: '/assets/menu/coconut-pineapple-cake.jpg',
     ingredients: ['Whipped Coconut Cream', 'Roasted Pineapple Confit', 'Eggfree Vanilla Sponge', 'Toasted Coconut'],
     suggestedPairingId: 'coffee-coconut',
@@ -237,7 +237,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 262,
     description:
-      'Tender cocoa sponge generously soaked in chilled Belgian chocolate three-milk bath and crowned with whipped chocolate cream and dark cocoa curls.',
+      'Tender cocoa sponge generously soaked in signature Belgian chocolate three-milk bath and crowned with whipped chocolate cream and dark cocoa curls.',
     image: '/assets/menu/chocolate-tres-leches.jpg',
     ingredients: ['Chocolate Three-Milk Blend', 'Eggfree Cocoa Sponge', 'Whipped Cream', 'Belgian Cocoa Flakes'],
     suggestedPairingId: 'coffee-mocha',
@@ -252,7 +252,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 194,
     description:
-      'Infused with freshly brewed Arabica espresso inside our signature chilled three-milk bath, crowned with espresso chantilly and fine dark cocoa.',
+      'Infused with freshly brewed Arabica espresso inside our signature three-milk bath, crowned with espresso chantilly and fine dark cocoa.',
     image: '/assets/menu/coffee-tres-leches.jpg',
     ingredients: ['Espresso Three-Milk Soak', 'Eggfree Vanilla Sponge', 'Mascarpone Chantilly', 'Cocoa Dust'],
     suggestedPairingId: 'coffee-vietnamese',
@@ -297,7 +297,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 164,
     description:
-      'Soft golden eggfree sponge bathed in chilled three-milk elixir, finished with cloud-soft vanilla chantilly cream, glazed fresh strawberry, and edible gold leaf.',
+      'Soft golden eggfree sponge bathed in creamy three-milk elixir, finished with cloud-soft vanilla chantilly cream, glazed fresh strawberry, and edible gold leaf.',
     image: '/assets/menu/strawberry-tres-leches.jpg',
     ingredients: ['Three-Milk Vanilla Elixir', 'Fresh Strawberries', 'Whipped Chantilly Cream', 'Eggfree Vanilla Sponge'],
     suggestedPairingId: 'coffee-vanilla',
@@ -331,7 +331,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 214,
     description:
-      'Slow-simmered golden caramel, ripe sliced bananas, silky Belgian chocolate mousse, and buttery biscuit crumble layered in a ready-to-spoon chilled dessert.',
+      'Slow-simmered golden caramel, ripe sliced bananas, silky Belgian chocolate mousse, and buttery biscuit crumble layered in a ready-to-spoon dessert.',
     image: '/assets/menu/chocolate-banoffee-pudding.jpg',
     ingredients: ['Fresh Sliced Bananas', 'Salted Dulce Caramel', 'Belgian Chocolate Mousse', 'Butter Biscuit Crumb'],
     suggestedPairingId: 'coffee-caramel',
@@ -420,8 +420,8 @@ export const PRODUCTS: Product[] = [
   // SWISS ROLLS (2 items)
   // ========================================================
   {
-    id: 'swiss-vanilla-berry',
-    name: 'Vanilla Berry Swiss Roll',
+    id: 'swiss-vanilla-strawberry',
+    name: 'Vanilla and Strawberry Swiss Roll',
     category: 'Swiss Rolls',
     price: 895,
     weight: '500g',
@@ -429,7 +429,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 138,
     description:
-      'Airy 100% eggfree vanilla sponge rolled around whipped chantilly cream and house-simmered dark berry compote, finished with fluted ivory buttercream ridges, fresh strawberries, rosemary sprigs, and edible gold leaf.',
+      'Airy 100% eggfree vanilla sponge rolled around whipped chantilly cream and house-simmered strawberry berry compote, finished with fluted ivory buttercream ridges, fresh strawberries, rosemary sprigs, and edible gold leaf.',
     image: '/assets/menu/vanilla-berry-swiss-roll.jpg',
     images: [
       '/assets/menu/vanilla-berry-swiss-roll.jpg',
@@ -438,12 +438,12 @@ export const PRODUCTS: Product[] = [
       '/assets/menu/vanilla-berry-swiss-roll-4.jpg',
       '/assets/menu/vanilla-berry-swiss-roll-5.jpg',
     ],
-    ingredients: ['Eggfree Vanilla Sponge', 'Whipped Chantilly Cream', 'Wild Berry Compote', 'Fresh Strawberries'],
+    ingredients: ['Eggfree Vanilla Sponge', 'Whipped Chantilly Cream', 'Strawberry Compote', 'Fresh Strawberries'],
     suggestedPairingId: 'coffee-vanilla',
   },
   {
     id: 'swiss-chocolate-strawberry',
-    name: 'Chocolate Strawberry Swiss Roll',
+    name: 'Chocolate and Strawberry Swiss Roll',
     category: 'Swiss Rolls',
     price: 945,
     weight: '500g',
@@ -510,9 +510,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 234,
     description:
-      'Freshly pulled espresso blended with roasted hazelnut Nutella spread, chilled cream, and ice, topped with whipped cocoa cream.',
+      'Freshly pulled espresso blended with roasted hazelnut Nutella spread, cream, and ice, topped with whipped cocoa cream.',
     image: '/assets/menu/nutella-frappuccino.jpg',
-    ingredients: ['Arabica Espresso', 'Nutella Hazelnut Spread', 'Chilled Milk', 'Whipped Cream'],
+    ingredients: ['Arabica Espresso', 'Nutella Hazelnut Spread', 'Milk', 'Whipped Cream'],
     suggestedPairingId: 'pastry-hazelnut',
   },
   {
@@ -527,7 +527,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Bold dark roast coffee slow-dripped over sweet condensed milk and crystal ice for a clean, deeply aromatic pick-me-up.',
     image: '/assets/menu/vietnamese-iced-coffee.jpg',
-    ingredients: ['Dark Roast Espresso', 'Condensed Milk', 'Chilled Ice'],
+    ingredients: ['Dark Roast Espresso', 'Condensed Milk', 'Ice'],
     suggestedPairingId: 'pastry-tiramisu',
   },
   {
@@ -542,7 +542,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Smooth cold-shaken Arabica coffee swirled with house-made salted caramel and crowned with cold velvety milk foam.',
     image: '/assets/menu/caramel-cold-coffee.jpg',
-    ingredients: ['Arabica Coffee Brew', 'House Salted Caramel', 'Chilled Milk Foam'],
+    ingredients: ['Arabica Coffee Brew', 'House Salted Caramel', 'Milk Foam'],
     suggestedPairingId: 'pastry-hazelnut',
   },
   {
@@ -570,9 +570,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 182,
     description:
-      'Roasted espresso blended smoothly with Belgian dark chocolate ganache, chilled milk, and crushed ice under cocoa dust.',
+      'Roasted espresso blended smoothly with Belgian dark chocolate ganache, milk, and crushed ice under cocoa dust.',
     image: '/assets/menu/mocha-frappuccino.jpg',
-    ingredients: ['Arabica Espresso', 'Dark Chocolate Ganache', 'Chilled Milk'],
+    ingredients: ['Arabica Espresso', 'Dark Chocolate Ganache', 'Milk'],
     suggestedPairingId: 'cake-german-black-forest',
   },
   {
@@ -587,7 +587,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Smooth blended Arabica coffee infused with fragrant Madagascar vanilla bean cream over fine ice.',
     image: '/assets/menu/vanilla-frappuccino.jpg',
-    ingredients: ['Arabica Coffee', 'Madagascar Vanilla Cream', 'Chilled Milk'],
+    ingredients: ['Arabica Coffee', 'Madagascar Vanilla Cream', 'Milk'],
     suggestedPairingId: 'butter-chocochip',
   },
 ];

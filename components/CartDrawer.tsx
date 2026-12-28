@@ -139,7 +139,7 @@ export const CartDrawer: React.FC = () => {
                     <svg className="w-4 h-4 stroke-[#005243] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
                     </svg>
-                    <span>Chilled insulated delivery vehicle dispatched in 120 mins.</span>
+                    <span>Express delivery vehicle dispatched in 120 mins.</span>
                   </p>
                 </div>
 
@@ -219,7 +219,7 @@ export const CartDrawer: React.FC = () => {
                     onChange={(e) => setPaymentMethod(e.target.value)}
                     className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
                   >
-                    <option>UPI / QR Code on Chilled Handover</option>
+                    <option>UPI / QR Code on Delivery</option>
                     <option>Credit / Debit Card (Online Dispatch Link)</option>
                     <option>Net Banking / Corporate Invoicing</option>
                   </select>
@@ -274,7 +274,7 @@ export const CartDrawer: React.FC = () => {
                 <div className={`${dispatchBox} p-3 rounded-xs text-xs text-[#444444] flex items-center gap-2`}>
                   <span className="text-[#444444] text-sm shrink-0">✦</span>
                   <span>
-                    <strong>Express Dispatch:</strong> Guaranteed chilled transit across Delhi NCR in 120 minutes.
+                    <strong>Express Dispatch:</strong> Guaranteed express transit across Delhi NCR in 120 minutes.
                   </span>
                 </div>
 
@@ -390,7 +390,7 @@ export const CartDrawer: React.FC = () => {
                   <span className="font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#444444]">₹{subtotal}</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Express Chilled Delivery</span>
+                  <span>Express Delivery</span>
                   <span className="text-[#005243] font-bold">
                     {deliveryFee === 0 ? 'FREE' : `₹${deliveryFee}`}
                   </span>

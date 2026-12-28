@@ -30,7 +30,7 @@ const MIAM_MENU_CARDS = [
   {
     id: 'artisanal-pastries',
     title: 'ARTISANAL CREATIONS',
-    subtitle: 'Hazelnut, Blueberry & Tiramisu slices',
+    subtitle: 'Hazelnut, Blueberry & Tiramisu solo cakes',
     image: '/assets/menu/chocolate-blueberry-cake.jpg',
     link: '/order?category=Pastries',
   },
@@ -58,7 +58,7 @@ const MIAM_MENU_CARDS = [
   {
     id: 'swiss-rolls',
     title: 'SWISS ROLLS',
-    subtitle: 'Vanilla Berry & Chocolate Strawberry roulades',
+    subtitle: 'Vanilla and Strawberry & Chocolate and Strawberry',
     image: '/assets/menu/vanilla-berry-swiss-roll.jpg',
     link: '/order?category=swiss-rolls',
   },
@@ -74,7 +74,7 @@ const MIAM_MENU_CARDS = [
 const FEATURED_PRODUCT_IDS = [
   'cake-hazelnut-dark',
   'cake-german-black-forest',
-  'tres-rose',
+  'tres-strawberry',
   'mousse-nutella-cheesecake',
 ];
 
@@ -254,7 +254,7 @@ export default function HomePage() {
             
             {/* Pillar 1 */}
             <div className="flex flex-col items-center space-y-3 sm:space-y-4">
-              <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
+              <div className="w-52 h-52 sm:w-60 sm:h-60 lg:w-64 lg:h-64 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_ingredient_sketch.png"
                   alt="Pure Natural Ingredients Outline Sketch"
@@ -273,7 +273,7 @@ export default function HomePage() {
 
             {/* Pillar 2 */}
             <div className="flex flex-col items-center space-y-3 sm:space-y-4">
-              <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
+              <div className="w-52 h-52 sm:w-60 sm:h-60 lg:w-64 lg:h-64 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_family_sketch.png"
                   alt="Heritage Recipe Ledger and Fountain Pen Outline Sketch"
@@ -292,7 +292,7 @@ export default function HomePage() {
 
             {/* Pillar 3 */}
             <div className="flex flex-col items-center space-y-3 sm:space-y-4">
-              <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
+              <div className="w-52 h-52 sm:w-60 sm:h-60 lg:w-64 lg:h-64 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_craft_sketch.png"
                   alt="Placing Edible Gold Foil on Handcrafted Cake Outline Sketch"
@@ -344,7 +344,7 @@ export default function HomePage() {
             </h2>
 
             <p className="font-['EB_Garamond',serif] text-sm sm:text-base xl:text-lg text-[#525252] max-w-md leading-relaxed font-normal">
-              Slow-simmered in-house compotes, pure Belgian chocolate, French chantilly to hand-placed gold leaf, every cake is handcrafted and made to perfection and to your doorstep.
+              Slow-simmered in-house compotes, pure belgian chocolate, french chantilly to hand-placed gold leaf, every cake is handcrafted and made to perfection and to your doorstep.
             </p>
           </div>
 
@@ -372,7 +372,7 @@ export default function HomePage() {
           5. BESTSELLERS SHOWCASE SECTION (Clean Editorial Cards)
           ======================================================== */}
       <section id="bestsellers" className="py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
-        <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl font-normal uppercase tracking-[0.14em] text-[#444444] mb-6 sm:mb-8 text-left">
+        <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.16em] text-[#444444] mb-6 sm:mb-8 text-left">
           BESTSELLERS
         </h2>
 
@@ -391,7 +391,7 @@ export default function HomePage() {
                   loading="lazy"
                 />
               </div>
-              <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-medium text-[#444444] group-hover:text-[#5C5245] transition-colors leading-snug line-clamp-2">
+              <h3 className="font-['Cormorant_Garamond',serif] text-lg sm:text-2xl font-bold uppercase tracking-[0.06em] text-[#444444] group-hover:text-[#5C5245] transition-colors leading-snug line-clamp-2">
                 {product.name}
               </h3>
             </Link>
@@ -409,8 +409,8 @@ export default function HomePage() {
           ======================================================== */}
       <section className="py-14 sm:py-24 px-4 sm:px-12 max-w-4xl mx-auto">
         <div className="space-y-4 sm:space-y-6 text-left">
-          <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl lg:text-4xl font-normal tracking-[0.14em] uppercase text-[#444444] leading-snug">
-            HI! I’M BHAVVYA AGGARWAL, FOUNDER OF THE KREME CAKERY!
+          <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl lg:text-4xl font-bold tracking-[0.14em] uppercase text-[#2E2924] leading-snug">
+            HI! I’M BHAVVYA AGGARWAL, FOUNDER OF THE KREME CAKERY.
           </h2>
 
           <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#5C5245] leading-relaxed font-normal">
