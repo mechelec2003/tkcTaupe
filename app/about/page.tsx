@@ -5,26 +5,14 @@ import Link from 'next/link';
 import { ParisianAtelierDivider } from '../../components/ParisianAtelierDivider';
 
 export default function AboutPage() {
-  const [activeEra, setActiveEra] = useState<'late-2025' | 'early-2026' | 'year-one' | 'future'>('late-2025');
+  const [activeEra, setActiveEra] = useState<'year-one' | 'future'>('year-one');
 
   const eraStories = {
-    'late-2025': {
-      tag: 'THE BEGINNING · LATE 2025',
-      heading: 'From First Test Bakes to Pure Vegetarian Pastry Craft',
-      text: 'The Kreme Cakery began in late 2025 with Head Chef Bhavvya Aggarwal perfecting eggfree dessert recipes from a single oven. Refusing to compromise on lightness or flavor, every sponge, ganache, and fruit compote was crafted from scratch without eggs or animal gelatin.',
-      image: '/assets/storefront-illustration.jpg',
-    },
-    'early-2026': {
-      tag: 'DOORS OPEN · EARLY 2026',
-      heading: 'Launching Our Gurugram Atelier & Chilled 2-Hour Dispatch',
-      text: 'In early 2026, we opened our flagship boutique at B-234, DLF Super Mart - 1 in DLF City Phase 4, Gurugram, paired with temperature-controlled 2-hour dispatch across Delhi NCR so delicate mousses, cheesecakes, and layered gâteaux arrive pristine.',
-      image: '/assets/variant4/menu_pastries.jpg',
-    },
     'year-one': {
       tag: 'ONE YEAR OF DELIGHT',
       heading: 'Celebrating Year One at Our Flagship Gurugram Studio',
-      text: 'Today, marking one year of The Kreme Cakery, our passionate team of pastry artisans bakes fresh daily from our DLF Phase 4 studio—crafting celebration cakes, Tres Leches, and festive gift boxes that honor pure vegetarian tradition.',
-      image: '/assets/variant4/team_patisserie.jpg',
+      text: 'Marking one remarkable year of The Kreme Cakery, Head Chef Bhavvya Aggarwal and our pastry artisans bake fresh daily at B-234, DLF Super Mart - 1 in DLF City Phase 4, Gurugram—crafting celebration cakes, Tres Leches, and festive keepsake boxes prepared 100% pure vegetarian, eggfree, and gelatin-free from scratch.',
+      image: '/assets/hero/tkc_main_photo_hd.jpg',
     },
     'future': {
       tag: 'THE HORIZON',
@@ -152,16 +140,9 @@ export default function AboutPage() {
           
           {/* Timeline Year Tabs */}
           <div className="flex items-center gap-6 sm:gap-14 border-b border-[#444444]/20 pb-3 sm:pb-4 mb-8 sm:mb-12 overflow-x-auto scrollbar-none font-['Cormorant_Garamond',serif]" role="tablist" aria-label="Atelier historical eras">
-            {(['late-2025', 'early-2026', 'year-one', 'future'] as const).map((era) => {
+            {(['year-one', 'future'] as const).map((era) => {
               const isSelected = activeEra === era;
-              const label =
-                era === 'late-2025'
-                  ? 'Late 2025'
-                  : era === 'early-2026'
-                  ? 'Early 2026'
-                  : era === 'year-one'
-                  ? 'Year One'
-                  : 'The Future';
+              const label = era === 'year-one' ? 'Year One' : 'The Future';
               return (
                 <button
                   key={era}

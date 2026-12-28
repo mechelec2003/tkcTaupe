@@ -8,7 +8,7 @@ import { useCart } from '../../context/CartContext';
 
 type OrderStep = 'welcome' | 'location' | 'categories' | 'menu';
 type FulfillmentMode = 'delivery' | 'pickup';
-type CityChoice = 'Gurugram' | 'Delhi NCR';
+type CityChoice = 'Gurugram';
 type OrderCategoryId =
   | 'cakes'
   | 'strawberry'
@@ -911,9 +911,7 @@ function OrderContent() {
                 <path d="M12 8h.01" />
               </svg>
               <span>
-                {selectedCity === 'Delhi NCR'
-                  ? 'Outlets in New Delhi are coming soon. You can still place your order above from our Gurugram Atelier.'
-                  : `Fresh chilled ${fulfillmentMode === 'delivery' ? 'delivery across Gurugram' : 'atelier pick up in DLF Phase 4'} · 1:00 PM – 11:00 PM.`}
+                {`Fresh chilled ${fulfillmentMode === 'delivery' ? 'delivery across Gurugram' : 'atelier pick up in DLF Phase 4'} · 1:00 PM – 11:00 PM.`}
               </span>
             </div>
           </div>
@@ -939,16 +937,14 @@ function OrderContent() {
                 </h2>
               </div>
 
-              <div className="grid grid-cols-2 border border-[#D1C7B8] rounded-xl overflow-hidden divide-x divide-[#D1C7B8]">
+              <div className="border border-[#D1C7B8] rounded-xl overflow-hidden">
                 <button
                   type="button"
                   onClick={() => {
                     setSelectedCity('Gurugram');
                     setCityModalOpen(false);
                   }}
-                  className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
-                    selectedCity === 'Gurugram' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
-                  }`}
+                  className="w-full py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors bg-[#FAF8F5] hover:bg-[#EFEAE0]/50"
                 >
                   <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M6 30h24" />
@@ -960,28 +956,6 @@ function OrderContent() {
                   </svg>
                   <span className="font-['EB_Garamond',serif] text-base text-[#444444]">
                     Gurugram <span className="text-xs text-[#5C5245]">(1)</span>
-                  </span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSelectedCity('Delhi NCR');
-                    setCityModalOpen(false);
-                  }}
-                  className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
-                    selectedCity === 'Delhi NCR' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
-                  }`}
-                >
-                  <svg className="w-9 h-9 stroke-[#444444]/70 fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M6 30h24" />
-                    <path d="M10 30V13h16v17" />
-                    <path d="M14 30v-7a4 4 0 0 1 8 0v7" />
-                    <path d="M8 13h20" />
-                    <path d="M13 9h10v4H13z" />
-                  </svg>
-                  <span className="font-['EB_Garamond',serif] text-base text-[#5C5245]">
-                    Delhi NCR <span className="text-xs">(Soon)</span>
                   </span>
                 </button>
               </div>

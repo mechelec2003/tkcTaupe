@@ -188,7 +188,7 @@ export default function HomePage() {
               <div className="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center transition-transform hover:scale-105 duration-200">
                 <img
                   src="/assets/illustrations/pillar_family_sketch.png"
-                  alt="Heritage & Artisan Craftsmanship Outline Sketch"
+                  alt="Heritage Recipe Ledger and Fountain Pen Outline Sketch"
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -225,14 +225,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. ATELIER SPOTLIGHT · INSIDE OUR KITCHEN (Edge-to-Edge Muted Loop Reel) */}
+      {/* 4. ATELIER SPOTLIGHT · INSIDE OUR KITCHEN (Two Flanking Loops + Centered Statement) */}
       <section className="relative w-full overflow-hidden">
-        <div className="grid grid-cols-1 md:grid-cols-12 min-h-0 md:min-h-[540px] lg:min-h-[620px]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-0 lg:min-h-[540px] xl:min-h-[600px]">
           
-          {/* Left: Edge-to-Edge Seamless Atelier Kitchen Film (Muted, Auto-Loop, Zero Controls) */}
-          <div className="md:col-span-5 lg:col-span-5 relative h-[460px] sm:h-[540px] md:h-full overflow-hidden bg-[#B5B1AB]">
+          {/* Left: Simmering Red Raspberries Film */}
+          <div className="lg:col-span-3 xl:col-span-4 relative h-[320px] sm:h-[400px] lg:h-full overflow-hidden bg-[#B5B1AB]">
             <video
-              src="/assets/hero/tkc_craft_reel.mp4"
+              src="/assets/hero/tkc_craft_raspberries.mp4"
               autoPlay
               muted
               loop
@@ -242,22 +242,38 @@ export default function HomePage() {
               aria-hidden="true"
               className="w-full h-full object-cover object-center pointer-events-none select-none"
             />
-            <div className="hidden md:block absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-[#B5B1AB]/45 to-transparent pointer-events-none" />
+            <div className="hidden lg:block absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-[#B5B1AB]/40 to-transparent pointer-events-none" />
           </div>
 
-          {/* Right: Craft Statement */}
-          <div className="md:col-span-7 lg:col-span-7 flex flex-col justify-center items-center md:items-start text-center md:text-left text-[#444444] p-8 py-12 sm:p-12 lg:p-20 space-y-5 sm:space-y-6">
-            <span className="inline-block font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.24em] text-[#444444]">
+          {/* Center: Craft Statement */}
+          <div className="lg:col-span-6 xl:col-span-4 flex flex-col justify-center items-center text-center text-[#444444] px-6 py-12 sm:px-10 lg:px-8 xl:px-10 space-y-5">
+            <span className="inline-block font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-[#444444]">
               INSIDE OUR GURUGRAM ATELIER
             </span>
 
-            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl italic font-semibold leading-tight text-[#444444] max-w-2xl">
+            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl xl:text-4xl italic font-semibold leading-tight text-[#444444] max-w-xl">
               Atelier Kreme is a quiet devotion to pure vegetarian craftsmanship. An expression of artisanal excellence.
             </h2>
 
-            <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#525252] max-w-xl leading-relaxed font-normal">
+            <p className="font-['EB_Garamond',serif] text-sm sm:text-base xl:text-lg text-[#525252] max-w-md leading-relaxed font-normal">
               Slow-simmered in-house compotes, pure Belgian chocolate, French chantilly to hand-placed 24 carat gold leaf, every cake is handcrafted and made to perfection and to your doorstep.
             </p>
+          </div>
+
+          {/* Right: Cake Preparation Film (Piping, Smoothing, Gold Leaf & Boxing) */}
+          <div className="lg:col-span-3 xl:col-span-4 relative h-[340px] sm:h-[420px] lg:h-full overflow-hidden bg-[#B5B1AB]">
+            <video
+              src="/assets/hero/tkc_craft_prep.mp4"
+              autoPlay
+              muted
+              loop
+              playsInline
+              disablePictureInPicture
+              preload="auto"
+              aria-hidden="true"
+              className="w-full h-full object-cover object-center pointer-events-none select-none"
+            />
+            <div className="hidden lg:block absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-[#B5B1AB]/40 to-transparent pointer-events-none" />
           </div>
 
         </div>
@@ -310,11 +326,11 @@ export default function HomePage() {
           </h2>
 
           <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-            The Kreme Cakery began in late 2025 with a single deck oven, an obsession with pure ingredients, and a refusal to cut corners. When Gurugram celebrations wanted lighter, 100% vegetarian desserts without heavy fondant or artificial shortcuts, we began crafting multi-layered cakes, Tres Leches, and pastries completely eggfree from scratch.
+            One remarkable year of choosing authentic craft over convention—100% vegetarian creations with unhurried precision. The Kreme Cakery began in 2026 with a focused vision and a heartfelt determination to elevate 100% pure vegetarian desserts.
           </p>
 
           <p className="font-['EB_Garamond',serif] text-sm sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-            One remarkable year later, our flagship boutique at DLF Super Mart - 1 in DLF City Phase 4, Gurugram serves celebrations across Gurugram &amp; Delhi NCR with the same unhurried precision and your favorite keepsake boxes.
+            As we celebrate one full year of The Kreme Cakery, we remain proudly independent, hands-on, and rooted in honest ingredients. Thank you for welcoming our artisanal boxes onto your celebration tables throughout our very first year—our sweetest chapters are still ahead.
           </p>
 
           <div className="pt-2">
