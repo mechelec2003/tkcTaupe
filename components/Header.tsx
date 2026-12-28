@@ -11,13 +11,13 @@ export const Header: React.FC = () => {
   const router = useRouter();
   const pathname = usePathname();
 
-  // Sherwin Williams Tony Taupe (#C8B9AA) & Mindful Gray (#C1BFB3) with Deep Roast Ink (#211C17)
+  // Sherwin Williams Tony Taupe (#C8B9AA), Accessible Beige (#D1C7B8) & Mindful Gray (#C1BFB3)
   const navBg = 'bg-[#C8B9AA]';
   const dropdownHover = 'hover:bg-[#C1BFB3]/35';
-  const searchStroke = 'stroke-[#6E5F51]';
-  const searchTagBg = 'bg-[#C1BFB3]/35';
-  const searchTagBorder = 'border-[#444444]/20';
-  const searchResultHighlight = 'hover:border-[#C8B9AA] focus:ring-[#C8B9AA]';
+  const searchStroke = 'stroke-[#444444]';
+  const searchTagBg = 'bg-white hover:bg-[#FAF8F5]';
+  const searchTagBorder = 'border-[#444444]/15';
+  const searchResultHighlight = 'hover:bg-white hover:border-[#444444]/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#444444]/40';
 
   const [storeOpen, setStoreOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -325,9 +325,14 @@ export const Header: React.FC = () => {
 
         {/* Live Search Modal */}
         {searchOpen && (
-          <div className="fixed inset-0 bg-black/50 backdrop-blur-xs z-50 flex items-start justify-center pt-16 sm:pt-20 px-3.5 sm:px-4">
-            <div className="bg-[#D1C7B8] w-full max-w-xl rounded-xl shadow-2xl overflow-hidden border border-[#444444]/20 animate-in fade-in zoom-in-95 duration-200">
-              <div className="p-3.5 sm:p-4 border-b border-[#444444]/10 flex items-center gap-3 bg-[#D1C7B8]">
+          <div
+            className="fixed inset-0 bg-[#211C17]/45 backdrop-blur-xs z-50 flex items-start justify-center pt-16 sm:pt-24 px-3.5 sm:px-4"
+            onClick={(e) => {
+              if (e.target === e.currentTarget) setSearchOpen(false);
+            }}
+          >
+            <div className="bg-[#D1C7B8] w-full max-w-xl rounded-2xl shadow-2xl overflow-hidden border border-[#444444]/20 animate-in fade-in zoom-in-95 duration-200 lining-nums [font-feature-settings:'lnum'_1]">
+              <div className="px-4 py-3 sm:px-5 sm:py-3.5 border-b border-[#444444]/15 flex items-center gap-3 bg-[#FAF8F5]">
                 <svg className={`w-5 h-5 ${searchStroke} fill-none shrink-0`} viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="11" cy="11" r="8" />
                   <path d="m21 21-4.3-4.3" />
@@ -337,34 +342,43 @@ export const Header: React.FC = () => {
                   autoFocus
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search cakes, pastries, hampers, ingredients..."
-                  className="w-full bg-transparent outline-none text-[#444444] text-base placeholder:text-[#5C5245]/75"
+                  placeholder="Search celebration cakes, tres leches, swiss rolls..."
+                  className="w-full bg-transparent outline-none font-['EB_Garamond',serif] text-[#444444] text-lg sm:text-xl placeholder:text-[#5C5245]/75 placeholder:italic"
                 />
+                {searchQuery.trim() !== '' && (
+                  <button
+                    type="button"
+                    onClick={() => setSearchQuery('')}
+                    className="font-['Cormorant_Garamond',serif] text-[11px] font-bold uppercase tracking-[0.14em] text-[#5C5245] hover:text-[#444444] px-2 py-1 cursor-pointer shrink-0 transition-colors"
+                  >
+                    Clear
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => setSearchOpen(false)}
-                  className="w-11 h-11 flex items-center justify-center text-[#5C5245] hover:text-[#444444] rounded-xs cursor-pointer focus:outline-none focus:ring-1 focus:ring-[#444444] shrink-0"
+                  className="w-10 h-10 flex items-center justify-center text-[#5C5245] hover:text-[#444444] hover:bg-[#D1C7B8]/40 rounded-full cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#444444]/40 shrink-0 transition-colors"
                   aria-label="Close search"
                 >
-                  <svg className="w-5 h-5 stroke-[#5C5245] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M18 6 6 18M6 6l12 12" />
                   </svg>
                 </button>
               </div>
 
-              <div className="p-4 max-h-80 overflow-y-auto">
+              <div className="p-4 sm:p-5 max-h-88 overflow-y-auto">
                 {searchQuery.trim() === '' ? (
-                  <div className="text-center py-6 text-sm text-[#5C5245]">
-                    <p className="font-['Cormorant_Garamond',serif] text-base font-semibold text-[#444444]">
+                  <div className="text-center py-5">
+                    <p className="font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold uppercase tracking-[0.20em] text-[#444444]">
                       Popular Searches
                     </p>
-                    <div className="flex flex-wrap justify-center gap-2 mt-3">
-                      {['Hazelnut', 'Strawberry', 'Tiramisu', 'Rose Tres Leches', 'Nutella', 'Buttercake'].map((term) => (
+                    <div className="flex flex-wrap justify-center gap-2 mt-4">
+                      {['Hazelnut', 'Strawberry', 'Tres Leches', 'Swiss Roll', 'Matilda Tub', 'Cheesecake'].map((term) => (
                         <button
                           key={term}
                           type="button"
                           onClick={() => setSearchQuery(term)}
-                          className={`px-3.5 py-2 min-h-[40px] ${searchTagBg} border ${searchTagBorder} rounded-full text-xs text-[#444444] hover:border-[#444444] transition-colors cursor-pointer inline-flex items-center`}
+                          className={`px-4 py-1.5 min-h-[38px] ${searchTagBg} border ${searchTagBorder} rounded-full font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.12em] text-[#444444] hover:border-[#444444]/40 transition-colors cursor-pointer inline-flex items-center shadow-2xs`}
                         >
                           {term}
                         </button>
@@ -381,27 +395,29 @@ export const Header: React.FC = () => {
                           router.push(`/order?product=${item.id}`);
                           setSearchOpen(false);
                         }}
-                        className={`w-full text-left flex items-center gap-3 p-3 min-h-[52px] rounded-lg hover:bg-[#D1C7B8] transition-colors cursor-pointer border border-transparent ${searchResultHighlight}`}
+                        className={`w-full text-left flex items-center gap-3.5 p-2.5 sm:p-3 min-h-[56px] rounded-xl bg-[#FAF8F5]/75 transition-all cursor-pointer border border-[#444444]/10 shadow-2xs ${searchResultHighlight}`}
                       >
                         <img
                           src={item.image}
                           alt={item.name}
-                          className="w-12 h-12 rounded-md object-cover border border-[#444444]/10 shrink-0"
+                          className="w-13 h-13 rounded-lg object-cover border border-[#444444]/10 shrink-0"
                         />
                         <div className="flex-1 min-w-0">
-                          <div className="font-['Cormorant_Garamond',serif] font-bold text-sm text-[#444444] truncate">
+                          <div className="font-['Cormorant_Garamond',serif] font-bold text-base uppercase tracking-[0.06em] text-[#444444] truncate">
                             {item.name}
                           </div>
-                          <div className="text-xs text-[#5C5245]">{item.category} · {item.weight}</div>
+                          <div className="font-['EB_Garamond',serif] italic text-xs sm:text-sm text-[#5C5245]">
+                            {item.category} · {item.weight}
+                          </div>
                         </div>
-                        <div className="font-bold text-sm text-[#444444] font-['Plus_Jakarta_Sans',sans-serif]">
+                        <div className="font-['Cormorant_Garamond',serif] font-bold text-base text-[#444444] shrink-0">
                           ₹{item.price}
                         </div>
                       </button>
                     ))}
                   </div>
                 ) : (
-                  <div className="text-center py-8 text-sm text-[#5C5245]">
+                  <div className="text-center py-8 font-['EB_Garamond',serif] italic text-base text-[#5C5245]">
                     No delights found matching "{searchQuery}"
                   </div>
                 )}

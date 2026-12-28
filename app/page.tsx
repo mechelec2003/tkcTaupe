@@ -172,7 +172,7 @@ export default function HomePage() {
           ======================================================== */}
       <section className="py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
         <div className="mb-8 sm:mb-12 flex items-center justify-between gap-4">
-          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold uppercase tracking-[0.18em] text-[#444444]">
+          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.16em] text-[#444444]">
             OUR MENU
           </h2>
 
@@ -230,7 +230,7 @@ export default function HomePage() {
                 />
                 <div className="absolute inset-0 bg-[#211C17]/5 group-hover:bg-transparent transition-colors pointer-events-none" />
               </div>
-              <h3 className="font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold tracking-[0.12em] uppercase text-[#444444] group-hover:text-[#6E5F51] transition-colors leading-snug">
+              <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-xl font-bold tracking-[0.08em] uppercase text-[#444444] group-hover:text-[#6E5F51] transition-colors leading-snug">
                 {cat.title}
               </h3>
               <p className="font-['EB_Garamond',serif] text-xs text-[#5C5245] line-clamp-1 mt-0.5 hidden sm:block">
