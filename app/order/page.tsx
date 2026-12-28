@@ -47,6 +47,7 @@ function getOrderCategoryForProduct(product: Product): OrderCategoryId {
   if (product.category === 'Tresleches') return 'tres-leches';
   if (product.category === 'Mousse & Pudding') return 'pudding-tubs';
   if (product.category === 'Cheesecakes') return 'cheese-cakes';
+  if (product.category === 'Swiss Rolls') return 'swiss-rolls';
   if (product.category === 'Buttercake') return 'tea-cakes';
   return 'small-serves';
 }
@@ -245,6 +246,70 @@ function OrderHeader({
   );
 }
 
+function ProductCardGallery({
+  product,
+  onOpenModal,
+}: {
+  product: Product;
+  onOpenModal: () => void;
+}) {
+  const gallery =
+    product.images && product.images.length > 0 ? product.images : [product.image];
+  const [idx, setIdx] = useState(0);
+
+  return (
+    <div className="col-span-5 relative bg-[#D1C7B8]/25 overflow-hidden">
+      <button
+        type="button"
+        onClick={onOpenModal}
+        className="w-full h-full block cursor-pointer text-left"
+        aria-label={`View details for ${product.name}`}
+      >
+        <img
+          src={gallery[idx]}
+          alt={product.name}
+          className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+          loading="lazy"
+        />
+      </button>
+
+      {gallery.length > 1 && (
+        <>
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              setIdx((prev) => (prev - 1 + gallery.length) % gallery.length);
+            }}
+            aria-label={`Previous photo of ${product.name}`}
+            className="absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-[#FAF8F5]/85 hover:bg-white text-[#444444] flex items-center justify-center shadow-xs cursor-pointer"
+          >
+            <svg className="w-3 h-3 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              setIdx((prev) => (prev + 1) % gallery.length);
+            }}
+            aria-label={`Next photo of ${product.name}`}
+            className="absolute right-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-[#FAF8F5]/85 hover:bg-white text-[#444444] flex items-center justify-center shadow-xs cursor-pointer"
+          >
+            <svg className="w-3 h-3 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <span className="pointer-events-none absolute bottom-1.5 right-1.5 px-1.5 py-0.5 rounded bg-[#211C17]/65 text-[#FAF8F5] text-[10px] font-['Plus_Jakarta_Sans',sans-serif] font-semibold">
+            {idx + 1}/{gallery.length}
+          </span>
+        </>
+      )}
+    </div>
+  );
+}
+
 function ProductQuickModal({
   product,
   onClose,
@@ -254,12 +319,19 @@ function ProductQuickModal({
   onClose: () => void;
   onAddToCart: (product: Product, qty: number, weight: string) => void;
 }) {
+  const gallery =
+    product.images && product.images.length > 0 ? product.images : [product.image];
+  const [activePhotoIdx, setActivePhotoIdx] = useState(0);
   const defaultWeight =
     product.category === 'Cakes'
       ? `${product.weight || '650g'} (Standard)`
       : product.weight || 'Single Portion';
   const [selectedWeight, setSelectedWeight] = useState(defaultWeight);
   const [qty, setQty] = useState(1);
+
+  useEffect(() => {
+    setActivePhotoIdx(0);
+  }, [product.id]);
 
   return (
     <div
@@ -272,10 +344,39 @@ function ProductQuickModal({
       >
         <div className="relative h-56 sm:h-64 bg-[#D1C7B8]/30 shrink-0">
           <img
-            src={product.image}
+            src={gallery[activePhotoIdx]}
             alt={product.name}
             className="w-full h-full object-cover"
           />
+          {gallery.length > 1 && (
+            <>
+              <button
+                type="button"
+                onClick={() =>
+                  setActivePhotoIdx((prev) => (prev - 1 + gallery.length) % gallery.length)
+                }
+                aria-label="Previous product photo"
+                className="absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-[#FAF8F5]/90 hover:bg-white text-[#444444] flex items-center justify-center shadow-sm cursor-pointer"
+              >
+                <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="m15 18-6-6 6-6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                onClick={() => setActivePhotoIdx((prev) => (prev + 1) % gallery.length)}
+                aria-label="Next product photo"
+                className="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-[#FAF8F5]/90 hover:bg-white text-[#444444] flex items-center justify-center shadow-sm cursor-pointer"
+              >
+                <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+              <span className="absolute bottom-2.5 right-3 px-2 py-0.5 rounded bg-[#211C17]/65 text-[#FAF8F5] text-[11px] font-['Plus_Jakarta_Sans',sans-serif] font-semibold">
+                {activePhotoIdx + 1} / {gallery.length}
+              </span>
+            </>
+          )}
           <button
             type="button"
             onClick={onClose}
@@ -285,6 +386,26 @@ function ProductQuickModal({
             ✕
           </button>
         </div>
+
+        {gallery.length > 1 && (
+          <div className="px-4 py-2.5 bg-[#EFEAE0] border-b border-[#D1C7B8]/70 flex items-center gap-2 overflow-x-auto scrollbar-none shrink-0">
+            {gallery.map((src, i) => (
+              <button
+                key={src}
+                type="button"
+                onClick={() => setActivePhotoIdx(i)}
+                className={`w-12 h-12 rounded-md overflow-hidden shrink-0 border-2 transition-all cursor-pointer ${
+                  activePhotoIdx === i
+                    ? 'border-[#444444] scale-105'
+                    : 'border-transparent opacity-70 hover:opacity-100'
+                }`}
+                aria-label={`View photo ${i + 1} of ${product.name}`}
+              >
+                <img src={src} alt="" className="w-full h-full object-cover" />
+              </button>
+            ))}
+          </div>
+        )}
 
         <div className="p-5 sm:p-6 overflow-y-auto space-y-4">
           <div className="flex items-start justify-between gap-3">
@@ -489,6 +610,7 @@ function OrderContent() {
     const tresLeches = PRODUCTS.filter((p) => p.category === 'Tresleches');
     const cheesecakes = PRODUCTS.filter((p) => p.category === 'Cheesecakes');
     const teaCakes = PRODUCTS.filter((p) => p.category === 'Buttercake');
+    const swissRolls = PRODUCTS.filter((p) => p.category === 'Swiss Rolls');
     const smallServes = PRODUCTS.filter((p) => p.category === 'Pastries');
 
     return [
@@ -531,15 +653,8 @@ function OrderContent() {
       {
         id: 'swiss-rolls',
         title: 'Swiss Rolls',
-        image: '/assets/menu/strawberry-cheesecake.jpg',
-        items: [],
-        seasonalNote: {
-          heading: '100% Eggfree Swiss Rolls',
-          description:
-            'Light, hand-rolled cocoa and vanilla sponge roulades layered with Belgian ganache and whipped cream. Message our Gurugram Atelier on WhatsApp for daily Swiss Roll availability and flavors.',
-          whatsappMessage:
-            'Hi The Kreme Cakery! I would like to inquire about Swiss Rolls availability today.',
-        },
+        image: '/assets/menu/vanilla-berry-swiss-roll.jpg',
+        items: swissRolls,
       },
       {
         id: 'small-serves',
@@ -1178,19 +1293,10 @@ function OrderContent() {
                             className="bg-white border border-[#D1C7B8]/90 rounded-xl overflow-hidden shadow-2xs grid grid-cols-12 min-h-[155px]"
                           >
                             {/* Left: Product Photo -> Opens In-Flow Quick Modal */}
-                            <button
-                              type="button"
-                              onClick={() => setModalProduct(product)}
-                              className="col-span-5 relative bg-[#D1C7B8]/25 overflow-hidden block cursor-pointer text-left"
-                              aria-label={`View details for ${product.name}`}
-                            >
-                              <img
-                                src={product.image}
-                                alt={product.name}
-                                className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
-                                loading="lazy"
-                              />
-                            </button>
+                            <ProductCardGallery
+                              product={product}
+                              onOpenModal={() => setModalProduct(product)}
+                            />
 
                             {/* Right: Title, Veg Dot, Description, Price & ADD */}
                             <div className="col-span-7 p-3.5 flex flex-col justify-between">

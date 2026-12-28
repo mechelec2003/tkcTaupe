@@ -31,7 +31,7 @@ const MIAM_MENU_CARDS = [
     id: 'artisanal-pastries',
     title: 'ARTISANAL CREATIONS',
     subtitle: 'Hazelnut, Blueberry & Tiramisu slices',
-    image: '/assets/menu/hazelnut-chocolate-pastry.jpg',
+    image: '/assets/menu/chocolate-blueberry-cake.jpg',
     link: '/order?category=Pastries',
   },
   {
@@ -58,8 +58,8 @@ const MIAM_MENU_CARDS = [
   {
     id: 'swiss-rolls',
     title: 'SWISS ROLLS',
-    subtitle: 'Hand-rolled eggfree cocoa & vanilla roulades',
-    image: '/assets/menu/strawberry-cheesecake.jpg',
+    subtitle: 'Vanilla Berry & Chocolate Strawberry roulades',
+    image: '/assets/menu/vanilla-berry-swiss-roll.jpg',
     link: '/order?category=swiss-rolls',
   },
   {

@@ -7,6 +7,7 @@ export interface Product {
     | 'Tresleches'
     | 'Mousse & Pudding'
     | 'Cheesecakes'
+    | 'Swiss Rolls'
     | 'Buttercake'
     | 'Cold Coffee';
   price: number;
@@ -17,6 +18,7 @@ export interface Product {
   reviewCount: number;
   description: string;
   image: string;
+  images?: string[];
   ingredients?: string[];
   suggestedPairingId?: string;
 }
@@ -28,6 +30,7 @@ export const CATEGORIES = [
   { id: 'Tresleches', label: 'Tres Leches' },
   { id: 'Mousse & Pudding', label: 'Mousse & Puddings' },
   { id: 'Cheesecakes', label: 'Cheesecakes' },
+  { id: 'Swiss Rolls', label: 'Swiss Rolls' },
   { id: 'Buttercake', label: 'Buttercakes' },
   { id: 'Cold Coffee', label: 'Cold Coffee & Frappes' },
 ];
@@ -411,6 +414,53 @@ export const PRODUCTS: Product[] = [
     image: '/assets/menu/strawberry-cheesecake.jpg',
     ingredients: ['Artisanal Cream Cheese', 'Fresh Strawberries', 'Butter Biscuit Base', 'Madagascar Vanilla'],
     suggestedPairingId: 'coffee-vanilla',
+  },
+
+  // ========================================================
+  // SWISS ROLLS (2 items)
+  // ========================================================
+  {
+    id: 'swiss-vanilla-berry',
+    name: 'Vanilla Berry Swiss Roll',
+    category: 'Swiss Rolls',
+    price: 895,
+    weight: '500g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 138,
+    description:
+      'Airy 100% eggfree vanilla sponge rolled around whipped chantilly cream and house-simmered dark berry compote, finished with fluted ivory buttercream ridges, fresh strawberries, rosemary sprigs, and edible gold leaf.',
+    image: '/assets/menu/vanilla-berry-swiss-roll.jpg',
+    images: [
+      '/assets/menu/vanilla-berry-swiss-roll.jpg',
+      '/assets/menu/vanilla-berry-swiss-roll-2.jpg',
+      '/assets/menu/vanilla-berry-swiss-roll-3.jpg',
+      '/assets/menu/vanilla-berry-swiss-roll-4.jpg',
+      '/assets/menu/vanilla-berry-swiss-roll-5.jpg',
+    ],
+    ingredients: ['Eggfree Vanilla Sponge', 'Whipped Chantilly Cream', 'Wild Berry Compote', 'Fresh Strawberries'],
+    suggestedPairingId: 'coffee-vanilla',
+  },
+  {
+    id: 'swiss-chocolate-strawberry',
+    name: 'Chocolate Strawberry Swiss Roll',
+    category: 'Swiss Rolls',
+    price: 945,
+    weight: '500g',
+    isVegetarian: true,
+    rating: 4.9,
+    reviewCount: 152,
+    description:
+      'Rich eggfree dark cocoa roulade filled with silky Belgian chocolate mousse and vibrant strawberry compote, piped in fluted chocolate ganache stripes and crowned with cream swirls, fresh strawberries, and edible gold leaf.',
+    image: '/assets/menu/chocolate-strawberry-swiss-roll.jpg',
+    images: [
+      '/assets/menu/chocolate-strawberry-swiss-roll.jpg',
+      '/assets/menu/chocolate-strawberry-swiss-roll-2.jpg',
+      '/assets/menu/chocolate-strawberry-swiss-roll-3.jpg',
+      '/assets/menu/chocolate-strawberry-swiss-roll-4.jpg',
+    ],
+    ingredients: ['Belgian Chocolate Ganache', 'Strawberry Compote', 'Eggfree Cocoa Sponge', 'Fresh Strawberries'],
+    suggestedPairingId: 'coffee-mocha',
   },
 
   // ========================================================
