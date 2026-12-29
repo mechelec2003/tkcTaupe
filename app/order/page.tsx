@@ -168,7 +168,7 @@ function OrderHeader({
               <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
             </svg>
             {totalCount > 0 && (
-              <span className="absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-[#444444] text-[#FAF8F5] text-[10px] font-bold flex items-center justify-center">
+              <span className="absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-[#FAF8F5] text-[#444444] text-[10px] font-bold flex items-center justify-center shadow-xs">
                 {totalCount}
               </span>
             )}
@@ -183,12 +183,12 @@ function OrderHeader({
           onClick={() => setNavDrawerOpen(false)}
         >
           <div
-            className="w-72 bg-[#FAF8F5] text-[#444444] h-full p-6 flex flex-col justify-between shadow-2xl"
+            className="w-72 bg-[#D1C7B8] text-[#444444] h-full p-6 flex flex-col justify-between shadow-2xl border-r border-[#444444]/15"
             onClick={(e) => e.stopPropagation()}
           >
             <div>
-              <div className="flex items-center justify-between pb-4 border-b border-[#D1C7B8]">
-                <span className="font-['Cormorant_Garamond',serif] text-base font-bold tracking-[0.14em] uppercase whitespace-nowrap text-[#6E5F51]">
+              <div className="flex items-center justify-between pb-4 border-b border-[#444444]/15">
+                <span className="font-['Cormorant_Garamond',serif] text-base font-bold tracking-[0.14em] uppercase whitespace-nowrap text-[#444444]">
                   THE KREME CAKERY
                 </span>
                 <button
@@ -208,7 +208,7 @@ function OrderHeader({
                     setStep('welcome');
                     setNavDrawerOpen(false);
                   }}
-                  className="w-full text-left py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30 cursor-pointer"
+                  className="w-full text-left py-2.5 px-2 rounded hover:bg-[#FAF8F5]/60 cursor-pointer transition-colors"
                 >
                   Switch Delivery / Pick Up
                 </button>
@@ -218,7 +218,7 @@ function OrderHeader({
                     setStep('location');
                     setNavDrawerOpen(false);
                   }}
-                  className="w-full text-left py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30 cursor-pointer"
+                  className="w-full text-left py-2.5 px-2 rounded hover:bg-[#FAF8F5]/60 cursor-pointer transition-colors"
                 >
                   Change City / Area
                 </button>
@@ -228,27 +228,27 @@ function OrderHeader({
                     setStep('categories');
                     setNavDrawerOpen(false);
                   }}
-                  className="w-full text-left py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30 cursor-pointer"
+                  className="w-full text-left py-2.5 px-2 rounded hover:bg-[#FAF8F5]/60 cursor-pointer transition-colors"
                 >
                   All Categories
                 </button>
-                <div className="my-2 border-t border-[#D1C7B8]/70" />
-                <Link href="/" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
+                <div className="my-2 border-t border-[#444444]/15" />
+                <Link href="/" className="block py-2.5 px-2 rounded hover:bg-[#FAF8F5]/60 transition-colors">
                   Home
                 </Link>
-                <Link href="/custom-cakes" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
+                <Link href="/custom-cakes" className="block py-2.5 px-2 rounded hover:bg-[#FAF8F5]/60 transition-colors">
                   Custom Cakes
                 </Link>
-                <Link href="/about" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
+                <Link href="/about" className="block py-2.5 px-2 rounded hover:bg-[#FAF8F5]/60 transition-colors">
                   About Us
                 </Link>
-                <Link href="/contact" className="block py-2.5 px-2 rounded hover:bg-[#D1C7B8]/30">
+                <Link href="/contact" className="block py-2.5 px-2 rounded hover:bg-[#FAF8F5]/60 transition-colors">
                   Contact Us
                 </Link>
               </div>
             </div>
 
-            <div className="text-xs font-['EB_Garamond',serif] text-[#5C5245] border-t border-[#D1C7B8] pt-3">
+            <div className="text-xs font-['EB_Garamond',serif] text-[#5C5245] border-t border-[#444444]/15 pt-3">
               DLF Super Mart - 1, Phase 4, Gurugram
               <br />
               Open 1:00 PM – 11:00 PM
@@ -353,10 +353,10 @@ function ProductQuickModal({
       onClick={onClose}
     >
       <div
-        className="bg-[#FAF8F5] text-[#444444] w-full max-w-lg rounded-t-3xl sm:rounded-2xl overflow-hidden shadow-2xl border border-[#D1C7B8] max-h-[90vh] flex flex-col"
+        className="bg-[#D1C7B8] text-[#444444] w-full max-w-lg rounded-t-3xl sm:rounded-2xl overflow-hidden shadow-2xl border border-[#444444]/20 max-h-[90vh] flex flex-col lining-nums [font-feature-settings:'lnum'_1]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="relative h-56 sm:h-64 bg-[#D1C7B8]/30 shrink-0">
+        <div className="relative h-56 sm:h-64 bg-[#C1BFB3]/35 shrink-0">
           <img
             src={gallery[activePhotoIdx]}
             alt={product.name}
@@ -402,7 +402,7 @@ function ProductQuickModal({
         </div>
 
         {gallery.length > 1 && (
-          <div className="px-4 py-2.5 bg-[#EFEAE0] border-b border-[#D1C7B8]/70 flex items-center gap-2 overflow-x-auto scrollbar-none shrink-0">
+          <div className="px-4 py-2.5 bg-[#C8B9AA]/45 border-b border-[#444444]/15 flex items-center gap-2 overflow-x-auto scrollbar-none shrink-0">
             {gallery.map((src, i) => (
               <button
                 key={src}
@@ -424,7 +424,7 @@ function ProductQuickModal({
         <div className="p-5 sm:p-6 overflow-y-auto space-y-4">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <span className="font-['Cormorant_Garamond',serif] text-[11px] uppercase tracking-[0.18em] font-bold text-[#6E5F51]">
+              <span className="font-['Cormorant_Garamond',serif] text-[11px] uppercase tracking-[0.18em] font-bold text-[#5C5245]">
                 {product.category}
               </span>
               <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-2xl font-bold uppercase tracking-[0.08em] text-[#444444] mt-0.5 leading-snug">
@@ -442,7 +442,7 @@ function ProductQuickModal({
           </div>
 
           <div className="flex items-baseline gap-2">
-            <span className="font-['Plus_Jakarta_Sans',sans-serif] text-xl font-bold text-[#444444]">
+            <span className="font-['Cormorant_Garamond',serif] text-2xl font-bold text-[#444444]">
               ₹{product.price.toLocaleString('en-IN')}
             </span>
             <span className="font-['EB_Garamond',serif] text-xs italic text-[#5C5245]">
@@ -467,8 +467,8 @@ function ProductQuickModal({
                     onClick={() => setSelectedWeight(w)}
                     className={`px-3.5 py-2 text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold rounded-xs border cursor-pointer transition-colors ${
                       selectedWeight === w
-                        ? 'bg-[#C8B9AA] text-[#444444] border-[#444444]/30'
-                        : 'bg-white text-[#525252] border-[#D1C7B8] hover:border-[#C8B9AA]'
+                        ? 'bg-[#C8B9AA] text-[#444444] border-[#444444]/35'
+                        : 'bg-[#FAF8F5] text-[#444444] border-[#444444]/15 hover:bg-white'
                     }`}
                   >
                     {w}
@@ -487,7 +487,7 @@ function ProductQuickModal({
                 {product.ingredients.map((ing) => (
                   <span
                     key={ing}
-                    className="bg-[#EFEAE0] border border-[#D1C7B8] text-[#525252] px-2.5 py-0.5 rounded-xs text-[11px] font-['Cormorant_Garamond',serif] font-semibold uppercase tracking-wider"
+                    className="bg-[#FAF8F5] border border-[#444444]/15 text-[#525252] px-2.5 py-0.5 rounded-xs text-[11px] font-['Cormorant_Garamond',serif] font-semibold uppercase tracking-wider"
                   >
                     {ing}
                   </span>
@@ -497,8 +497,8 @@ function ProductQuickModal({
           )}
         </div>
 
-        <div className="p-4 sm:px-6 border-t border-[#D1C7B8] bg-white flex items-center gap-3 shrink-0">
-          <div className="inline-flex items-center border border-[#C8B9AA] bg-[#FAF8F5] rounded-xs h-11">
+        <div className="p-4 sm:px-6 border-t border-[#444444]/15 bg-[#C8B9AA]/45 flex items-center gap-3 shrink-0">
+          <div className="inline-flex items-center border border-[#444444]/20 bg-[#FAF8F5] rounded-xs h-11">
             <button
               type="button"
               onClick={() => setQty((q) => Math.max(1, q - 1))}
@@ -507,7 +507,7 @@ function ProductQuickModal({
             >
               −
             </button>
-            <span className="px-2.5 text-sm font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#444444]">
+            <span className="px-2.5 text-sm font-['Cormorant_Garamond',serif] font-bold text-[#444444]">
               {qty}
             </span>
             <button
@@ -523,7 +523,7 @@ function ProductQuickModal({
           <button
             type="button"
             onClick={() => onAddToCart(product, qty, selectedWeight)}
-            className="flex-1 h-11 bg-[#C8B9AA] hover:bg-[#C1BFB3] text-[#444444] border border-[#444444]/20 rounded-xs font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold tracking-[0.16em] uppercase cursor-pointer transition-colors"
+            className="flex-1 h-11 bg-[#FAF8F5] hover:bg-white text-[#444444] border border-[#444444]/25 rounded-xs font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold tracking-[0.16em] uppercase cursor-pointer transition-colors shadow-2xs"
           >
             ADD TO BAG · ₹{(product.price * qty).toLocaleString('en-IN')}
           </button>
@@ -779,7 +779,7 @@ function OrderContent() {
         <div className="max-w-md w-full mx-auto flex items-center justify-between">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.18em] uppercase text-[#444444]/80 hover:text-[#444444] min-h-[40px]"
+            className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.18em] uppercase text-[#FAF8F5] hover:opacity-80 transition-opacity [text-shadow:0_1px_2px_rgba(33,28,23,0.35)] min-h-[40px]"
           >
             <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="m15 18-6-6 6-6" />
@@ -790,16 +790,16 @@ function OrderContent() {
           <button
             type="button"
             onClick={() => setIsCartOpen(true)}
-            className="relative w-10 h-10 flex items-center justify-center rounded-full border border-[#444444]/25 text-[#444444] hover:bg-[#FAF8F5]/40 transition-colors cursor-pointer"
+            className="relative w-10 h-10 flex items-center justify-center rounded-full border border-[#FAF8F5]/55 text-[#FAF8F5] hover:bg-[#FAF8F5]/15 transition-colors cursor-pointer [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]"
             aria-label="Open Atelier Bag"
           >
-            <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+            <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
               <path d="M3 6h18" />
               <path d="M16 10a4 4 0 0 1-8 0" />
             </svg>
             {totalCount > 0 && (
-              <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-[#444444] text-[#FAF8F5] text-[10px] font-bold flex items-center justify-center">
+              <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-[#FAF8F5] text-[#444444] text-[10px] font-bold flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif] [text-shadow:none]">
                 {totalCount}
               </span>
             )}
@@ -812,13 +812,13 @@ function OrderContent() {
             <div className="font-['Cormorant_Garamond',serif] text-[17px] min-[360px]:text-[19px] min-[400px]:text-[21px] sm:text-3xl font-normal tracking-[0.12em] sm:tracking-[0.20em] uppercase whitespace-nowrap text-[#FAF8F5]">
               THE KREME CAKERY
             </div>
-            <div className="mt-1.5 font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] tracking-[0.22em] sm:tracking-[0.26em] uppercase text-[#FAF8F5]/90">
-              CAKES &amp; DESSERTS · GURUGRAM
+            <div className="mt-1.5 font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] tracking-[0.22em] sm:tracking-[0.26em] uppercase text-[#FAF8F5]/95">
+              CAKERY &amp; PATISSERIE · GURUGRAM
             </div>
           </div>
 
           {targetProduct && (
-            <div className="mb-4 px-4 py-1.5 rounded-full bg-[#FAF8F5]/30 border border-[#FAF8F5]/50 font-['EB_Garamond',serif] text-xs sm:text-sm text-[#444444]">
+            <div className="mb-4 px-4 py-1.5 rounded-full bg-[#FAF8F5] border border-[#444444]/15 font-['EB_Garamond',serif] text-xs sm:text-sm text-[#444444]">
               Selected: <span className="font-semibold">{targetProduct.name}</span>
             </div>
           )}
@@ -833,7 +833,7 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => handleSelectFulfillment('delivery')}
-              className="w-full py-3.5 px-6 rounded-2xl border-2 border-[#444444]/75 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase hover:bg-[#FAF8F5] hover:border-[#FAF8F5] transition-all cursor-pointer min-h-[52px]"
+              className="w-full py-3.5 px-6 rounded-2xl bg-[#FAF8F5] hover:bg-white border border-[#444444]/25 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase transition-all cursor-pointer min-h-[52px] shadow-xs"
             >
               DELIVERY
             </button>
@@ -841,7 +841,7 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => handleSelectFulfillment('pickup')}
-              className="w-full py-3.5 px-6 rounded-2xl border-2 border-[#444444]/75 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase hover:bg-[#FAF8F5] hover:border-[#FAF8F5] transition-all cursor-pointer min-h-[52px]"
+              className="w-full py-3.5 px-6 rounded-2xl bg-[#FAF8F5] hover:bg-white border border-[#444444]/25 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase transition-all cursor-pointer min-h-[52px] shadow-xs"
             >
               PICK UP
             </button>
@@ -853,7 +853,7 @@ function OrderContent() {
               href="https://www.instagram.com/thekremecakery/"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 flex items-center justify-center text-[#444444]/85 hover:text-[#FAF8F5] transition-colors"
+              className="w-10 h-10 flex items-center justify-center text-[#FAF8F5] hover:text-[#444444] transition-colors"
               aria-label="Instagram"
             >
               <svg className="w-6 h-6 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -867,7 +867,7 @@ function OrderContent() {
               href="https://maps.google.com/?q=DLF+Super+Mart+1+DLF+Phase+4+Gurugram"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 flex items-center justify-center text-[#444444]/85 hover:text-[#FAF8F5] transition-colors"
+              className="w-10 h-10 flex items-center justify-center text-[#FAF8F5] hover:text-[#444444] transition-colors"
               aria-label="Gurugram Atelier Location"
             >
               <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24">
@@ -877,7 +877,7 @@ function OrderContent() {
           </div>
         </div>
 
-        <div className="text-center font-['Plus_Jakarta_Sans',sans-serif] text-[11px] tracking-wide text-[#444444]/75">
+        <div className="text-center font-['EB_Garamond',serif] text-xs sm:text-sm tracking-wide text-[#444444]/85">
           100% Pure Vegetarian · Fresh Daily 1:00 PM – 11:00 PM
         </div>
       </div>
@@ -889,14 +889,14 @@ function OrderContent() {
   // ============================================================================
   if (step === 'location') {
     return (
-      <div className="min-h-screen bg-[#FAF8F5] text-[#444444] relative">
+      <div className="min-h-screen bg-[#D1C7B8] text-[#444444] relative">
         <div className="max-w-lg mx-auto px-4 pt-5 pb-16">
           {/* Top Bar */}
           <div className="flex items-center justify-between mb-6">
             <button
               type="button"
               onClick={() => setStep('welcome')}
-              className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-[#5C5245] hover:text-[#444444] cursor-pointer min-h-[40px]"
+              className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-[#444444] hover:opacity-75 cursor-pointer min-h-[40px]"
             >
               <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="m15 18-6-6 6-6" />
@@ -904,7 +904,7 @@ function OrderContent() {
               <span>Back</span>
             </button>
 
-            <div className="inline-flex items-center rounded-full border border-[#D1C7B8] bg-[#FAF8F5] p-0.5 text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.14em]">
+            <div className="inline-flex items-center rounded-full border border-[#444444]/20 bg-[#FAF8F5] p-0.5 text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.14em] shadow-2xs">
               <button
                 type="button"
                 onClick={() => setFulfillmentMode('delivery')}
@@ -928,12 +928,12 @@ function OrderContent() {
 
           {/* Centered Framed Wordmark */}
           <div className="flex justify-center mb-7">
-            <div className="border border-[#C8B9AA] px-5 sm:px-7 py-3.5 text-center max-w-full">
-              <div className="font-['Cormorant_Garamond',serif] text-[15px] min-[360px]:text-[17px] sm:text-xl font-bold tracking-[0.14em] sm:tracking-[0.2em] uppercase whitespace-nowrap text-[#6E5F51]">
+            <div className="border border-[#444444]/25 bg-[#C8B9AA]/45 px-5 sm:px-7 py-3.5 text-center max-w-full shadow-2xs">
+              <div className="font-['Cormorant_Garamond',serif] text-[15px] min-[360px]:text-[17px] sm:text-xl font-bold tracking-[0.14em] sm:tracking-[0.2em] uppercase whitespace-nowrap text-[#444444]">
                 THE KREME CAKERY
               </div>
-              <div className="font-['Cormorant_Garamond',serif] text-[9px] tracking-[0.24em] uppercase text-[#6E5F51]/85 mt-0.5">
-                CAKES &amp; DESSERTS
+              <div className="font-['Cormorant_Garamond',serif] text-[9px] tracking-[0.24em] uppercase text-[#5C5245] mt-0.5 font-semibold">
+                CAKERY &amp; PATISSERIE · GURUGRAM
               </div>
             </div>
           </div>
@@ -943,7 +943,7 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => setCityModalOpen(true)}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#D1C7B8] bg-white hover:border-[#C8B9AA] text-sm font-['EB_Garamond',serif] text-[#444444] shadow-2xs cursor-pointer transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#444444]/20 bg-[#FAF8F5] hover:bg-white text-sm font-['EB_Garamond',serif] text-[#444444] shadow-2xs cursor-pointer transition-colors"
             >
               <svg className="w-4 h-4 stroke-[#5C5245] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
@@ -954,13 +954,13 @@ function OrderContent() {
           </div>
 
           {/* Building / Street / Area Search Input */}
-          <div className="flex items-stretch rounded-lg border border-[#D1C7B8] bg-white shadow-2xs overflow-hidden mb-5">
+          <div className="flex items-stretch rounded-lg border border-[#444444]/20 bg-white shadow-2xs overflow-hidden mb-5">
             <input
               type="text"
               value={areaQuery}
               onChange={(e) => setAreaQuery(e.target.value)}
               placeholder="Search for a building, street name, or area"
-              className="flex-1 px-4 py-3 text-sm sm:text-base font-['EB_Garamond',serif] text-[#444444] placeholder-[#5C5245]/70 bg-transparent focus:outline-none"
+              className="flex-1 px-4 py-3 text-sm sm:text-base font-['EB_Garamond',serif] text-[#444444] placeholder-[#5C5245]/75 bg-transparent focus:outline-none"
             />
             <button
               type="button"
@@ -969,11 +969,11 @@ function OrderContent() {
                   setAreaQuery(selectedCity === 'Gurugram' ? 'Gurugram' : 'Delhi');
                 }
               }}
-              className="px-3.5 border-l border-[#D1C7B8]/60 flex items-center justify-center hover:bg-[#FAF8F5] cursor-pointer transition-colors"
+              className="px-3.5 border-l border-[#444444]/15 flex items-center justify-center hover:bg-[#FAF8F5] cursor-pointer transition-colors"
               aria-label={`Use ${selectedCity} location`}
             >
               <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#6E5F51" />
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#444444" />
                 <circle cx="12" cy="9" r="2.7" fill="#FAF8F5" />
               </svg>
             </button>
@@ -981,7 +981,7 @@ function OrderContent() {
 
           {/* Quick Gurugram Area Suggestions if searching */}
           {areaQuery.trim().length > 0 && filteredAreaSuggestions.length > 0 && (
-            <div className="mb-5 bg-white border border-[#D1C7B8] rounded-xl divide-y divide-[#D1C7B8]/40 shadow-xs">
+            <div className="mb-5 bg-white border border-[#444444]/15 rounded-xl divide-y divide-[#444444]/10 shadow-xs">
               {filteredAreaSuggestions.map((area) => (
                 <button
                   key={area}
@@ -993,7 +993,7 @@ function OrderContent() {
                   className="w-full text-left px-4 py-2.5 text-sm font-['EB_Garamond',serif] text-[#444444] hover:bg-[#FAF8F5] flex items-center justify-between cursor-pointer"
                 >
                   <span>{area}</span>
-                  <span className="text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#6E5F51]">
+                  <span className="text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#5C5245]">
                     Select →
                   </span>
                 </button>
@@ -1026,13 +1026,13 @@ function OrderContent() {
                       : 'Delhi'
                   );
                 }}
-                className="w-full text-left bg-white border border-[#D1C7B8] hover:border-[#C8B9AA] rounded-xl p-4 sm:p-5 shadow-xs hover:shadow-md transition-all cursor-pointer group"
+                className="w-full text-left bg-[#FAF8F5] hover:bg-white border border-[#444444]/15 hover:border-[#444444]/35 rounded-xl p-4 sm:p-5 shadow-xs hover:shadow-md transition-all cursor-pointer group"
               >
                 <div className="min-w-0">
-                  <h2 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold uppercase tracking-[0.04em] text-[#444444] group-hover:text-[#6E5F51] transition-colors">
+                  <h2 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold uppercase tracking-[0.04em] text-[#444444] group-hover:text-[#5C5245] transition-colors">
                     {outlet.name}
                   </h2>
-                  <div className="mt-2 inline-flex items-center gap-2 text-[11px] font-['Plus_Jakarta_Sans',sans-serif] text-[#6E5F51] font-semibold">
+                  <div className="mt-2 inline-flex items-center gap-2 text-xs font-['EB_Garamond',serif] text-[#5C5245] font-medium">
                     <span className="w-2 h-2 rounded-full bg-[#005243]" />
                     <span>Open · 1:00 PM – 11:00 PM</span>
                   </div>
@@ -1049,7 +1049,7 @@ function OrderContent() {
             onClick={() => setCityModalOpen(false)}
           >
             <div
-              className="bg-white rounded-t-3xl sm:rounded-2xl w-full max-w-lg p-6 pb-8 shadow-2xl"
+              className="bg-[#D1C7B8] rounded-t-3xl sm:rounded-2xl w-full max-w-lg p-6 pb-8 shadow-2xl border border-[#444444]/20"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-center justify-center gap-2 mb-5">
@@ -1062,7 +1062,7 @@ function OrderContent() {
                 </h2>
               </div>
 
-              <div className="grid grid-cols-2 divide-x divide-[#D1C7B8] border border-[#D1C7B8] rounded-xl overflow-hidden">
+              <div className="grid grid-cols-2 divide-x divide-[#444444]/15 border border-[#444444]/20 rounded-xl overflow-hidden shadow-xs">
                 <button
                   type="button"
                   onClick={() => {
@@ -1070,7 +1070,7 @@ function OrderContent() {
                     setCityModalOpen(false);
                   }}
                   className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
-                    selectedCity === 'Gurugram' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
+                    selectedCity === 'Gurugram' ? 'bg-white' : 'bg-[#FAF8F5] hover:bg-white'
                   }`}
                 >
                   <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
@@ -1093,7 +1093,7 @@ function OrderContent() {
                     setCityModalOpen(false);
                   }}
                   className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
-                    selectedCity === 'Delhi NCR' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
+                    selectedCity === 'Delhi NCR' ? 'bg-white' : 'bg-[#FAF8F5] hover:bg-white'
                   }`}
                 >
                   <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
@@ -1121,7 +1121,7 @@ function OrderContent() {
   // ============================================================================
   if (step === 'categories') {
     return (
-      <div className="min-h-screen bg-[#FAF8F5] text-[#444444] pb-24">
+      <div className="min-h-screen bg-[#D1C7B8] text-[#444444] pb-24">
         <OrderHeader
           fulfillmentMode={fulfillmentMode}
           selectedOutletArea={selectedOutletArea}
@@ -1134,7 +1134,7 @@ function OrderContent() {
 
         <div className="max-w-lg mx-auto px-4 pt-7 pb-8">
           <div className="text-center mb-7">
-            <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl font-semibold text-[#6E5F51] tracking-[0.03em]">
+            <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.14em] text-[#444444]">
               {fulfillmentMode === 'delivery' ? 'Delivery Menu' : 'Pick Up Menu'}
             </h1>
             <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#5C5245] mt-1">
@@ -1148,7 +1148,7 @@ function OrderContent() {
                 key={cat.id}
                 type="button"
                 onClick={() => handleSelectCategory(cat.id)}
-                className="relative w-full h-32 sm:h-36 rounded-2xl overflow-hidden shadow-md group cursor-pointer text-center focus:outline-none focus:ring-2 focus:ring-[#C8B9AA]"
+                className="relative w-full h-32 sm:h-36 rounded-2xl overflow-hidden shadow-md border border-[#444444]/15 group cursor-pointer text-center focus:outline-none focus:ring-2 focus:ring-[#FAF8F5]"
               >
                 <img
                   src={cat.image}
@@ -1157,7 +1157,7 @@ function OrderContent() {
                 />
                 <div className="absolute inset-0 bg-[#211C17]/48 group-hover:bg-[#211C17]/38 transition-colors" />
                 <div className="absolute inset-0 flex flex-col items-center justify-center px-4">
-                  <span className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[30px] font-bold text-[#FAF8F5] tracking-[0.04em] drop-shadow-sm">
+                  <span className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[30px] font-bold text-[#FAF8F5] tracking-[0.06em] uppercase drop-shadow-sm">
                     {cat.title}
                   </span>
                 </div>
@@ -1172,7 +1172,7 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => setIsCartOpen(true)}
-              className="pointer-events-auto max-w-lg mx-auto w-full bg-[#444444] hover:bg-[#525252] text-[#FAF8F5] rounded-xl px-5 py-3.5 shadow-xl flex items-center justify-between cursor-pointer transition-colors"
+              className="pointer-events-auto max-w-lg mx-auto w-full bg-[#FAF8F5] hover:bg-white text-[#444444] border border-[#444444]/25 rounded-xl px-5 py-3.5 shadow-2xl flex items-center justify-between cursor-pointer transition-colors"
             >
               <span className="font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.14em] uppercase">
                 {totalCount} {totalCount === 1 ? 'Item' : 'Items'} · ₹{subtotal.toLocaleString('en-IN')}
@@ -1191,7 +1191,7 @@ function OrderContent() {
   // STEP 4: ACCORDION CATEGORY DROPDOWNS & HORIZONTAL SPLIT ITEM CARDS
   // ============================================================================
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#444444] pb-28">
+    <div className="min-h-screen bg-[#D1C7B8] text-[#444444] pb-28 lining-nums [font-feature-settings:'lnum'_1]">
       <OrderHeader
         fulfillmentMode={fulfillmentMode}
         selectedOutletArea={selectedOutletArea}
@@ -1204,15 +1204,15 @@ function OrderContent() {
 
       <div className="max-w-lg mx-auto px-4 pt-4">
         {/* Top Utility Bar: Search + Menu Pill */}
-        <div className="flex items-center justify-between gap-2 pb-3 border-b border-[#D1C7B8]/70">
+        <div className="flex items-center justify-between gap-2 pb-3 border-b border-[#444444]/15">
           <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => setSearchOpen((prev) => !prev)}
-              className={`w-10 h-10 rounded-full border flex items-center justify-center cursor-pointer transition-colors ${
+              className={`w-10 h-10 rounded-full border flex items-center justify-center cursor-pointer transition-colors shadow-2xs ${
                 searchOpen || menuSearchQuery
-                  ? 'bg-[#C8B9AA] border-[#C8B9AA] text-[#444444]'
-                  : 'bg-[#EFEAE0] border-[#D1C7B8] text-[#444444] hover:bg-[#D1C7B8]/50'
+                  ? 'bg-[#C8B9AA] border-[#444444]/30 text-[#444444]'
+                  : 'bg-[#FAF8F5] border-[#444444]/20 text-[#444444] hover:bg-white'
               }`}
               aria-label="Search menu items"
             >
@@ -1226,7 +1226,7 @@ function OrderContent() {
           <button
             type="button"
             onClick={() => setStep('categories')}
-            className="bg-[#444444] hover:bg-[#525252] text-[#FAF8F5] px-5 py-2 rounded-full font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.08em] cursor-pointer transition-colors min-h-[38px]"
+            className="bg-[#FAF8F5] hover:bg-white text-[#444444] border border-[#444444]/25 px-5 py-2 rounded-full font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.14em] cursor-pointer transition-colors min-h-[38px] shadow-2xs"
           >
             Menu
           </button>
@@ -1235,20 +1235,20 @@ function OrderContent() {
         {/* Inline Expandable Search Input */}
         {searchOpen && (
           <div className="pt-3 pb-1">
-            <div className="flex items-center rounded-lg border border-[#D1C7B8] bg-white px-3 py-2">
+            <div className="flex items-center rounded-lg border border-[#444444]/20 bg-white px-3 py-2 shadow-2xs">
               <input
                 type="text"
                 value={menuSearchQuery}
                 onChange={(e) => setMenuSearchQuery(e.target.value)}
                 placeholder="Search cakes, chocolate, tiramisu, tea cakes..."
-                className="flex-1 text-sm font-['EB_Garamond',serif] text-[#444444] placeholder-[#5C5245]/70 bg-transparent focus:outline-none"
+                className="flex-1 text-sm font-['EB_Garamond',serif] text-[#444444] placeholder-[#5C5245]/75 bg-transparent focus:outline-none"
                 autoFocus
               />
               {menuSearchQuery && (
                 <button
                   type="button"
                   onClick={() => setMenuSearchQuery('')}
-                  className="text-xs text-[#5C5245] hover:text-[#444444] px-1 cursor-pointer"
+                  className="text-xs font-['Cormorant_Garamond',serif] font-bold uppercase tracking-wider text-[#5C5245] hover:text-[#444444] px-1 cursor-pointer"
                 >
                   Clear
                 </button>
@@ -1258,7 +1258,7 @@ function OrderContent() {
         )}
 
         {/* Category Dropdown Accordions */}
-        <div className="divide-y divide-[#D1C7B8]">
+        <div className="divide-y divide-[#444444]/15">
           {orderCategories.map((cat) => {
             const visibleItems = filterProducts(cat.items);
             const hasActiveSearch = menuSearchQuery.trim().length > 0;
@@ -1273,7 +1273,7 @@ function OrderContent() {
                   aria-expanded={isOpen}
                 >
                   <div className="flex items-baseline gap-2">
-                    <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[26px] font-semibold text-[#6E5F51] group-hover:text-[#444444] transition-colors">
+                    <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[26px] font-bold uppercase tracking-[0.06em] text-[#444444] group-hover:text-[#5C5245] transition-colors">
                       {cat.title}
                     </h2>
                     <span className="font-['EB_Garamond',serif] text-sm text-[#5C5245]">
@@ -1284,7 +1284,7 @@ function OrderContent() {
                   </div>
 
                   <svg
-                    className={`w-5 h-5 stroke-[#6E5F51] fill-none transition-transform duration-300 ${
+                    className={`w-5 h-5 stroke-[#444444] fill-none transition-transform duration-300 ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                     viewBox="0 0 24 24"
@@ -1299,7 +1299,7 @@ function OrderContent() {
                 {isOpen && (
                   <div className="pb-5 space-y-4">
                     {cat.seasonalNote ? (
-                      <div className="bg-white border border-[#D1C7B8] rounded-xl p-5 shadow-2xs space-y-3">
+                      <div className="bg-[#FAF8F5] border border-[#444444]/15 rounded-xl p-5 shadow-xs space-y-3">
                         <div className="flex items-center justify-between gap-2">
                           <span className="font-['Cormorant_Garamond',serif] text-base font-bold uppercase tracking-[0.12em] text-[#444444]">
                             {cat.seasonalNote.heading}
@@ -1315,7 +1315,7 @@ function OrderContent() {
                           href={`https://wa.me/918510015799?text=${encodeURIComponent(cat.seasonalNote.whatsappMessage)}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="btn-miam-rose min-h-[40px] inline-flex items-center text-xs"
+                          className="btn-miam-rose !bg-white hover:!bg-[#C8B9AA]/30 !text-[#444444] !border-[#444444]/25 min-h-[40px] inline-flex items-center text-xs shadow-2xs"
                         >
                           INQUIRE ON WHATSAPP
                         </a>
@@ -1330,7 +1330,7 @@ function OrderContent() {
                         return (
                           <div
                             key={`${cat.id}-${product.id}`}
-                            className="bg-white border border-[#D1C7B8]/90 rounded-xl overflow-hidden shadow-2xs grid grid-cols-12 min-h-[155px]"
+                            className="bg-[#FAF8F5] hover:bg-white border border-[#444444]/15 rounded-xl overflow-hidden shadow-xs transition-colors grid grid-cols-12 min-h-[155px]"
                           >
                             {/* Left: Product Photo -> Opens In-Flow Quick Modal */}
                             <ProductCardGallery
@@ -1347,7 +1347,7 @@ function OrderContent() {
                                     onClick={() => setModalProduct(product)}
                                     className="group/item text-left cursor-pointer"
                                   >
-                                    <h3 className="font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.06em] text-[#444444] group-hover/item:text-[#6E5F51] leading-snug">
+                                    <h3 className="font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.06em] text-[#444444] group-hover/item:text-[#5C5245] leading-snug">
                                       {product.name}
                                     </h3>
                                   </button>
@@ -1368,18 +1368,18 @@ function OrderContent() {
 
                               <div className="pt-3 flex items-center justify-between gap-2">
                                 <div>
-                                  <span className="font-['Plus_Jakarta_Sans',sans-serif] text-sm sm:text-base font-bold text-[#444444]">
+                                  <span className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#444444]">
                                     ₹{product.price.toLocaleString('en-IN')}
                                   </span>
                                   {product.weight && (
-                                    <span className="block font-['Plus_Jakarta_Sans',sans-serif] text-[10px] text-[#5C5245]">
+                                    <span className="block font-['EB_Garamond',serif] text-xs italic text-[#5C5245]">
                                       {product.weight}
                                     </span>
                                   )}
                                 </div>
 
                                 {cartLine ? (
-                                  <div className="inline-flex items-center border border-[#C8B9AA] bg-[#FAF8F5] rounded-xs">
+                                  <div className="inline-flex items-center border border-[#444444]/20 bg-white rounded-xs">
                                     <button
                                       type="button"
                                       onClick={() => updateQuantity(cartLine.id, -1)}
@@ -1388,7 +1388,7 @@ function OrderContent() {
                                     >
                                       −
                                     </button>
-                                    <span className="px-2 text-xs font-['Plus_Jakarta_Sans',sans-serif] font-bold text-[#444444]">
+                                    <span className="px-2 text-xs font-['Cormorant_Garamond',serif] font-bold text-[#444444]">
                                       {cartLine.quantity}
                                     </span>
                                     <button
@@ -1404,7 +1404,7 @@ function OrderContent() {
                                   <button
                                     type="button"
                                     onClick={() => addToCart(product)}
-                                    className="px-3.5 py-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-[#6E5F51] hover:text-[#444444] hover:bg-[#FAF8F5] border border-[#D1C7B8] rounded-xs cursor-pointer transition-colors"
+                                    className="px-3.5 py-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase bg-white hover:bg-[#C8B9AA]/35 text-[#444444] border border-[#444444]/20 rounded-xs cursor-pointer transition-colors"
                                   >
                                     ADD
                                   </button>
@@ -1441,7 +1441,7 @@ function OrderContent() {
           <button
             type="button"
             onClick={() => setIsCartOpen(true)}
-            className="pointer-events-auto max-w-lg mx-auto w-full bg-[#444444] hover:bg-[#525252] text-[#FAF8F5] rounded-xl px-5 py-3.5 shadow-xl flex items-center justify-between cursor-pointer transition-colors"
+            className="pointer-events-auto max-w-lg mx-auto w-full bg-[#FAF8F5] hover:bg-white text-[#444444] border border-[#444444]/25 rounded-xl px-5 py-3.5 shadow-2xl flex items-center justify-between cursor-pointer transition-colors"
           >
             <span className="font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.14em] uppercase">
               {totalCount} {totalCount === 1 ? 'Item' : 'Items'} · ₹{subtotal.toLocaleString('en-IN')}
@@ -1460,7 +1460,7 @@ export default function OrderPage() {
   return (
     <Suspense
       fallback={
-        <div className="min-h-screen bg-[#C8B9AA] flex items-center justify-center font-['Cormorant_Garamond',serif] text-lg text-[#444444]">
+        <div className="min-h-screen bg-[#D1C7B8] flex items-center justify-center font-['Cormorant_Garamond',serif] text-lg font-bold uppercase tracking-[0.16em] text-[#444444]">
           Loading Atelier Ordering...
         </div>
       }

@@ -33,7 +33,7 @@ export default function AboutPage() {
         'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections, from slow-simmered fruit compotes and French Chantilly entremets to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
         'No matter how many tables our keepsake boxes reach, every batch will continue to be shaped with the same patience, precision and uncompromising attention to detail that defined our very first year.',
       ],
-      image: '/assets/hero/about_future_desserts.jpg',
+      image: '/assets/hero/tkc_main_photo_hd.jpg',
     },
   };
 
@@ -43,37 +43,23 @@ export default function AboutPage() {
     <div className="bg-[#D1C7B8] text-[#444444]">
       
       {/* ========================================================
-          1. SPLIT HERO BANNER
+          1. HERO BANNER — WHO WE ARE (Atelier Doodle Illustration)
           ======================================================== */}
-      <section className="border-b border-[#444444]/10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-0 lg:min-h-[460px]">
-          
-          {/* Left: Who We Are Title Overlay on Signature TKC Patisserie Photo */}
-          <div className="lg:col-span-6 relative overflow-hidden bg-[#211C17] h-64 sm:h-80 lg:h-full">
+      <section
+        className="relative overflow-hidden bg-[#C0BCB6] bg-cover bg-center bg-no-repeat border-b border-[#444444]/10 pt-10 sm:pt-14 px-4 sm:px-8"
+        style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
+      >
+        <div className="max-w-5xl mx-auto text-center">
+          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.20em] text-[#444444] -mb-4 sm:-mb-8 relative z-10">
+            WHO WE ARE
+          </h1>
+          <div className="w-full max-w-4xl mx-auto">
             <img
-              src="/assets/hero/about_hero_patisserie.jpg"
-              alt="Who we are - The Kreme Cakery Signature Cakes & Pastries"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-[#211C17]/30 flex items-center justify-center p-6 sm:p-8">
-              <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.20em] text-[#FAF8F5] drop-shadow-md">
-                WHO WE ARE
-              </h1>
-            </div>
-          </div>
-
-          {/* Right: Hand-Drawn Solo Pastry Chef Outline Doodle Sketch over Slate Atelier Backdrop */}
-          <div
-            className="lg:col-span-6 relative overflow-hidden bg-[#C0BCB6] bg-cover bg-center bg-no-repeat h-72 sm:h-96 lg:h-full flex items-center justify-center p-4 sm:p-6"
-            style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
-          >
-            <img
-              src="/assets/illustrations/about_hero_solo_chef_doodle.png"
-              alt="The Kreme Cakery Head Pastry Chef Outline Doodle Illustration"
-              className="w-full h-full object-contain object-center"
+              src="/assets/illustrations/about_hero_team_doodle.png"
+              alt="Who we are - The Kreme Cakery Head Pastry Chef and Team Outline Doodle Illustration"
+              className="w-full h-auto object-contain object-bottom block mx-auto"
             />
           </div>
-
         </div>
       </section>
 
