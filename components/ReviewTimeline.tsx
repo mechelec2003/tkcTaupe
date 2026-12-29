@@ -144,7 +144,7 @@ export const ReviewTimeline: React.FC = () => {
   return (
     <section
       ref={sectionRef}
-      className="bg-[#C8B9AA] py-14 sm:py-20 px-4 sm:px-8 overflow-hidden relative"
+      className="bg-[#C8B9AA] py-14 sm:py-20 px-4 sm:px-8 overflow-hidden relative border-b border-[#444444]/15"
     >
       <div className="max-w-6xl mx-auto">
         

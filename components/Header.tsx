@@ -56,8 +56,8 @@ export const Header: React.FC = () => {
   return (
     <>
       <header className="w-full sticky top-0 z-40 shadow-xs">
-        {/* Main Navigation Bar (Tony Taupe #C8B9AA · Dark Gray Ink #444444) */}
-        <nav className={`${navBg} text-[#444444] px-2.5 sm:px-6 lg:px-10 py-6 sm:py-7 lg:py-8 border-b border-[#444444]/15 relative z-50`}>
+        {/* Main Navigation Bar (Tony Taupe #C8B9AA · Luminous Ivory Text #FAF8F5) */}
+        <nav className={`${navBg} text-[#FAF8F5] px-2.5 sm:px-6 lg:px-10 py-6 sm:py-7 lg:py-8 border-b border-[#FAF8F5]/20 relative z-50`}>
           <div className="w-full flex items-center justify-between gap-1.5 sm:gap-4">
             
             {/* Mobile Menu & Search Buttons (< lg) */}
@@ -65,22 +65,22 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="w-11 h-11 flex flex-col items-center justify-center gap-[5px] text-[#444444] hover:bg-[#211C17]/10 active:scale-95 transition-all duration-200 cursor-pointer border-0 outline-none focus-visible:ring-2 focus-visible:ring-[#444444] select-none group rounded-xs"
+                className="w-11 h-11 flex flex-col items-center justify-center gap-[5px] text-[#FAF8F5] hover:bg-[#FAF8F5]/10 active:scale-95 transition-all duration-200 cursor-pointer border-0 outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] select-none group rounded-xs"
                 aria-label={mobileMenuOpen ? 'Close Menu' : 'Open Menu'}
                 aria-expanded={mobileMenuOpen}
               >
                 <span
-                  className={`block h-[2px] bg-[#444444] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
+                  className={`block h-[2px] bg-[#FAF8F5] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
                     mobileMenuOpen ? 'w-6 rotate-45 translate-y-[7px]' : 'w-6'
                   }`}
                 />
                 <span
-                  className={`block h-[2px] bg-[#444444] rounded-full transition-all duration-200 ease-out origin-center ${
+                  className={`block h-[2px] bg-[#FAF8F5] rounded-full transition-all duration-200 ease-out origin-center ${
                     mobileMenuOpen ? 'w-6 opacity-0 scale-x-0' : 'w-5 group-hover:w-6 opacity-100'
                   }`}
                 />
                 <span
-                  className={`block h-[2px] bg-[#444444] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
+                  className={`block h-[2px] bg-[#FAF8F5] rounded-full transition-all duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center ${
                     mobileMenuOpen ? 'w-6 -rotate-45 -translate-y-[7px]' : 'w-4 group-hover:w-6'
                   }`}
                 />
@@ -89,10 +89,10 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
-                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#444444] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#444444]"
+                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#FAF8F5]/10 transition-colors cursor-pointer text-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
                 aria-label="Search pastries and cakes"
               >
-                <svg className="w-5 h-5 fill-none" stroke="#444444" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <svg className="w-5 h-5 fill-none" stroke="#FAF8F5" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="11" cy="11" r="8" />
                   <path d="m21 21-4.3-4.3" />
                 </svg>
@@ -100,7 +100,7 @@ export const Header: React.FC = () => {
             </div>
 
             {/* Desktop Left Navigation Links */}
-            <div className="hidden lg:flex items-center flex-1 justify-start gap-2.5 xl:gap-4 2xl:gap-5 text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] tracking-[0.10em] xl:tracking-[0.14em] uppercase font-['Cormorant_Garamond',serif] font-bold min-w-0 text-[#444444]">
+            <div className="hidden lg:flex items-center flex-1 justify-start gap-2.5 xl:gap-4 2xl:gap-5 text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] tracking-[0.10em] xl:tracking-[0.14em] uppercase font-['Cormorant_Garamond',serif] font-bold min-w-0 text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
               {/* Store Dropdown */}
               <div
                 className="relative shrink-0"
@@ -111,8 +111,8 @@ export const Header: React.FC = () => {
                 <div className="flex items-center gap-0.5 whitespace-nowrap">
                   <Link
                     href="/order"
-                    className={`py-2 px-1 transition-all text-[#444444] hover:opacity-75 ${
-                      pathname === '/order' || pathname === '/store' ? 'border-b-2 border-[#444444]' : ''
+                    className={`py-2 px-1 transition-all text-[#FAF8F5] hover:opacity-80 ${
+                      pathname === '/order' || pathname === '/store' ? 'border-b-2 border-[#FAF8F5]' : ''
                     }`}
                   >
                     STORE
@@ -121,11 +121,11 @@ export const Header: React.FC = () => {
                     type="button"
                     onClick={() => setStoreOpen(!storeOpen)}
                     onFocus={() => setStoreOpen(true)}
-                    className="p-0.5 text-[#444444] hover:opacity-75 cursor-pointer focus:outline-none"
+                    className="p-0.5 text-[#FAF8F5] hover:opacity-80 cursor-pointer focus:outline-none"
                     aria-expanded={storeOpen}
                     aria-label="Toggle Store Submenu"
                   >
-                    <svg className={`w-3.5 h-3.5 fill-none transition-transform duration-200 ${storeOpen ? 'rotate-180' : ''}`} stroke="#444444" viewBox="0 0 24 24" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
+                    <svg className={`w-3.5 h-3.5 fill-none transition-transform duration-200 ${storeOpen ? 'rotate-180' : ''}`} stroke="#FAF8F5" viewBox="0 0 24 24" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
                       <path d="m6 9 6 6 6-6" />
                     </svg>
                   </button>
@@ -205,8 +205,8 @@ export const Header: React.FC = () => {
 
               <Link
                 href="/custom-cakes"
-                className={`py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 whitespace-nowrap ${
-                  pathname === '/custom-cakes' ? 'border-b-2 border-[#444444]' : ''
+                className={`py-2 px-1 transition-all text-[#FAF8F5] hover:opacity-80 shrink-0 whitespace-nowrap ${
+                  pathname === '/custom-cakes' ? 'border-b-2 border-[#FAF8F5]' : ''
                 }`}
               >
                 CUSTOM CAKES
@@ -214,8 +214,8 @@ export const Header: React.FC = () => {
 
               <Link
                 href="/about"
-                className={`py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 whitespace-nowrap ${
-                  pathname === '/about' ? 'border-b-2 border-[#444444]' : ''
+                className={`py-2 px-1 transition-all text-[#FAF8F5] hover:opacity-80 shrink-0 whitespace-nowrap ${
+                  pathname === '/about' ? 'border-b-2 border-[#FAF8F5]' : ''
                 }`}
               >
                 ABOUT US
@@ -232,18 +232,18 @@ export const Header: React.FC = () => {
                   THE KREME CAKERY
                 </div>
                 <div className="h-[1px] w-4/5 mx-auto my-0.5 sm:my-1 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
-                <div className="text-[8px] min-[360px]:text-[9px] min-[400px]:text-[9.5px] sm:text-[11px] lg:text-xs tracking-[0.03em] min-[360px]:tracking-[0.05em] min-[400px]:tracking-[0.08em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
-                  Cakes, Pastries &amp; Desserts · Delhi NCR
+                <div className="text-[8px] min-[360px]:text-[9px] min-[400px]:text-[9.5px] sm:text-[11px] lg:text-xs tracking-[0.03em] min-[360px]:tracking-[0.05em] min-[400px]:tracking-[0.08em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#FAF8F5]/95 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
+                  Cakery &amp; Patisserie · Gurugram
                 </div>
               </Link>
             </div>
 
             {/* Desktop Right Navigation */}
-            <div className="flex items-center flex-1 justify-end gap-1.5 sm:gap-3 xl:gap-4 text-[#444444] text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] font-['Cormorant_Garamond',serif] tracking-[0.10em] xl:tracking-[0.14em] font-bold whitespace-nowrap">
+            <div className="flex items-center flex-1 justify-end gap-1.5 sm:gap-3 xl:gap-4 text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.35)] text-[11.5px] xl:text-[12.5px] 2xl:text-[13px] font-['Cormorant_Garamond',serif] tracking-[0.10em] xl:tracking-[0.14em] font-bold whitespace-nowrap">
               <Link
                 href="/contact"
-                className={`hidden lg:inline-block py-2 px-1 transition-all text-[#444444] hover:opacity-75 shrink-0 uppercase ${
-                  pathname === '/contact' ? 'border-b-2 border-[#444444]' : ''
+                className={`hidden lg:inline-block py-2 px-1 transition-all text-[#FAF8F5] hover:opacity-80 shrink-0 uppercase ${
+                  pathname === '/contact' ? 'border-b-2 border-[#FAF8F5]' : ''
                 }`}
               >
                 CONTACT US
@@ -252,10 +252,10 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
-                className="hidden lg:flex w-11 h-11 items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#444444] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#444444] shrink-0"
+                className="hidden lg:flex w-11 h-11 items-center justify-center rounded-xs hover:bg-[#FAF8F5]/10 transition-colors cursor-pointer text-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] shrink-0"
                 aria-label="Search pastries and cakes"
               >
-                <svg className="w-5 h-5 fill-none" stroke="#444444" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                <svg className="w-5 h-5 fill-none" stroke="#FAF8F5" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="11" cy="11" r="8" />
                   <path d="m21 21-4.3-4.3" />
                 </svg>
@@ -264,16 +264,16 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setIsCartOpen(true)}
-                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#211C17]/10 transition-colors cursor-pointer text-[#444444] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-[#444444] shrink-0"
+                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#FAF8F5]/10 transition-colors cursor-pointer text-[#FAF8F5] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] shrink-0"
                 aria-label={`View Atelier Bag, ${totalCount} items`}
               >
-                <svg className="w-5 h-5 fill-none" stroke="#444444" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                <svg className="w-5 h-5 fill-none" stroke="#FAF8F5" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
                   <path d="M3 6h18" />
                   <path d="M16 10a4 4 0 0 1-8 0" />
                 </svg>
                 {totalCount > 0 && (
-                  <span className="absolute top-1.5 right-1.5 bg-[#444444] text-[#FAF8F5] font-bold text-[10px] w-4.5 h-4.5 rounded-full flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif]">
+                  <span className="absolute top-1.5 right-1.5 bg-[#FAF8F5] text-[#444444] font-bold text-[10px] w-4.5 h-4.5 rounded-full flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif] [text-shadow:none]">
                     {totalCount}
                   </span>
                 )}
@@ -291,7 +291,7 @@ export const Header: React.FC = () => {
               : 'max-h-0 opacity-0 border-b-0 shadow-none pointer-events-none'
           }`}
         >
-          <div className={`${navBg} text-[#444444] px-5 sm:px-6 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] font-['Cormorant_Garamond',serif] tracking-[0.16em] uppercase text-sm space-y-1`}>
+          <div className={`${navBg} text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.3)] px-5 sm:px-6 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] font-['Cormorant_Garamond',serif] font-bold tracking-[0.16em] uppercase text-sm space-y-1`}>
             {[
               { href: '/order', label: 'Store' },
               { href: '/about', label: 'About Us' },
@@ -301,7 +301,7 @@ export const Header: React.FC = () => {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`group py-3 min-h-[48px] flex items-center justify-between border-b border-[#444444]/12 last:border-b-0 transition-all duration-300 ease-out hover:opacity-75 hover:translate-x-1.5 ${
+                className={`group py-3 min-h-[48px] flex items-center justify-between border-b border-[#FAF8F5]/20 last:border-b-0 transition-all duration-300 ease-out hover:opacity-80 hover:translate-x-1.5 ${
                   mobileMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-3 opacity-0'
                 }`}
                 style={{

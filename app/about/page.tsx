@@ -95,49 +95,35 @@ export default function AboutPage() {
       {/* ========================================================
           3. OUR CRAFT & OUR INGREDIENTS
           ======================================================== */}
-      <section className="py-14 sm:py-24 px-4 sm:px-12 max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-16 items-center">
-          
-          {/* Left Text */}
-          <div className="lg:col-span-5 space-y-4 sm:space-y-6">
-            <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#444444]">
-              OUR CRAFT
-            </h2>
+      <section className="py-14 sm:py-24 px-4 sm:px-12 max-w-3xl mx-auto text-center">
+        <div className="space-y-4 sm:space-y-6">
+          <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#444444]">
+            OUR CRAFT
+          </h2>
 
-            <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal">
-              <p>
-                Every layer has a purpose, from our in-house, slow-simmered compotes to delicate French Chantilly. Every texture is intentional, every flavour thoughtfully balanced.
-              </p>
-              <p>
-                Our team works with precision, patience and an unwavering attention to detail, bringing together the rigour of fine craftsmanship and the creativity of modern patisserie.
-              </p>
-              <p>
-                The result is a collection of cakes that feel modern yet timeless, celebrated for their distinctive style, exceptional flavours and uncompromising quality.
-              </p>
-            </div>
-
-            <div className="pt-2">
-              <Link
-                href="/order"
-                className="btn-miam-rose !bg-white hover:!bg-[#FAF8F5] !text-[#444444] !border-[#444444]/20 shadow-sm min-h-[44px] inline-flex items-center"
-              >
-                <span>EXPLORE ATELIER STORE</span>
-                <svg className="w-4 h-4 stroke-current fill-none transition-transform group-hover:translate-x-0.5 ml-1" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-              </Link>
-            </div>
+          <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal max-w-2xl mx-auto">
+            <p>
+              Every layer has a purpose, from our in-house, slow-simmered compotes to delicate French Chantilly. Every texture is intentional, every flavour thoughtfully balanced.
+            </p>
+            <p>
+              Our team works with precision, patience and an unwavering attention to detail, bringing together the rigour of fine craftsmanship and the creativity of modern patisserie.
+            </p>
+            <p>
+              The result is a collection of cakes that feel modern yet timeless, celebrated for their distinctive style, exceptional flavours and uncompromising quality.
+            </p>
           </div>
 
-          {/* Right Cake Platter Photo */}
-          <div className="lg:col-span-7 rounded-xl overflow-hidden border border-[#444444]/15 shadow-xl">
-            <img
-              src="/assets/menu/chocolate-tres-leches.jpg"
-              alt="Our Craft - Slow-Soaked Tres Leches & Pure Vegetarian Patisserie Artistry"
-              className="w-full h-auto object-cover transform hover:scale-102 transition-transform duration-500"
-            />
+          <div className="pt-2">
+            <Link
+              href="/order"
+              className="btn-miam-rose !bg-white hover:!bg-[#FAF8F5] !text-[#444444] !border-[#444444]/20 shadow-sm min-h-[44px] inline-flex items-center"
+            >
+              <span>EXPLORE ATELIER STORE</span>
+              <svg className="w-4 h-4 stroke-current fill-none transition-transform group-hover:translate-x-0.5 ml-1" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </Link>
           </div>
-
         </div>
       </section>
 

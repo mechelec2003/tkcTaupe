@@ -400,14 +400,9 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================
-          6. INTERACTIVE TESTIMONIALS TIMELINE (Tony Taupe #C8B9AA)
+          6. FOUNDER STORY INTRO SECTION
           ======================================================== */}
-      <ReviewTimeline />
-
-      {/* ========================================================
-          7. FOUNDER STORY INTRO SECTION
-          ======================================================== */}
-      <section className="py-14 sm:py-24 px-4 sm:px-12 max-w-4xl mx-auto">
+      <section className="py-14 sm:py-24 px-4 sm:px-12 max-w-4xl mx-auto border-t border-[#444444]/10">
         <div className="space-y-4 sm:space-y-6 text-left">
           <h2 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl lg:text-4xl font-bold tracking-[0.14em] uppercase text-[#2E2924] leading-snug">
             HI! I’M BHAVVYA AGGARWAL, FOUNDER OF THE KREME CAKERY.
@@ -431,6 +426,11 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ========================================================
+          7. INTERACTIVE TESTIMONIALS TIMELINE (Tony Taupe #C8B9AA)
+          ======================================================== */}
+      <ReviewTimeline />
 
     </div>
   );

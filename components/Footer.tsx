@@ -93,7 +93,7 @@ export const Footer: React.FC = () => {
               </div>
               <div className="h-[1px] w-4/5 mx-auto my-1 sm:my-1.5 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
               <div className="text-[10px] sm:text-[11px] lg:text-[9.5px] xl:text-[11px] tracking-[0.09em] xl:tracking-[0.14em] font-semibold uppercase whitespace-nowrap text-[#F8F6F0]/90 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
-                Cakes, Pastries &amp; Desserts · Delhi NCR
+                Cakery &amp; Patisserie · Gurugram
               </div>
             </Link>
 
