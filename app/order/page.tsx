@@ -109,16 +109,12 @@ function resolveOrderCategoryFromParam(param: string | null): OrderCategoryId | 
 }
 
 function OrderHeader({
-  fulfillmentMode,
-  selectedOutletArea,
   totalCount,
   navDrawerOpen,
   setNavDrawerOpen,
   setStep,
   setIsCartOpen,
 }: {
-  fulfillmentMode: FulfillmentMode;
-  selectedOutletArea: string;
   totalCount: number;
   navDrawerOpen: boolean;
   setNavDrawerOpen: (open: boolean) => void;
@@ -140,20 +136,6 @@ function OrderHeader({
               <line x1="3" y1="12" x2="21" y2="12" />
               <line x1="3" y1="18" x2="21" y2="18" />
             </svg>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setStep('location')}
-            className="px-3 py-1 rounded-full bg-[#FAF8F5]/18 hover:bg-[#FAF8F5]/28 text-[#FAF8F5] text-xs font-['Cormorant_Garamond',serif] font-bold tracking-[0.14em] uppercase inline-flex items-center gap-1.5 cursor-pointer transition-colors truncate max-w-[220px]"
-          >
-            <svg className="w-3.5 h-3.5 stroke-current fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
-            <span className="truncate">
-              {fulfillmentMode === 'delivery' ? 'Delivery' : 'Pick Up'} · {selectedOutletArea}
-            </span>
           </button>
 
           <button
@@ -272,7 +254,7 @@ function ProductCardGallery({
   const [idx, setIdx] = useState(0);
 
   return (
-    <div className="col-span-5 relative bg-[#D1C7B8]/25 overflow-hidden">
+    <div className="col-span-5 relative bg-[#C0BCB6]/25 overflow-hidden">
       <button
         type="button"
         onClick={onOpenModal}
@@ -876,55 +858,30 @@ function OrderContent() {
   // ============================================================================
   if (step === 'location') {
     return (
-      <div className="min-h-screen bg-[#D1C7B8] text-[#444444] relative">
+      <div className="min-h-screen bg-white text-[#444444] relative">
         <div className="max-w-lg mx-auto px-4 pt-5 pb-16">
           {/* Top Bar */}
-          <div className="flex items-center justify-between mb-6">
+          <div className="flex items-center justify-start mb-6">
             <button
               type="button"
               onClick={() => setStep('welcome')}
-              className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-white hover:opacity-80 cursor-pointer min-h-[40px] [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]"
+              className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-[#444444] hover:opacity-75 cursor-pointer min-h-[40px]"
             >
               <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="m15 18-6-6 6-6" />
               </svg>
               <span>Back</span>
             </button>
-
-            <div className="inline-flex items-center rounded-full border border-white/75 bg-white/15 p-0.5 text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.14em] shadow-2xs">
-              <button
-                type="button"
-                onClick={() => setFulfillmentMode('delivery')}
-                className={`px-3 py-1 rounded-full cursor-pointer transition-colors ${
-                  fulfillmentMode === 'delivery'
-                    ? 'bg-[#C8B9AA] text-white shadow-2xs [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
-                    : 'text-white hover:bg-white/15 [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
-                }`}
-              >
-                Delivery
-              </button>
-              <button
-                type="button"
-                onClick={() => setFulfillmentMode('pickup')}
-                className={`px-3 py-1 rounded-full cursor-pointer transition-colors ${
-                  fulfillmentMode === 'pickup'
-                    ? 'bg-[#C8B9AA] text-white shadow-2xs [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
-                    : 'text-white hover:bg-white/15 [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
-                }`}
-              >
-                Pick Up
-              </button>
-            </div>
           </div>
 
-          {/* Centered Brand Wordmark (matching Header & Footer) */}
+          {/* Centered Brand Wordmark (Dark on White) */}
           <div className="flex justify-center mb-7">
             <div className="px-2 py-1 text-center max-w-full">
-              <div className="text-[20px] sm:text-3xl font-['Cormorant_Garamond',serif] font-bold tracking-[0.10em] sm:tracking-[0.18em] leading-tight whitespace-nowrap text-white [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
+              <div className="text-[20px] sm:text-3xl font-['Cormorant_Garamond',serif] font-bold tracking-[0.10em] sm:tracking-[0.18em] leading-tight whitespace-nowrap text-[#444444]">
                 THE KREME CAKERY
               </div>
-              <div className="h-[1px] w-4/5 mx-auto my-1 bg-gradient-to-r from-transparent via-white/85 to-transparent" />
-              <div className="text-[9.5px] sm:text-[11px] tracking-[0.10em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-white/95 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
+              <div className="h-[1px] w-4/5 mx-auto my-1 bg-gradient-to-r from-transparent via-[#444444]/55 to-transparent" />
+              <div className="text-[9.5px] sm:text-[11px] tracking-[0.10em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#525252]">
                 Cakery &amp; Patisserie · Gurugram
               </div>
             </div>
@@ -935,9 +892,9 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => setCityModalOpen(true)}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#444444]/20 bg-[#FAF8F5] hover:bg-white text-sm font-['EB_Garamond',serif] text-[#444444] shadow-2xs cursor-pointer transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#444444]/20 bg-white hover:bg-[#FAF8F5] text-sm font-['EB_Garamond',serif] text-[#444444] shadow-2xs cursor-pointer transition-colors"
             >
-              <svg className="w-4 h-4 stroke-[#5C5245] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <svg className="w-4 h-4 stroke-[#525252] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                 <circle cx="12" cy="10" r="3" />
               </svg>
@@ -952,7 +909,7 @@ function OrderContent() {
               value={areaQuery}
               onChange={(e) => setAreaQuery(e.target.value)}
               placeholder="Search for a building, street name, or area"
-              className="flex-1 px-4 py-3 text-sm sm:text-base font-['EB_Garamond',serif] text-[#444444] placeholder-[#5C5245]/75 bg-transparent focus:outline-none"
+              className="flex-1 px-4 py-3 text-sm sm:text-base font-['EB_Garamond',serif] text-[#444444] placeholder-[#525252]/75 bg-transparent focus:outline-none"
             />
             <button
               type="button"
@@ -964,9 +921,13 @@ function OrderContent() {
               className="px-3.5 border-l border-[#444444]/15 flex items-center justify-center hover:bg-[#FAF8F5] cursor-pointer transition-colors"
               aria-label={`Use ${selectedCity} location`}
             >
-              <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#444444" />
-                <circle cx="12" cy="9" r="2.7" fill="#FAF8F5" />
+              <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C9.6 2 7.5 3.1 6.2 4.8L12 9.7V2z" fill="#EA4335" />
+                <path d="M12 2v7.7l5.8-4.9C16.5 3.1 14.4 2 12 2z" fill="#4285F4" />
+                <path d="M6.2 4.8C5.4 5.9 5 7.2 5 8.7c0 1.8.6 3.5 1.7 5.2L12 9.7 6.2 4.8z" fill="#FBBC04" />
+                <path d="M17.8 4.8L12 9.7l5.3 4.2C18.4 12.2 19 10.5 19 8.7c0-1.5-.4-2.8-1.2-3.9z" fill="#4285F4" />
+                <path d="M6.7 13.9C8.2 16.4 10.3 19.3 12 22c1.7-2.7 3.8-5.6 5.3-8.1L12 9.7l-5.3 4.2z" fill="#34A853" />
+                <circle cx="12" cy="9.2" r="2.6" fill="#FFFFFF" />
               </svg>
             </button>
           </div>
@@ -985,7 +946,7 @@ function OrderContent() {
                   className="w-full text-left px-4 py-2.5 text-sm font-['EB_Garamond',serif] text-[#444444] hover:bg-[#FAF8F5] flex items-center justify-between cursor-pointer"
                 >
                   <span>{area}</span>
-                  <span className="text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#5C5245]">
+                  <span className="text-xs font-['Cormorant_Garamond',serif] uppercase tracking-wider font-bold text-[#525252]">
                     Select →
                   </span>
                 </button>
@@ -1018,13 +979,13 @@ function OrderContent() {
                       : 'Delhi'
                   );
                 }}
-                className="w-full text-left bg-[#FAF8F5] hover:bg-white border border-[#444444]/15 hover:border-[#444444]/35 rounded-xl p-4 sm:p-5 shadow-xs hover:shadow-md transition-all cursor-pointer group"
+                className="w-full text-left bg-white hover:bg-[#FAF8F5] border border-[#444444]/15 hover:border-[#444444]/35 rounded-xl p-4 sm:p-5 shadow-xs hover:shadow-md transition-all cursor-pointer group"
               >
                 <div className="min-w-0">
-                  <h2 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold uppercase tracking-[0.04em] text-[#444444] group-hover:text-[#5C5245] transition-colors">
+                  <h2 className="font-['Cormorant_Garamond',serif] text-lg sm:text-xl font-bold uppercase tracking-[0.04em] text-[#444444] group-hover:text-[#525252] transition-colors">
                     {outlet.name}
                   </h2>
-                  <div className="mt-2 inline-flex items-center gap-2 text-xs font-['EB_Garamond',serif] text-[#5C5245] font-medium">
+                  <div className="mt-2 inline-flex items-center gap-2 text-xs font-['EB_Garamond',serif] text-[#525252] font-medium">
                     <span className="w-2 h-2 rounded-full bg-[#005243]" />
                     <span>Open · 1:00 PM – 11:00 PM</span>
                   </div>
@@ -1041,7 +1002,7 @@ function OrderContent() {
             onClick={() => setCityModalOpen(false)}
           >
             <div
-              className="bg-[#D1C7B8] rounded-t-3xl sm:rounded-2xl w-full max-w-lg p-6 pb-8 shadow-2xl border border-[#444444]/20"
+              className="bg-white rounded-t-3xl sm:rounded-2xl w-full max-w-lg p-6 pb-8 shadow-2xl border border-[#444444]/15"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-center justify-center gap-2 mb-5">
@@ -1054,7 +1015,7 @@ function OrderContent() {
                 </h2>
               </div>
 
-              <div className="grid grid-cols-2 divide-x divide-[#444444]/15 border border-[#444444]/20 rounded-xl overflow-hidden shadow-xs">
+              <div className="grid grid-cols-2 divide-x divide-[#444444]/15 border border-[#444444]/15 rounded-xl overflow-hidden shadow-xs">
                 <button
                   type="button"
                   onClick={() => {
@@ -1062,7 +1023,7 @@ function OrderContent() {
                     setCityModalOpen(false);
                   }}
                   className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
-                    selectedCity === 'Gurugram' ? 'bg-white' : 'bg-[#FAF8F5] hover:bg-white'
+                    selectedCity === 'Gurugram' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
                   }`}
                 >
                   <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
@@ -1074,7 +1035,7 @@ function OrderContent() {
                     <path d="M14 7h8" />
                   </svg>
                   <span className="font-['EB_Garamond',serif] text-base text-[#444444]">
-                    Gurugram <span className="text-xs text-[#5C5245]">(1)</span>
+                    Gurugram <span className="text-xs text-[#525252]">(1)</span>
                   </span>
                 </button>
 
@@ -1085,7 +1046,7 @@ function OrderContent() {
                     setCityModalOpen(false);
                   }}
                   className={`py-6 px-4 flex flex-col items-center justify-center gap-2.5 cursor-pointer transition-colors ${
-                    selectedCity === 'Delhi NCR' ? 'bg-white' : 'bg-[#FAF8F5] hover:bg-white'
+                    selectedCity === 'Delhi NCR' ? 'bg-[#FAF8F5]' : 'bg-white hover:bg-[#FAF8F5]'
                   }`}
                 >
                   <svg className="w-9 h-9 stroke-[#444444] fill-none" viewBox="0 0 36 36" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
@@ -1097,7 +1058,7 @@ function OrderContent() {
                     <path d="M18 5v3" />
                   </svg>
                   <span className="font-['EB_Garamond',serif] text-base text-[#444444]">
-                    Delhi NCR <span className="text-xs text-[#5C5245]">(1)</span>
+                    Delhi NCR <span className="text-xs text-[#525252]">(1)</span>
                   </span>
                 </button>
               </div>
@@ -1113,10 +1074,11 @@ function OrderContent() {
   // ============================================================================
   if (step === 'categories') {
     return (
-      <div className="min-h-screen bg-[#D1C7B8] text-[#444444] pb-24">
+      <div
+        className="min-h-screen bg-[#C0BCB6] bg-cover bg-center bg-no-repeat text-[#444444] pb-24"
+        style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
+      >
         <OrderHeader
-          fulfillmentMode={fulfillmentMode}
-          selectedOutletArea={selectedOutletArea}
           totalCount={totalCount}
           navDrawerOpen={navDrawerOpen}
           setNavDrawerOpen={setNavDrawerOpen}
@@ -1129,7 +1091,7 @@ function OrderContent() {
             <h1 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold uppercase tracking-[0.14em] text-[#444444]">
               {fulfillmentMode === 'delivery' ? 'Delivery Menu' : 'Pick Up Menu'}
             </h1>
-            <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#5C5245] mt-1">
+            <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#525252] mt-1">
               Select your category below.
             </p>
           </div>
@@ -1183,10 +1145,11 @@ function OrderContent() {
   // STEP 4: ACCORDION CATEGORY DROPDOWNS & HORIZONTAL SPLIT ITEM CARDS
   // ============================================================================
   return (
-    <div className="min-h-screen bg-[#D1C7B8] text-[#444444] pb-28 lining-nums [font-feature-settings:'lnum'_1]">
+    <div
+      className="min-h-screen bg-[#C0BCB6] bg-cover bg-center bg-no-repeat text-[#444444] pb-28 lining-nums [font-feature-settings:'lnum'_1]"
+      style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
+    >
       <OrderHeader
-        fulfillmentMode={fulfillmentMode}
-        selectedOutletArea={selectedOutletArea}
         totalCount={totalCount}
         navDrawerOpen={navDrawerOpen}
         setNavDrawerOpen={setNavDrawerOpen}
@@ -1210,10 +1173,10 @@ function OrderContent() {
                   aria-expanded={isOpen}
                 >
                   <div className="flex items-baseline gap-2">
-                    <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[26px] font-bold uppercase tracking-[0.06em] text-[#444444] group-hover:text-[#5C5245] transition-colors">
+                    <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-[26px] font-bold uppercase tracking-[0.06em] text-[#444444] group-hover:text-[#525252] transition-colors">
                       {cat.title}
                     </h2>
-                    <span className="font-['EB_Garamond',serif] text-sm text-[#5C5245]">
+                    <span className="font-['EB_Garamond',serif] text-sm text-[#525252]">
                       {cat.seasonalNote
                         ? '(Pre-Order)'
                         : `(${cat.items.length})`}
@@ -1236,7 +1199,7 @@ function OrderContent() {
                 {isOpen && (
                   <div className="pb-5 space-y-4">
                     {cat.seasonalNote ? (
-                      <div className="bg-[#C0BCB6] border border-[#444444]/20 rounded-none p-5 shadow-xs space-y-3">
+                      <div className="bg-[#FAF8F5]/22 border-0 rounded-none p-5 shadow-xs space-y-3">
                         <div className="flex items-center justify-between gap-2">
                           <span className="font-['Cormorant_Garamond',serif] text-base font-bold uppercase tracking-[0.12em] text-[#444444]">
                             {cat.seasonalNote.heading}
@@ -1267,7 +1230,7 @@ function OrderContent() {
                         return (
                           <div
                             key={`${cat.id}-${product.id}`}
-                            className="bg-[#C0BCB6] hover:bg-[#B5B1AB]/85 border border-[#444444]/20 rounded-none overflow-hidden shadow-xs transition-colors grid grid-cols-12 min-h-[155px]"
+                            className="bg-[#FAF8F5]/22 hover:bg-[#FAF8F5]/32 border-0 rounded-none overflow-hidden shadow-xs transition-colors grid grid-cols-12 min-h-[155px]"
                           >
                             {/* Left: Product Photo -> Opens In-Flow Quick Modal */}
                             <ProductCardGallery
@@ -1303,7 +1266,7 @@ function OrderContent() {
                                 </p>
                               </div>
 
-                              <div className="pt-3 flex items-center justify-between gap-2">
+                              <div className="pt-4 flex items-end justify-between gap-2">
                                 <div>
                                   <span className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#444444]">
                                     ₹{product.price.toLocaleString('en-IN')}
@@ -1341,7 +1304,7 @@ function OrderContent() {
                                   <button
                                     type="button"
                                     onClick={() => addToCart(product)}
-                                    className="px-3.5 py-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase bg-[#FAF8F5] hover:bg-white text-[#444444] border border-[#444444]/25 rounded-none cursor-pointer transition-colors"
+                                    className="px-1 pt-2 pb-0.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.18em] uppercase bg-transparent text-[#444444] hover:opacity-70 cursor-pointer transition-opacity leading-none"
                                   >
                                     ADD
                                   </button>
@@ -1397,7 +1360,7 @@ export default function OrderPage() {
   return (
     <Suspense
       fallback={
-        <div className="min-h-screen bg-[#D1C7B8] flex items-center justify-center font-['Cormorant_Garamond',serif] text-lg font-bold uppercase tracking-[0.16em] text-[#444444]">
+        <div className="min-h-screen bg-[#C0BCB6] flex items-center justify-center font-['Cormorant_Garamond',serif] text-lg font-bold uppercase tracking-[0.16em] text-[#444444]">
           Loading Atelier Ordering...
         </div>
       }

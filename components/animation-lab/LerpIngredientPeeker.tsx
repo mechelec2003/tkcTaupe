@@ -16,7 +16,7 @@ const INGREDIENTS: Ingredient[] = [
     id: 'choc',
     name: '54% Belgian Dark Chocolate',
     origin: 'Callebaut Atelier · Wieze, Belgium',
-    notes: 'Velvety roast profile with hints of wild berry and dark caramel. Forms the spine of our entremet ganaches.',
+    notes: 'Velvety roast profile with hints of wild berry and dark caramel. Forms the spine of our chocolate ganaches.',
     image: '/assets/menu/chocolate-biscoff-pastry.jpg',
     tag: 'Single-Origin Cocoa',
   },

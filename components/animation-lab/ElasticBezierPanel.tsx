@@ -3,7 +3,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 
 const MENU_ITEMS = [
-  { id: '1', title: 'Belgian Truffle Entremet', cat: 'Haute Pâtisserie', weight: '1kg' },
+  { id: '1', title: 'Belgian Truffle Cake', cat: 'Haute Pâtisserie', weight: '1kg' },
   { id: '2', title: 'Pistachio Rose Tres Leches', cat: 'Signature Desserts', weight: '500g' },
   { id: '3', title: 'Saffron & Cardamom Brioche', cat: 'Artisanal Breads', weight: '450g' },
   { id: '4', title: 'Rosewater Tres Leches', cat: 'Signature Cakes', weight: '500g' },

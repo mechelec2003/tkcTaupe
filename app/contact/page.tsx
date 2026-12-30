@@ -33,12 +33,15 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="bg-[#C0BCB6] text-[#444444] min-h-screen">
+    <div
+      className="bg-[#C0BCB6] bg-cover bg-center bg-no-repeat text-[#444444] min-h-screen"
+      style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
+    >
       
       {/* ========================================================
           1. HERO HEADER BANNER (Smooth Slate Surface)
           ======================================================== */}
-      <section className="relative w-full py-16 sm:py-24 overflow-hidden flex items-center justify-center bg-[#B5B1AB] border-b border-[#444444]/12">
+      <section className="relative w-full py-16 sm:py-24 overflow-hidden flex items-center justify-center border-b border-[#444444]/12">
         <h1 className="relative z-10 px-4 text-center font-['Cormorant_Garamond',serif] text-3xl sm:text-5xl font-bold uppercase tracking-[0.18em] sm:tracking-[0.20em] text-[#444444]">
           CONTACT US
         </h1>
@@ -47,12 +50,12 @@ export default function ContactPage() {
       {/* ========================================================
           2. FOUR QUICK CONTACT CARDS (2x2 on mobile, 4-col horizontal on desktop)
           ======================================================== */}
-      <section className="bg-[#C0BCB6] py-10 sm:py-14 px-4 sm:px-12 border-b border-[#444444]/10">
+      <section className="py-10 sm:py-14 px-4 sm:px-12 border-b border-[#444444]/10">
         <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-8 text-center">
           
           {/* Phone */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5]/25 border border-[#444444]/12 flex items-center justify-center text-[#444444] shadow-2xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
@@ -70,7 +73,7 @@ export default function ContactPage() {
 
           {/* WhatsApp */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5]/25 border border-[#444444]/12 flex items-center justify-center text-[#444444] shadow-2xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
               </svg>
@@ -90,7 +93,7 @@ export default function ContactPage() {
 
           {/* Email */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5]/25 border border-[#444444]/12 flex items-center justify-center text-[#444444] shadow-2xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect width="20" height="16" x="2" y="4" rx="2" />
                 <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
@@ -109,7 +112,7 @@ export default function ContactPage() {
 
           {/* Instagram */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5]/25 border border-[#444444]/12 flex items-center justify-center text-[#444444] shadow-2xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
@@ -145,7 +148,7 @@ export default function ContactPage() {
           </p>
         </div>
 
-        <div className="bg-[#FAF8F5] rounded-2xl border border-[#444444]/15 shadow-xs hover:shadow-md transition-shadow duration-300 overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div className="bg-[#FAF8F5]/25 rounded-none shadow-xs hover:shadow-md transition-shadow duration-300 overflow-hidden grid grid-cols-1 md:grid-cols-12">
           {/* Left: Flagship Address & Map CTA */}
           <div className="md:col-span-7 p-7 sm:p-10 flex flex-col justify-between space-y-6 text-center md:text-left">
             <div>
@@ -183,7 +186,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right: Atelier Hours & Services */}
-          <div className="md:col-span-5 bg-[#B5B1AB]/40 border-t md:border-t-0 md:border-l border-[#444444]/12 p-7 sm:p-10 flex flex-col justify-center space-y-5 text-center md:text-left">
+          <div className="md:col-span-5 bg-[#B5B1AB]/25 border-t md:border-t-0 md:border-l border-[#444444]/10 p-7 sm:p-10 flex flex-col justify-center space-y-5 text-center md:text-left">
             <div>
               <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#525252] mb-1">
                 Atelier Hours
@@ -218,7 +221,7 @@ export default function ContactPage() {
           3.5 BESPOKE CUSTOM CAKES REDIRECT
           ======================================================== */}
       <section className="pb-14 sm:pb-16 px-4 sm:px-12 max-w-5xl mx-auto">
-        <div className="bg-[#FAF8F5] rounded-2xl border border-[#444444]/15 p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-xs">
+        <div className="bg-[#FAF8F5]/25 rounded-none p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-xs">
           <div className="space-y-1.5 max-w-xl">
             <span className="inline-block text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.22em] text-[#525252]">
               Bespoke Celebration Tiers
@@ -240,9 +243,9 @@ export default function ContactPage() {
       </section>
 
       {/* ========================================================
-          4. "GET IN TOUCH" CONTACT FORM (Slate Palette Surface)
+          4. "GET IN TOUCH" CONTACT FORM (Continuous Slate Backdrop)
           ======================================================== */}
-      <section className="bg-[#B5B1AB] text-[#444444] py-16 sm:py-24 px-6 sm:px-12 border-t border-b border-[#444444]/15">
+      <section className="text-[#444444] py-16 sm:py-24 px-6 sm:px-12 border-t border-[#444444]/12">
         <div className="max-w-2xl mx-auto">
           
           <div className="text-center mb-12 space-y-3">
@@ -255,7 +258,7 @@ export default function ContactPage() {
           </div>
 
           {submitted ? (
-            <div className="bg-[#FAF8F5] p-8 rounded-xl text-center space-y-3 border border-[#444444]/15 shadow-xs animate-in fade-in zoom-in-95 duration-200">
+            <div className="bg-[#FAF8F5]/30 p-8 rounded-none text-center space-y-3 shadow-xs animate-in fade-in zoom-in-95 duration-200">
               <svg className="w-12 h-12 stroke-[#005243] fill-none mx-auto" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                 <polyline points="22 4 12 14.01 9 11.01" />

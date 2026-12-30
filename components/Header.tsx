@@ -3,11 +3,9 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter, usePathname } from 'next/navigation';
-import { useCart } from '../context/CartContext';
 import { PRODUCTS } from '../data/inventory';
 
 export const Header: React.FC = () => {
-  const { totalCount, setIsCartOpen } = useCart();
   const router = useRouter();
   const pathname = usePathname();
 
@@ -60,8 +58,8 @@ export const Header: React.FC = () => {
         <nav className={`${navBg} text-[#FAF8F5] px-2.5 sm:px-6 lg:px-10 py-6 sm:py-7 lg:py-8 border-b border-[#FAF8F5]/20 relative z-50`}>
           <div className="w-full flex items-center justify-between gap-1.5 sm:gap-4">
             
-            {/* Mobile Menu & Search Buttons (< lg) */}
-            <div className="flex sm:flex-1 items-center sm:justify-start gap-1 sm:gap-2 lg:hidden shrink-0">
+            {/* Mobile Menu Button (< lg) */}
+            <div className="flex flex-1 items-center justify-start lg:hidden shrink-0">
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -84,18 +82,6 @@ export const Header: React.FC = () => {
                     mobileMenuOpen ? 'w-6 -rotate-45 -translate-y-[7px]' : 'w-4 group-hover:w-6'
                   }`}
                 />
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setSearchOpen(true)}
-                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#FAF8F5]/10 transition-colors cursor-pointer text-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5]"
-                aria-label="Search pastries and cakes"
-              >
-                <svg className="w-5 h-5 fill-none" stroke="#FAF8F5" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="11" cy="11" r="8" />
-                  <path d="m21 21-4.3-4.3" />
-                </svg>
               </button>
             </div>
 
@@ -252,31 +238,13 @@ export const Header: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
-                className="hidden lg:flex w-11 h-11 items-center justify-center rounded-xs hover:bg-[#FAF8F5]/10 transition-colors cursor-pointer text-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] shrink-0"
+                className="flex w-11 h-11 items-center justify-center rounded-xs hover:bg-[#FAF8F5]/10 transition-colors cursor-pointer text-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] shrink-0"
                 aria-label="Search pastries and cakes"
               >
                 <svg className="w-5 h-5 fill-none" stroke="#FAF8F5" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="11" cy="11" r="8" />
                   <path d="m21 21-4.3-4.3" />
                 </svg>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setIsCartOpen(true)}
-                className="w-11 h-11 flex items-center justify-center rounded-xs hover:bg-[#FAF8F5]/10 transition-colors cursor-pointer text-[#FAF8F5] relative focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FAF8F5] shrink-0"
-                aria-label={`View Atelier Bag, ${totalCount} items`}
-              >
-                <svg className="w-5 h-5 fill-none" stroke="#FAF8F5" viewBox="0 0 24 24" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
-                  <path d="M3 6h18" />
-                  <path d="M16 10a4 4 0 0 1-8 0" />
-                </svg>
-                {totalCount > 0 && (
-                  <span className="absolute top-1.5 right-1.5 bg-[#FAF8F5] text-[#444444] font-bold text-[10px] w-4.5 h-4.5 rounded-full flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif] [text-shadow:none]">
-                    {totalCount}
-                  </span>
-                )}
               </button>
             </div>
 

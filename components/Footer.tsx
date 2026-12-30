@@ -39,7 +39,7 @@ const POLICIES: Record<string, PolicyInfo> = {
     ),
     content: [
       'Orders across Delhi, Gurgaon, and Noida are carefully packed in insulated boxes and dispatched quickly from our kitchen to preserve freshness.',
-      'Delicate multi-layered french entremets and mousse gâteaux arrive completely intact without melting or shifting.',
+      'Delicate multi-layered cakes and mousse desserts arrive completely intact without melting or shifting.',
       'Real-time SMS and WhatsApp driver tracking links are dispatched the moment your cake leaves our atelier kitchen.',
     ],
   },

@@ -30,7 +30,7 @@ export default function AboutPage() {
       heading: 'Crafting Tomorrow’s Celebrations Across Delhi NCR',
       paragraphs: [
         'As we step into our next chapter from our Gurugram flagship, our devotion remains unchanged: pairing the rigour of fine patisserie craftsmanship with distinctive flavour combinations crafted 100% pure vegetarian and eggfree.',
-        'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections, from slow-simmered fruit compotes and french chantilly entremets to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
+        'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections, from slow-simmered fruit compotes and french chantilly cakes to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
         'No matter how many tables our keepsake boxes reach, every batch will continue to be shaped with the same patience, precision and uncompromising attention to detail that defined our very first year.',
       ],
       image: '/assets/hero/tkc_main_photo_hd.jpg',
@@ -40,17 +40,17 @@ export default function AboutPage() {
   const currentEra = eraStories[activeEra];
 
   return (
-    <div className="bg-[#D1C7B8] text-[#444444]">
+    <div
+      className="bg-[#C0BCB6] bg-cover bg-center bg-no-repeat text-[#444444] min-h-screen"
+      style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
+    >
       
       {/* ========================================================
           1. HERO BANNER — WHO WE ARE (Atelier Doodle Illustration)
           ======================================================== */}
-      <section
-        className="relative overflow-hidden bg-[#C0BCB6] bg-cover bg-center bg-no-repeat border-b border-[#444444]/10 pt-10 sm:pt-14 px-4 sm:px-8"
-        style={{ backgroundImage: "url('/assets/hero/hero_tabletop_bg.jpg')" }}
-      >
+      <section className="relative overflow-hidden border-b border-[#444444]/10 pt-6 sm:pt-10 px-4 sm:px-8">
         <div className="max-w-5xl mx-auto text-center">
-          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.20em] text-[#444444] -mb-4 sm:-mb-8 relative z-10">
+          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.20em] text-[#444444] mb-2 sm:mb-4 relative z-10">
             WHO WE ARE
           </h1>
           <div className="w-full max-w-4xl mx-auto">
@@ -64,9 +64,9 @@ export default function AboutPage() {
       </section>
 
       {/* ========================================================
-          2. OUR MISSION CARD (Soft Ecru Surface)
+          2. OUR MISSION CARD
           ======================================================== */}
-      <section className="bg-[#D1C7B8] py-14 sm:py-24 px-4 sm:px-12 text-center border-b border-[#444444]/10">
+      <section className="py-14 sm:py-24 px-4 sm:px-12 text-center border-b border-[#444444]/10">
         <div className="max-w-3xl mx-auto space-y-4 sm:space-y-6">
           <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.18em] text-[#444444]">
             OUR MISSION
@@ -87,7 +87,7 @@ export default function AboutPage() {
             OUR CRAFT
           </h2>
 
-          <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal max-w-2xl mx-auto">
+          <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#525252] leading-relaxed font-normal max-w-2xl mx-auto">
             <p>
               Every layer has a purpose, from our in-house, slow-simmered compotes to delicate french chantilly. Every texture is intentional, every flavour thoughtfully balanced.
             </p>
@@ -102,7 +102,7 @@ export default function AboutPage() {
           <div className="pt-2">
             <Link
               href="/order"
-              className="btn-miam-rose !bg-white hover:!bg-[#FAF8F5] !text-[#444444] !border-[#444444]/20 shadow-sm min-h-[44px] inline-flex items-center"
+              className="group inline-flex items-center justify-center gap-2 px-7 py-3.5 min-h-[48px] rounded-2xl bg-transparent border-2 border-[#444444]/75 text-[#444444] font-['Cormorant_Garamond',serif] text-xs sm:text-sm font-bold tracking-[0.20em] uppercase hover:bg-[#444444]/8 hover:border-[#444444] transition-all"
             >
               <span>EXPLORE ATELIER STORE</span>
               <svg className="w-4 h-4 stroke-current fill-none transition-transform group-hover:translate-x-0.5 ml-1" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -114,9 +114,9 @@ export default function AboutPage() {
       </section>
 
       {/* ========================================================
-          4. INTERACTIVE JOURNEY TIMELINE TABS (Soft Ecru Surface)
+          4. INTERACTIVE JOURNEY TIMELINE TABS
           ======================================================== */}
-      <section className="bg-[#D1C7B8] py-14 sm:py-24 px-4 sm:px-12 border-b border-[#444444]/10">
+      <section className="py-14 sm:py-24 px-4 sm:px-12 border-t border-[#444444]/10">
         <div className="max-w-6xl mx-auto">
           
           {/* Timeline Year Tabs */}
@@ -133,7 +133,7 @@ export default function AboutPage() {
                   className={`text-xl sm:text-3xl font-semibold tracking-[0.14em] uppercase transition-colors cursor-pointer relative pb-2 min-h-[44px] inline-flex items-center ${
                     isSelected
                       ? 'text-[#444444] font-bold after:absolute after:bottom-[-17px] after:left-0 after:right-0 after:h-[2px] after:bg-[#444444]'
-                      : 'text-[#5C5245] hover:text-[#444444]'
+                      : 'text-[#525252] hover:text-[#444444]'
                   }`}
                 >
                   {label}
@@ -147,14 +147,14 @@ export default function AboutPage() {
             
             {/* Story Text */}
             <div className="lg:col-span-6 space-y-4">
-              <span className="text-xs sm:text-sm font-['Cormorant_Garamond',serif] uppercase tracking-[0.22em] font-bold text-[#5C5245] block mb-2">
+              <span className="text-xs sm:text-sm font-['Cormorant_Garamond',serif] uppercase tracking-[0.22em] font-bold text-[#525252] block mb-2">
                 {currentEra.tag}
               </span>
               <h3 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl lg:text-4xl font-bold uppercase tracking-[0.16em] text-[#444444] leading-snug">
                 {currentEra.heading}
               </h3>
 
-              <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal">
+              <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#525252] leading-relaxed font-normal">
                 {currentEra.paragraphs.map((paragraph, index) => (
                   <p key={index}>{paragraph}</p>
                 ))}
