@@ -94,7 +94,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 290,
     description:
-      'Espresso-soaked eggfree solo cake layered between clouds of whipped mascarpone crème and dark chocolate ganache, finished with a generous dusting of French cocoa powder.',
+      'Espresso-soaked eggfree solo cake layered between clouds of whipped mascarpone crème and dark chocolate ganache, finished with a generous dusting of french cocoa powder.',
     image: '/assets/menu/tiramisu-pastry.jpg',
     ingredients: ['Italian Mascarpone', 'Fresh Arabica Espresso', 'Eggfree Savoiardi Sponge', 'Raw Cocoa Dust'],
     suggestedPairingId: 'coffee-vietnamese',
@@ -173,9 +173,9 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 334,
     description:
-      'Handcrafted eggfree celebration tiramisu built with freshly pulled espresso soak, delicate whipped mascarpone mousse, and rich French cocoa velvet finish.',
+      'Handcrafted eggfree celebration tiramisu built with freshly pulled espresso soak, delicate whipped mascarpone mousse, and rich french cocoa velvet finish.',
     image: '/assets/menu/tiramisu-cake.jpg',
-    ingredients: ['Whipped Mascarpone', 'Single-Origin Espresso', 'Eggfree Sponge', 'Pure French Cocoa'],
+    ingredients: ['Whipped Mascarpone', 'Single-Origin Espresso', 'Eggfree Sponge', 'Pure french cocoa'],
     suggestedPairingId: 'coffee-vietnamese',
   },
   {
@@ -203,7 +203,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 128,
     description:
-      'Classic French charlotte crafted completely eggfree, with velvety vanilla mascarpone mousse encircled by crisp golden savoiardi biscuits and brimming with halved strawberries and edible gold leaf.',
+      'Classic french charlotte crafted completely eggfree, with velvety vanilla mascarpone mousse encircled by crisp golden savoiardi biscuits and brimming with halved strawberries and edible gold leaf.',
     image: '/assets/menu/strawberry-charlotte-cake.jpg',
     ingredients: ['Eggfree Ladyfinger Biscuits', 'Fresh Halved Strawberries', 'Whipped Mascarpone Mousse', 'Madagascar Vanilla'],
     suggestedPairingId: 'coffee-vanilla',
@@ -346,7 +346,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 245,
     description:
-      'Aerated mascarpone mousse layered over espresso-steeped eggfree sponge cushions and finished with rich French cocoa dusting for effortless spoonable indulgence.',
+      'Aerated mascarpone mousse layered over espresso-steeped eggfree sponge cushions and finished with rich french cocoa dusting for effortless spoonable indulgence.',
     image: '/assets/menu/tiramisu-mousse.jpg',
     ingredients: ['Whipped Mascarpone', 'Arabica Espresso', 'Eggfree Sponge', 'Pure Dark Cocoa'],
     suggestedPairingId: 'coffee-vietnamese',

@@ -39,7 +39,7 @@ const POLICIES: Record<string, PolicyInfo> = {
     ),
     content: [
       'Orders across Delhi, Gurgaon, and Noida are carefully packed in insulated boxes and dispatched quickly from our kitchen to preserve freshness.',
-      'Delicate multi-layered French entremets and mousse gâteaux arrive completely intact without melting or shifting.',
+      'Delicate multi-layered french entremets and mousse gâteaux arrive completely intact without melting or shifting.',
       'Real-time SMS and WhatsApp driver tracking links are dispatched the moment your cake leaves our atelier kitchen.',
     ],
   },
@@ -98,7 +98,7 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-xs sm:text-sm text-[#444444]/85 leading-relaxed max-w-sm font-['EB_Garamond',serif] font-normal italic">
-              "Crafting modern French patisserie rooted in technique, seasonal harvests, and pure vegetarian integrity for all your milestone celebrations."
+              "Crafting modern french patisserie rooted in technique, seasonal harvests, and pure vegetarian integrity for all your milestone celebrations."
             </p>
           </div>
 

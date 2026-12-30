@@ -4,14 +4,13 @@ import React, { useState } from 'react';
 import { useCart } from '../context/CartContext';
 
 export const CartDrawer: React.FC = () => {
-  // Unified Tony Taupe (#C8B9AA) & Mindful Gray (#C1BFB3) Drawer Theme
+  // Unified Tony Taupe (#C8B9AA) & Accessible Beige (#D1C7B8) Drawer Theme
   const drawerBorder = 'border-[#444444]/15';
   const headerBg = 'bg-[#C8B9AA]';
-  const closeHoverBg = 'hover:bg-[#C1BFB3]/45';
-  const ctaBtn = 'bg-[#C1BFB3] hover:bg-[#C8B9AA] focus:ring-[#444444]';
+  const closeHoverBg = 'hover:bg-white/15';
+  const ctaBtn = 'bg-[#C8B9AA] hover:bg-[#B8A795] focus:ring-[#444444]';
   const inputFocus = 'focus:border-[#444444]';
   const emptyIconCircle = 'bg-[#C1BFB3]/35 text-[#444444]';
-  const dispatchBox = 'bg-[#C8B9AA]/25 border-[#444444]/15';
   const qtyBtnHover = 'hover:bg-[#C1BFB3]/30';
   const orderConfirmAccent = 'text-[#6E5F51]';
   const orderConfirmBox = 'bg-[#C8B9AA]/20';
@@ -73,23 +72,23 @@ export const CartDrawer: React.FC = () => {
         <div className={`w-screen max-w-full sm:max-w-md bg-[#D1C7B8] text-[#444444] shadow-2xl flex flex-col border-l ${drawerBorder} animate-in slide-in-from-right duration-300`}>
           
           {/* Header */}
-          <div className={`p-4 sm:p-5 ${headerBg} text-[#444444] flex items-center justify-between border-b border-[#444444]/20`}>
+          <div className={`p-4 sm:p-5 ${headerBg} text-white flex items-center justify-between border-b border-white/20`}>
             <div className="flex items-center gap-2">
-              <svg className="w-5 h-5 stroke-[#444444] fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <svg className="w-5 h-5 stroke-white fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
                 <path d="M3 6h18" />
                 <path d="M16 10a4 4 0 0 1-8 0" />
               </svg>
-              <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.16em] uppercase">
+              <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold tracking-[0.16em] uppercase text-white [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]">
                 {checkoutStep === 'confirmed' ? 'ORDER CONFIRMED' : `YOUR ATELIER BAG (${totalCount})`}
               </h3>
             </div>
             <button
               onClick={() => setIsCartOpen(false)}
-              className={`w-9 h-9 flex items-center justify-center ${closeHoverBg} rounded-xs transition-colors cursor-pointer text-[#444444] focus:outline-none focus:ring-1 focus:ring-[#444444]`}
+              className={`w-9 h-9 flex items-center justify-center ${closeHoverBg} rounded-xs transition-colors cursor-pointer text-white focus:outline-none focus:ring-1 focus:ring-white`}
               aria-label="Close cart drawer"
             >
-              <svg className="w-5 h-5 stroke-[#444444] fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg className="w-5 h-5 stroke-white fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M18 6 6 18M6 6l12 12" />
               </svg>
             </button>
@@ -258,7 +257,7 @@ export const CartDrawer: React.FC = () => {
                   Your Bag is Currently Empty
                 </h4>
                 <p className="text-xs text-[#5C5245] max-w-xs mx-auto">
-                  Explore our handcrafted pastries, French entremets, festive hampers, and artisanal celebration cakes.
+                  Explore our handcrafted pastries, french entremets, festive hampers, and artisanal celebration cakes.
                 </p>
                 <button
                   onClick={() => setIsCartOpen(false)}
@@ -270,14 +269,6 @@ export const CartDrawer: React.FC = () => {
             ) : (
               /* Step: Cart Items & Customization */
               <>
-                {/* 2-Hour Delivery Ribbon */}
-                <div className={`${dispatchBox} p-3 rounded-xs text-xs text-[#444444] flex items-center gap-2`}>
-                  <span className="text-[#444444] text-sm shrink-0">✦</span>
-                  <span>
-                    <strong>Express Dispatch:</strong> Guaranteed express transit across Delhi NCR in 120 minutes.
-                  </span>
-                </div>
-
                 {/* Items List */}
                 <div className="divide-y divide-[#444444]/10">
                   {cartItems.map((item) => (
@@ -354,7 +345,7 @@ export const CartDrawer: React.FC = () => {
                     type="text"
                     value={pipedMessage}
                     onChange={(e) => setPipedMessage(e.target.value)}
-                    placeholder="e.g. Happy Anniversary Priya & Arjun"
+                    placeholder="Add your cake message..."
                     className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xs px-3 py-2 text-xs outline-none ${inputFocus}`}
                   />
                 </div>

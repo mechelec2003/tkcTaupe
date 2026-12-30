@@ -56,7 +56,6 @@ const FOCUS_RING =
 
 export default function CustomCakesPage() {
   const [selectedStyleId, setSelectedStyleId] = useState<string | null>(null);
-  const [whatsappNote, setWhatsappNote] = useState('');
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 
   const selectedStyle = CAKE_INSPIRATIONS.find((s) => s.id === selectedStyleId) || null;
@@ -72,10 +71,7 @@ export default function CustomCakesPage() {
     if (selectedStyle) {
       parts.push(`Inspiration style: ${selectedStyle.title}`);
     }
-    if (whatsappNote.trim()) {
-      parts.push(`Details: ${whatsappNote.trim()}`);
-    }
-    return `https://wa.me/918510015799?text=${encodeURIComponent(parts.join('\n\n'))}`;
+    return `https://wa.me/919456000512?text=${encodeURIComponent(parts.join('\n\n'))}`;
   };
 
   return (
@@ -167,7 +163,7 @@ export default function CustomCakesPage() {
                   />
                 </div>
 
-                <div className="p-4 flex-1 flex flex-col justify-between w-full space-y-3">
+                <div className="p-4 flex-1 flex flex-col justify-between w-full">
                   <div>
                     <h3 className="font-['Cormorant_Garamond',serif] text-base sm:text-lg font-bold text-[#444444] leading-snug">
                       {style.title}
@@ -175,18 +171,6 @@ export default function CustomCakesPage() {
                     <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245] mt-1 leading-snug">
                       {style.subtitle}
                     </p>
-                  </div>
-
-                  <div className="pt-2.5 border-t border-[#444444]/10 flex justify-end">
-                    <span
-                      className={`font-['Cormorant_Garamond',serif] text-xs uppercase tracking-[0.14em] font-bold px-3.5 py-1 rounded-full transition-colors ${
-                        isSelected
-                          ? 'bg-[#C8B9AA] text-[#444444] border border-[#444444]/20'
-                          : 'bg-white text-[#444444] border border-[#444444]/15 group-hover:bg-[#FAF8F5]'
-                      }`}
-                    >
-                      {isSelected ? 'Selected ✓' : 'Use as Inspiration'}
-                    </span>
                   </div>
                 </div>
               </button>
@@ -224,20 +208,6 @@ export default function CustomCakesPage() {
             </div>
           )}
 
-          <div>
-            <label htmlFor="custom-whatsapp-note" className="sr-only">
-              Describe your custom cake request
-            </label>
-            <textarea
-              id="custom-whatsapp-note"
-              rows={4}
-              value={whatsappNote}
-              onChange={(e) => setWhatsappNote(e.target.value)}
-              placeholder="e.g. Looking for a Belgian chocolate birthday cake for Saturday evening with 'Happy Birthday Aarav' written on top..."
-              className={`w-full bg-[#D1C7B8] border border-[#444444]/20 rounded-xl px-4 py-3 text-sm sm:text-base text-[#444444] placeholder:text-[#5C5245] resize-none ${FOCUS_RING}`}
-            />
-          </div>
-
           <a
             href={buildWhatsAppLink()}
             target="_blank"
@@ -247,7 +217,7 @@ export default function CustomCakesPage() {
             <svg className="w-4 h-4 stroke-current fill-none shrink-0" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
             </svg>
-            <span>MESSAGE ON WHATSAPP (+91 85100 15799)</span>
+            <span>MESSAGE ON WHATSAPP (+91 94560 00512)</span>
           </a>
         </div>
       </section>

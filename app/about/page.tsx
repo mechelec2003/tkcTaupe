@@ -30,7 +30,7 @@ export default function AboutPage() {
       heading: 'Crafting Tomorrow’s Celebrations Across Delhi NCR',
       paragraphs: [
         'As we step into our next chapter from our Gurugram flagship, our devotion remains unchanged: pairing the rigour of fine patisserie craftsmanship with distinctive flavour combinations crafted 100% pure vegetarian and eggfree.',
-        'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections, from slow-simmered fruit compotes and French Chantilly entremets to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
+        'Ahead of us lies an evolving calendar of seasonal harvests and bespoke collections, from slow-simmered fruit compotes and french chantilly entremets to curated festive boxes and celebration cakes made to anchor milestone tables across Gurugram and Delhi NCR.',
         'No matter how many tables our keepsake boxes reach, every batch will continue to be shaped with the same patience, precision and uncompromising attention to detail that defined our very first year.',
       ],
       image: '/assets/hero/tkc_main_photo_hd.jpg',
@@ -89,7 +89,7 @@ export default function AboutPage() {
 
           <div className="space-y-4 font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] leading-relaxed font-normal max-w-2xl mx-auto">
             <p>
-              Every layer has a purpose, from our in-house, slow-simmered compotes to delicate French Chantilly. Every texture is intentional, every flavour thoughtfully balanced.
+              Every layer has a purpose, from our in-house, slow-simmered compotes to delicate french chantilly. Every texture is intentional, every flavour thoughtfully balanced.
             </p>
             <p>
               Our team works with precision, patience and an unwavering attention to detail, bringing together the rigour of fine craftsmanship and the creativity of modern patisserie.

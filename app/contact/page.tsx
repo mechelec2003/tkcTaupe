@@ -33,12 +33,12 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="bg-[#D1C7B8] text-[#444444] min-h-screen">
+    <div className="bg-[#C0BCB6] text-[#444444] min-h-screen">
       
       {/* ========================================================
           1. HERO HEADER BANNER (Smooth Slate Surface)
           ======================================================== */}
-      <section className="relative w-full py-16 sm:py-24 overflow-hidden flex items-center justify-center bg-[#C0BCB6] border-b border-[#444444]/10">
+      <section className="relative w-full py-16 sm:py-24 overflow-hidden flex items-center justify-center bg-[#B5B1AB] border-b border-[#444444]/12">
         <h1 className="relative z-10 px-4 text-center font-['Cormorant_Garamond',serif] text-3xl sm:text-5xl font-bold uppercase tracking-[0.18em] sm:tracking-[0.20em] text-[#444444]">
           CONTACT US
         </h1>
@@ -47,50 +47,50 @@ export default function ContactPage() {
       {/* ========================================================
           2. FOUR QUICK CONTACT CARDS (2x2 on mobile, 4-col horizontal on desktop)
           ======================================================== */}
-      <section className="bg-[#D1C7B8] py-10 sm:py-14 px-4 sm:px-12">
+      <section className="bg-[#C0BCB6] py-10 sm:py-14 px-4 sm:px-12 border-b border-[#444444]/10">
         <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-8 text-center">
           
           {/* Phone */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#C1BFB3] flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
             </div>
             <a
               href="tel:+919456000512"
-              className="font-['Cormorant_Garamond',serif] lining-nums [font-feature-settings:'lnum'_1] text-sm sm:text-lg font-bold tracking-[0.06em] sm:tracking-[0.08em] text-[#444444] hover:text-[#5C5245] transition-colors"
+              className="font-['Cormorant_Garamond',serif] lining-nums [font-feature-settings:'lnum'_1] text-sm sm:text-lg font-bold tracking-[0.06em] sm:tracking-[0.08em] text-[#444444] hover:text-[#525252] transition-colors"
             >
               +91 94560 00512
             </a>
-            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
+            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#525252] leading-normal font-normal">
               Atelier Order Hotline
             </span>
           </div>
 
           {/* WhatsApp */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#C1BFB3] flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
               </svg>
             </div>
             <a
-              href="https://wa.me/918510015799"
+              href="https://wa.me/919456000512"
               target="_blank"
               rel="noreferrer"
-              className="font-['Cormorant_Garamond',serif] text-sm sm:text-lg font-bold tracking-[0.10em] sm:tracking-[0.14em] uppercase underline text-[#444444] hover:text-[#5C5245] transition-colors"
+              className="font-['Cormorant_Garamond',serif] text-sm sm:text-lg font-bold tracking-[0.10em] sm:tracking-[0.14em] uppercase underline text-[#444444] hover:text-[#525252] transition-colors"
             >
               Chat on WhatsApp
             </a>
-            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
-              Instant Concierge (<span className="lining-nums [font-feature-settings:'lnum'_1]">+91 85100 15799</span>)
+            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#525252] leading-normal font-normal">
+              Instant Concierge (<span className="lining-nums [font-feature-settings:'lnum'_1]">+91 94560 00512</span>)
             </span>
           </div>
 
           {/* Email */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#C1BFB3] flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect width="20" height="16" x="2" y="4" rx="2" />
                 <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
@@ -98,18 +98,18 @@ export default function ContactPage() {
             </div>
             <a
               href="mailto:concierge@thekremecakery.com"
-              className="font-['Cormorant_Garamond',serif] text-xs sm:text-sm lg:text-base font-bold tracking-[0.04em] sm:tracking-[0.08em] uppercase underline text-[#444444] hover:text-[#5C5245] transition-colors break-all"
+              className="font-['Cormorant_Garamond',serif] text-xs sm:text-sm lg:text-base font-bold tracking-[0.04em] sm:tracking-[0.08em] uppercase underline text-[#444444] hover:text-[#525252] transition-colors break-all"
             >
               concierge@thekremecakery.com
             </a>
-            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
+            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#525252] leading-normal font-normal">
               Bespoke & Corporate Inquiries
             </span>
           </div>
 
           {/* Instagram */}
           <div className="flex flex-col items-center space-y-1.5 sm:space-y-2">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#C1BFB3] flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#FAF8F5] border border-[#444444]/15 flex items-center justify-center text-[#444444] shadow-xs mb-1 transition-transform hover:scale-105">
               <svg className="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
@@ -120,11 +120,11 @@ export default function ContactPage() {
               href="https://www.instagram.com/thekremecakery/"
               target="_blank"
               rel="noreferrer"
-              className="font-['Cormorant_Garamond',serif] text-sm sm:text-lg font-bold tracking-[0.08em] sm:tracking-[0.12em] underline text-[#444444] hover:text-[#5C5245] transition-colors"
+              className="font-['Cormorant_Garamond',serif] text-sm sm:text-lg font-bold tracking-[0.08em] sm:tracking-[0.12em] underline text-[#444444] hover:text-[#525252] transition-colors"
             >
               @thekremecakery
             </a>
-            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#5C5245] leading-normal font-normal">
+            <span className="font-['EB_Garamond',serif] text-xs sm:text-sm text-[#525252] leading-normal font-normal">
               Follow Our Creations
             </span>
           </div>
@@ -140,7 +140,7 @@ export default function ContactPage() {
           <h2 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-4xl font-bold tracking-[0.20em] uppercase text-[#444444] mb-2">
             OUR ATELIER
           </h2>
-          <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#5C5245] font-normal leading-relaxed">
+          <p className="font-['EB_Garamond',serif] text-base sm:text-lg text-[#525252] font-normal leading-relaxed">
             Visit our Gurugram pâtisserie atelier or order with guaranteed 2-hour express dispatch across Delhi NCR.
           </p>
         </div>
@@ -149,18 +149,18 @@ export default function ContactPage() {
           {/* Left: Flagship Address & Map CTA */}
           <div className="md:col-span-7 p-7 sm:p-10 flex flex-col justify-between space-y-6 text-center md:text-left">
             <div>
-              <span className="inline-block text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.22em] text-[#5C5245] mb-2">
+              <span className="inline-block text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.22em] text-[#525252] mb-2">
                 Flagship Pâtisserie Atelier
               </span>
               <h3 className="font-['Cormorant_Garamond',serif] text-2xl sm:text-3xl font-bold tracking-[0.18em] uppercase text-[#444444] mb-1">
                 {flagshipAtelier.city}
               </h3>
-              <p className="text-xs sm:text-sm text-[#5C5245] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.16em] mb-5">
+              <p className="text-xs sm:text-sm text-[#525252] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.16em] mb-5">
                 {flagshipAtelier.sub}
               </p>
 
               <div className="flex items-start justify-center md:justify-start gap-2.5 text-[#444444]">
-                <svg className="w-4 h-4 stroke-[#5C5245] fill-none shrink-0 mt-1" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <svg className="w-4 h-4 stroke-[#525252] fill-none shrink-0 mt-1" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                   <circle cx="12" cy="10" r="3" />
                 </svg>
@@ -175,7 +175,7 @@ export default function ContactPage() {
                 href={flagshipAtelier.mapUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="btn-miam-rose text-xs inline-flex items-center justify-center min-h-[44px] w-full sm:w-auto px-8"
+                className="btn-miam-rect !bg-white hover:!bg-[#C0BCB6]/25 !text-[#444444] !border-[#444444]/25 text-xs inline-flex items-center justify-center min-h-[44px] w-full sm:w-auto px-8 shadow-2xs"
               >
                 VIEW ON GOOGLE MAPS
               </a>
@@ -183,9 +183,9 @@ export default function ContactPage() {
           </div>
 
           {/* Right: Atelier Hours & Services */}
-          <div className="md:col-span-5 bg-[#C8B9AA]/35 border-t md:border-t-0 md:border-l border-[#444444]/12 p-7 sm:p-10 flex flex-col justify-center space-y-5 text-center md:text-left">
+          <div className="md:col-span-5 bg-[#B5B1AB]/40 border-t md:border-t-0 md:border-l border-[#444444]/12 p-7 sm:p-10 flex flex-col justify-center space-y-5 text-center md:text-left">
             <div>
-              <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#5C5245] mb-1">
+              <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#525252] mb-1">
                 Atelier Hours
               </span>
               <p className="font-['EB_Garamond',serif] text-base text-[#444444] font-medium">
@@ -194,19 +194,19 @@ export default function ContactPage() {
             </div>
 
             <div className="border-t border-[#444444]/10 pt-4">
-              <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#5C5245] mb-1">
+              <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#525252] mb-1">
                 Atelier Visits &amp; Pickups
               </span>
-              <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#5C5245] leading-relaxed">
+              <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#525252] leading-relaxed">
                 Daily handcrafted vitrine, celebration cake pickups, and bespoke tasting consultations.
               </p>
             </div>
 
             <div className="border-t border-[#444444]/10 pt-4">
-              <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#5C5245] mb-1">
+              <span className="block text-[11px] font-['Cormorant_Garamond',serif] uppercase tracking-[0.2em] font-bold text-[#525252] mb-1">
                 Express Dispatch
               </span>
-              <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#5C5245] leading-relaxed">
+              <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#525252] leading-relaxed">
                 Dedicated express delivery across Gurugram &amp; Delhi NCR.
               </p>
             </div>
@@ -218,21 +218,21 @@ export default function ContactPage() {
           3.5 BESPOKE CUSTOM CAKES REDIRECT
           ======================================================== */}
       <section className="pb-14 sm:pb-16 px-4 sm:px-12 max-w-5xl mx-auto">
-        <div className="bg-[#C0BCB6]/50 rounded-2xl border border-[#444444]/15 p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        <div className="bg-[#FAF8F5] rounded-2xl border border-[#444444]/15 p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-xs">
           <div className="space-y-1.5 max-w-xl">
-            <span className="inline-block text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.22em] text-[#5C5245]">
+            <span className="inline-block text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.22em] text-[#525252]">
               Bespoke Celebration Tiers
             </span>
             <h3 className="font-['Cormorant_Garamond',serif] text-xl sm:text-3xl font-bold uppercase tracking-[0.14em] text-[#444444]">
               Planning a Custom Cake?
             </h3>
-            <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#5C5245] leading-relaxed">
+            <p className="font-['EB_Garamond',serif] text-sm sm:text-base text-[#525252] leading-relaxed">
               Explore our custom celebration styles for weddings, birthdays, and milestones crafted 100% eggfree to your table.
             </p>
           </div>
           <Link
             href="/custom-cakes"
-            className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-white !text-[#444444] !border-[#444444]/25 shrink-0 min-h-[44px] inline-flex items-center justify-center shadow-xs"
+            className="btn-miam-rect !bg-white hover:!bg-[#C0BCB6]/25 !text-[#444444] !border-[#444444]/25 shrink-0 min-h-[44px] inline-flex items-center justify-center shadow-2xs"
           >
             EXPLORE CUSTOM CAKES
           </Link>
@@ -240,9 +240,9 @@ export default function ContactPage() {
       </section>
 
       {/* ========================================================
-          4. "GET IN TOUCH" CONTACT FORM (Hazelnut with Roast Ink Text)
+          4. "GET IN TOUCH" CONTACT FORM (Slate Palette Surface)
           ======================================================== */}
-      <section className="bg-[#C8B9AA] text-[#444444] py-16 sm:py-24 px-6 sm:px-12 border-t border-[#444444]/15">
+      <section className="bg-[#B5B1AB] text-[#444444] py-16 sm:py-24 px-6 sm:px-12 border-t border-b border-[#444444]/15">
         <div className="max-w-2xl mx-auto">
           
           <div className="text-center mb-12 space-y-3">
@@ -255,7 +255,7 @@ export default function ContactPage() {
           </div>
 
           {submitted ? (
-            <div className="bg-[#D1C7B8] p-8 rounded-xl text-center space-y-3 border border-[#444444]/15 shadow-xs animate-in fade-in zoom-in-95 duration-200">
+            <div className="bg-[#FAF8F5] p-8 rounded-xl text-center space-y-3 border border-[#444444]/15 shadow-xs animate-in fade-in zoom-in-95 duration-200">
               <svg className="w-12 h-12 stroke-[#005243] fill-none mx-auto" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                 <polyline points="22 4 12 14.01 9 11.01" />
@@ -263,7 +263,7 @@ export default function ContactPage() {
               <h3 className="font-['Cormorant_Garamond',serif] text-2xl font-bold uppercase tracking-[0.16em] text-[#444444]">
                 Message Received with Pleasure!
               </h3>
-              <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245]">
+              <p className="font-['EB_Garamond',serif] text-sm text-[#525252]">
                 Our head pastry concierge will contact you within 2 hours.
               </p>
             </div>
@@ -282,7 +282,7 @@ export default function ContactPage() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your Full Name"
-                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#5C5245] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
+                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
                   />
                 </div>
 
@@ -297,7 +297,7 @@ export default function ContactPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="name@domain.com"
-                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#5C5245] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
+                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
                   />
                 </div>
               </div>
@@ -313,7 +313,7 @@ export default function ContactPage() {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#5C5245] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
+                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
                   />
                 </div>
 
@@ -346,7 +346,7 @@ export default function ContactPage() {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Tell us about your event date, preferred flavors, or guest count..."
-                  className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#5C5245] outline-none focus:border-[#444444] resize-none transition-colors shadow-2xs"
+                  className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] resize-none transition-colors shadow-2xs"
                 />
               </div>
 

@@ -573,8 +573,6 @@ function OrderContent() {
     'small-serves': false,
   });
 
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [menuSearchQuery, setMenuSearchQuery] = useState('');
   const [navDrawerOpen, setNavDrawerOpen] = useState(false);
   const [modalProduct, setModalProduct] = useState<Product | null>(null);
 
@@ -759,17 +757,6 @@ function OrderContent() {
   const getCartLineForProduct = (productId: string) =>
     cartItems.find((item) => item.product.id === productId);
 
-  const filterProducts = (items: Product[]) => {
-    if (!menuSearchQuery.trim()) return items;
-    const q = menuSearchQuery.toLowerCase();
-    return items.filter(
-      (p) =>
-        p.name.toLowerCase().includes(q) ||
-        p.description.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q)
-    );
-  };
-
   // ============================================================================
   // STEP 1: WELCOME SCREEN
   // ============================================================================
@@ -833,7 +820,7 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => handleSelectFulfillment('delivery')}
-              className="w-full py-3.5 px-6 rounded-2xl bg-[#FAF8F5] hover:bg-white border border-[#444444]/25 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase transition-all cursor-pointer min-h-[52px] shadow-xs"
+              className="w-full py-3.5 px-6 rounded-2xl bg-transparent border-2 border-[#444444]/75 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase hover:bg-[#444444]/8 hover:border-[#444444] transition-all cursor-pointer min-h-[52px]"
             >
               DELIVERY
             </button>
@@ -841,7 +828,7 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => handleSelectFulfillment('pickup')}
-              className="w-full py-3.5 px-6 rounded-2xl bg-[#FAF8F5] hover:bg-white border border-[#444444]/25 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase transition-all cursor-pointer min-h-[52px] shadow-xs"
+              className="w-full py-3.5 px-6 rounded-2xl bg-transparent border-2 border-[#444444]/75 text-[#444444] font-['Cormorant_Garamond',serif] text-sm font-bold tracking-[0.22em] uppercase hover:bg-[#444444]/8 hover:border-[#444444] transition-all cursor-pointer min-h-[52px]"
             >
               PICK UP
             </button>
@@ -853,7 +840,7 @@ function OrderContent() {
               href="https://www.instagram.com/thekremecakery/"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 flex items-center justify-center text-[#FAF8F5] hover:text-[#444444] transition-colors"
+              className="w-10 h-10 flex items-center justify-center text-[#444444]/85 hover:text-[#444444] transition-colors"
               aria-label="Instagram"
             >
               <svg className="w-6 h-6 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -867,7 +854,7 @@ function OrderContent() {
               href="https://maps.google.com/?q=DLF+Super+Mart+1+DLF+Phase+4+Gurugram"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 flex items-center justify-center text-[#FAF8F5] hover:text-[#444444] transition-colors"
+              className="w-10 h-10 flex items-center justify-center text-[#444444]/85 hover:text-[#444444] transition-colors"
               aria-label="Gurugram Atelier Location"
             >
               <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24">
@@ -926,14 +913,15 @@ function OrderContent() {
             </div>
           </div>
 
-          {/* Centered Framed Wordmark */}
+          {/* Centered Brand Wordmark (matching Header & Footer) */}
           <div className="flex justify-center mb-7">
-            <div className="border border-[#444444]/25 bg-[#C8B9AA]/45 px-5 sm:px-7 py-3.5 text-center max-w-full shadow-2xs">
-              <div className="font-['Cormorant_Garamond',serif] text-[15px] min-[360px]:text-[17px] sm:text-xl font-bold tracking-[0.14em] sm:tracking-[0.2em] uppercase whitespace-nowrap text-[#444444]">
+            <div className="px-2 py-1 text-center max-w-full">
+              <div className="text-[20px] sm:text-3xl font-['Cormorant_Garamond',serif] font-bold tracking-[0.10em] sm:tracking-[0.18em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
                 THE KREME CAKERY
               </div>
-              <div className="font-['Cormorant_Garamond',serif] text-[9px] tracking-[0.24em] uppercase text-[#5C5245] mt-0.5 font-semibold">
-                CAKERY &amp; PATISSERIE · GURUGRAM
+              <div className="h-[1px] w-4/5 mx-auto my-1 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
+              <div className="text-[9.5px] sm:text-[11px] tracking-[0.10em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#FAF8F5]/95 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
+                Cakery &amp; Patisserie · Gurugram
               </div>
             </div>
           </div>
@@ -1202,67 +1190,12 @@ function OrderContent() {
         setIsCartOpen={setIsCartOpen}
       />
 
-      <div className="max-w-lg mx-auto px-4 pt-4">
-        {/* Top Utility Bar: Search + Menu Pill */}
-        <div className="flex items-center justify-between gap-2 pb-3 border-b border-[#444444]/15">
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setSearchOpen((prev) => !prev)}
-              className={`w-10 h-10 rounded-full border flex items-center justify-center cursor-pointer transition-colors shadow-2xs ${
-                searchOpen || menuSearchQuery
-                  ? 'bg-[#C8B9AA] border-[#444444]/30 text-[#444444]'
-                  : 'bg-[#FAF8F5] border-[#444444]/20 text-[#444444] hover:bg-white'
-              }`}
-              aria-label="Search menu items"
-            >
-              <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <circle cx="11" cy="11" r="8" />
-                <path d="m21 21-4.3-4.3" />
-              </svg>
-            </button>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setStep('categories')}
-            className="bg-[#FAF8F5] hover:bg-white text-[#444444] border border-[#444444]/25 px-5 py-2 rounded-full font-['Cormorant_Garamond',serif] text-xs font-bold uppercase tracking-[0.14em] cursor-pointer transition-colors min-h-[38px] shadow-2xs"
-          >
-            Menu
-          </button>
-        </div>
-
-        {/* Inline Expandable Search Input */}
-        {searchOpen && (
-          <div className="pt-3 pb-1">
-            <div className="flex items-center rounded-lg border border-[#444444]/20 bg-white px-3 py-2 shadow-2xs">
-              <input
-                type="text"
-                value={menuSearchQuery}
-                onChange={(e) => setMenuSearchQuery(e.target.value)}
-                placeholder="Search cakes, chocolate, tiramisu, tea cakes..."
-                className="flex-1 text-sm font-['EB_Garamond',serif] text-[#444444] placeholder-[#5C5245]/75 bg-transparent focus:outline-none"
-                autoFocus
-              />
-              {menuSearchQuery && (
-                <button
-                  type="button"
-                  onClick={() => setMenuSearchQuery('')}
-                  className="text-xs font-['Cormorant_Garamond',serif] font-bold uppercase tracking-wider text-[#5C5245] hover:text-[#444444] px-1 cursor-pointer"
-                >
-                  Clear
-                </button>
-              )}
-            </div>
-          </div>
-        )}
-
+      <div className="max-w-lg mx-auto px-4 pt-3">
         {/* Category Dropdown Accordions */}
         <div className="divide-y divide-[#444444]/15">
           {orderCategories.map((cat) => {
-            const visibleItems = filterProducts(cat.items);
-            const hasActiveSearch = menuSearchQuery.trim().length > 0;
-            const isOpen = hasActiveSearch ? visibleItems.length > 0 : expandedCategories[cat.id];
+            const visibleItems = cat.items;
+            const isOpen = expandedCategories[cat.id];
 
             return (
               <section key={cat.id} className="py-1">
@@ -1279,7 +1212,7 @@ function OrderContent() {
                     <span className="font-['EB_Garamond',serif] text-sm text-[#5C5245]">
                       {cat.seasonalNote
                         ? '(Pre-Order)'
-                        : `(${hasActiveSearch ? visibleItems.length : cat.items.length})`}
+                        : `(${cat.items.length})`}
                     </span>
                   </div>
 
@@ -1299,7 +1232,7 @@ function OrderContent() {
                 {isOpen && (
                   <div className="pb-5 space-y-4">
                     {cat.seasonalNote ? (
-                      <div className="bg-[#FAF8F5] border border-[#444444]/15 rounded-xl p-5 shadow-xs space-y-3">
+                      <div className="bg-[#C0BCB6] border border-[#444444]/20 rounded-none p-5 shadow-xs space-y-3">
                         <div className="flex items-center justify-between gap-2">
                           <span className="font-['Cormorant_Garamond',serif] text-base font-bold uppercase tracking-[0.12em] text-[#444444]">
                             {cat.seasonalNote.heading}
@@ -1308,20 +1241,20 @@ function OrderContent() {
                             <span className="w-1.5 h-1.5 rounded-full bg-[#005243]" />
                           </span>
                         </div>
-                        <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245] leading-relaxed">
+                        <p className="font-['EB_Garamond',serif] text-sm text-[#525252] leading-relaxed">
                           {cat.seasonalNote.description}
                         </p>
                         <a
-                          href={`https://wa.me/918510015799?text=${encodeURIComponent(cat.seasonalNote.whatsappMessage)}`}
+                          href={`https://wa.me/919456000512?text=${encodeURIComponent(cat.seasonalNote.whatsappMessage)}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="btn-miam-rose !bg-white hover:!bg-[#C8B9AA]/30 !text-[#444444] !border-[#444444]/25 min-h-[40px] inline-flex items-center text-xs shadow-2xs"
+                          className="btn-miam-rect !bg-[#FAF8F5] hover:!bg-white !text-[#444444] !border-[#444444]/25 min-h-[40px] inline-flex items-center text-xs shadow-2xs"
                         >
                           INQUIRE ON WHATSAPP
                         </a>
                       </div>
                     ) : visibleItems.length === 0 ? (
-                      <p className="font-['EB_Garamond',serif] text-sm text-[#5C5245] py-2">
+                      <p className="font-['EB_Garamond',serif] text-sm text-[#525252] py-2">
                         No matching items in {cat.title}.
                       </p>
                     ) : (
@@ -1330,7 +1263,7 @@ function OrderContent() {
                         return (
                           <div
                             key={`${cat.id}-${product.id}`}
-                            className="bg-[#FAF8F5] hover:bg-white border border-[#444444]/15 rounded-xl overflow-hidden shadow-xs transition-colors grid grid-cols-12 min-h-[155px]"
+                            className="bg-[#C0BCB6] hover:bg-[#B5B1AB]/85 border border-[#444444]/20 rounded-none overflow-hidden shadow-xs transition-colors grid grid-cols-12 min-h-[155px]"
                           >
                             {/* Left: Product Photo -> Opens In-Flow Quick Modal */}
                             <ProductCardGallery
@@ -1347,7 +1280,7 @@ function OrderContent() {
                                     onClick={() => setModalProduct(product)}
                                     className="group/item text-left cursor-pointer"
                                   >
-                                    <h3 className="font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.06em] text-[#444444] group-hover/item:text-[#5C5245] leading-snug">
+                                    <h3 className="font-['Cormorant_Garamond',serif] text-sm sm:text-base font-bold uppercase tracking-[0.06em] text-[#444444] group-hover/item:text-[#2E2924] leading-snug">
                                       {product.name}
                                     </h3>
                                   </button>
@@ -1361,7 +1294,7 @@ function OrderContent() {
                                   )}
                                 </div>
 
-                                <p className="font-['EB_Garamond',serif] text-xs sm:text-[13px] text-[#5C5245] line-clamp-2 mt-1 leading-snug">
+                                <p className="font-['EB_Garamond',serif] text-xs sm:text-[13px] text-[#525252] line-clamp-2 mt-1 leading-snug">
                                   {product.description}
                                 </p>
                               </div>
@@ -1372,18 +1305,18 @@ function OrderContent() {
                                     ₹{product.price.toLocaleString('en-IN')}
                                   </span>
                                   {product.weight && (
-                                    <span className="block font-['EB_Garamond',serif] text-xs italic text-[#5C5245]">
+                                    <span className="block font-['EB_Garamond',serif] text-xs italic text-[#525252]">
                                       {product.weight}
                                     </span>
                                   )}
                                 </div>
 
                                 {cartLine ? (
-                                  <div className="inline-flex items-center border border-[#444444]/20 bg-white rounded-xs">
+                                  <div className="inline-flex items-center border border-[#444444]/25 bg-[#FAF8F5] rounded-none">
                                     <button
                                       type="button"
                                       onClick={() => updateQuantity(cartLine.id, -1)}
-                                      className="px-2.5 py-1 text-sm font-bold text-[#444444] hover:bg-[#D1C7B8]/40 cursor-pointer"
+                                      className="px-2.5 py-1 text-sm font-bold text-[#444444] hover:bg-white cursor-pointer"
                                       aria-label={`Decrease quantity of ${product.name}`}
                                     >
                                       −
@@ -1394,7 +1327,7 @@ function OrderContent() {
                                     <button
                                       type="button"
                                       onClick={() => updateQuantity(cartLine.id, 1)}
-                                      className="px-2.5 py-1 text-sm font-bold text-[#444444] hover:bg-[#D1C7B8]/40 cursor-pointer"
+                                      className="px-2.5 py-1 text-sm font-bold text-[#444444] hover:bg-white cursor-pointer"
                                       aria-label={`Increase quantity of ${product.name}`}
                                     >
                                       +
@@ -1404,7 +1337,7 @@ function OrderContent() {
                                   <button
                                     type="button"
                                     onClick={() => addToCart(product)}
-                                    className="px-3.5 py-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase bg-white hover:bg-[#C8B9AA]/35 text-[#444444] border border-[#444444]/20 rounded-xs cursor-pointer transition-colors"
+                                    className="px-3.5 py-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase bg-[#FAF8F5] hover:bg-white text-[#444444] border border-[#444444]/25 rounded-none cursor-pointer transition-colors"
                                   >
                                     ADD
                                   </button>
