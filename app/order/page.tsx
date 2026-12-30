@@ -766,7 +766,7 @@ function OrderContent() {
         <div className="max-w-md w-full mx-auto flex items-center justify-between">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.18em] uppercase text-[#FAF8F5] hover:opacity-80 transition-opacity [text-shadow:0_1px_2px_rgba(33,28,23,0.35)] min-h-[40px]"
+            className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.18em] uppercase text-white hover:opacity-80 transition-opacity [text-shadow:0_1px_2px_rgba(33,28,23,0.35)] min-h-[40px]"
           >
             <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="m15 18-6-6 6-6" />
@@ -777,7 +777,7 @@ function OrderContent() {
           <button
             type="button"
             onClick={() => setIsCartOpen(true)}
-            className="relative w-10 h-10 flex items-center justify-center rounded-full border border-[#FAF8F5]/55 text-[#FAF8F5] hover:bg-[#FAF8F5]/15 transition-colors cursor-pointer [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]"
+            className="relative w-10 h-10 flex items-center justify-center rounded-full border border-white/75 text-white hover:bg-white/15 transition-colors cursor-pointer [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]"
             aria-label="Open Atelier Bag"
           >
             <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -786,7 +786,7 @@ function OrderContent() {
               <path d="M16 10a4 4 0 0 1-8 0" />
             </svg>
             {totalCount > 0 && (
-              <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-[#FAF8F5] text-[#444444] text-[10px] font-bold flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif] [text-shadow:none]">
+              <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-white text-[#444444] text-[10px] font-bold flex items-center justify-center shadow-xs font-['Plus_Jakarta_Sans',sans-serif] [text-shadow:none]">
                 {totalCount}
               </span>
             )}
@@ -795,11 +795,11 @@ function OrderContent() {
 
         <div className="max-w-md w-full mx-auto flex flex-col items-center text-center my-auto py-8">
           {/* Framed Brand Wordmark Box */}
-          <div className="border border-[#FAF8F5]/80 px-5 sm:px-9 py-4 sm:py-5 mb-9 max-w-full">
-            <div className="font-['Cormorant_Garamond',serif] text-[17px] min-[360px]:text-[19px] min-[400px]:text-[21px] sm:text-3xl font-normal tracking-[0.12em] sm:tracking-[0.20em] uppercase whitespace-nowrap text-[#FAF8F5]">
+          <div className="border border-white/85 px-5 sm:px-9 py-4 sm:py-5 mb-9 max-w-full">
+            <div className="font-['Cormorant_Garamond',serif] text-[17px] min-[360px]:text-[19px] min-[400px]:text-[21px] sm:text-3xl font-normal tracking-[0.12em] sm:tracking-[0.20em] uppercase whitespace-nowrap text-white">
               THE KREME CAKERY
             </div>
-            <div className="mt-1.5 font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] tracking-[0.22em] sm:tracking-[0.26em] uppercase text-[#FAF8F5]/95">
+            <div className="mt-1.5 font-['Cormorant_Garamond',serif] text-[10px] sm:text-[11px] tracking-[0.22em] sm:tracking-[0.26em] uppercase text-white/95">
               CAKERY &amp; PATISSERIE · GURUGRAM
             </div>
           </div>
@@ -883,7 +883,7 @@ function OrderContent() {
             <button
               type="button"
               onClick={() => setStep('welcome')}
-              className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-[#444444] hover:opacity-75 cursor-pointer min-h-[40px]"
+              className="inline-flex items-center gap-1.5 font-['Cormorant_Garamond',serif] text-xs font-bold tracking-[0.16em] uppercase text-white hover:opacity-80 cursor-pointer min-h-[40px] [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]"
             >
               <svg className="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="m15 18-6-6 6-6" />
@@ -891,12 +891,14 @@ function OrderContent() {
               <span>Back</span>
             </button>
 
-            <div className="inline-flex items-center rounded-full border border-[#444444]/20 bg-[#FAF8F5] p-0.5 text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.14em] shadow-2xs">
+            <div className="inline-flex items-center rounded-full border border-white/75 bg-white/15 p-0.5 text-[11px] font-['Cormorant_Garamond',serif] font-bold uppercase tracking-[0.14em] shadow-2xs">
               <button
                 type="button"
                 onClick={() => setFulfillmentMode('delivery')}
                 className={`px-3 py-1 rounded-full cursor-pointer transition-colors ${
-                  fulfillmentMode === 'delivery' ? 'bg-[#C8B9AA] text-[#444444]' : 'text-[#5C5245]'
+                  fulfillmentMode === 'delivery'
+                    ? 'bg-[#C8B9AA] text-white shadow-2xs [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
+                    : 'text-white hover:bg-white/15 [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
                 }`}
               >
                 Delivery
@@ -905,7 +907,9 @@ function OrderContent() {
                 type="button"
                 onClick={() => setFulfillmentMode('pickup')}
                 className={`px-3 py-1 rounded-full cursor-pointer transition-colors ${
-                  fulfillmentMode === 'pickup' ? 'bg-[#C8B9AA] text-[#444444]' : 'text-[#5C5245]'
+                  fulfillmentMode === 'pickup'
+                    ? 'bg-[#C8B9AA] text-white shadow-2xs [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
+                    : 'text-white hover:bg-white/15 [text-shadow:0_1px_2px_rgba(33,28,23,0.3)]'
                 }`}
               >
                 Pick Up
@@ -916,11 +920,11 @@ function OrderContent() {
           {/* Centered Brand Wordmark (matching Header & Footer) */}
           <div className="flex justify-center mb-7">
             <div className="px-2 py-1 text-center max-w-full">
-              <div className="text-[20px] sm:text-3xl font-['Cormorant_Garamond',serif] font-bold tracking-[0.10em] sm:tracking-[0.18em] leading-tight whitespace-nowrap text-[#FAF8F5] [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
+              <div className="text-[20px] sm:text-3xl font-['Cormorant_Garamond',serif] font-bold tracking-[0.10em] sm:tracking-[0.18em] leading-tight whitespace-nowrap text-white [text-shadow:0_1px_2px_rgba(33,28,23,0.48),0_3px_12px_rgba(33,28,23,0.18)]">
                 THE KREME CAKERY
               </div>
-              <div className="h-[1px] w-4/5 mx-auto my-1 bg-gradient-to-r from-transparent via-[#FAF8F5]/85 to-transparent" />
-              <div className="text-[9.5px] sm:text-[11px] tracking-[0.10em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-[#FAF8F5]/95 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
+              <div className="h-[1px] w-4/5 mx-auto my-1 bg-gradient-to-r from-transparent via-white/85 to-transparent" />
+              <div className="text-[9.5px] sm:text-[11px] tracking-[0.10em] sm:tracking-[0.18em] font-semibold uppercase whitespace-nowrap text-white/95 [text-shadow:0_1px_2px_rgba(33,28,23,0.35)]">
                 Cakery &amp; Patisserie · Gurugram
               </div>
             </div>
