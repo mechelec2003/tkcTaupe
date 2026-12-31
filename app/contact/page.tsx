@@ -285,7 +285,7 @@ export default function ContactPage() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your Full Name"
-                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
+                    className="w-full bg-transparent border-2 border-[#444444]/75 rounded-2xl px-4 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#444444]/70 outline-none hover:border-[#444444] focus:border-[#444444] focus:bg-[#444444]/5 min-h-[44px] transition-all"
                   />
                 </div>
 
@@ -300,7 +300,7 @@ export default function ContactPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="name@domain.com"
-                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
+                    className="w-full bg-transparent border-2 border-[#444444]/75 rounded-2xl px-4 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#444444]/70 outline-none hover:border-[#444444] focus:border-[#444444] focus:bg-[#444444]/5 min-h-[44px] transition-all"
                   />
                 </div>
               </div>
@@ -316,7 +316,7 @@ export default function ContactPage() {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
+                    className="w-full bg-transparent border-2 border-[#444444]/75 rounded-2xl px-4 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#444444]/70 outline-none hover:border-[#444444] focus:border-[#444444] focus:bg-[#444444]/5 min-h-[44px] transition-all"
                   />
                 </div>
 
@@ -328,13 +328,13 @@ export default function ContactPage() {
                     id="contact-reason"
                     value={reason}
                     onChange={(e) => setReason(e.target.value)}
-                    className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] outline-none focus:border-[#444444] min-h-[44px] transition-colors shadow-2xs"
+                    className="w-full bg-transparent border-2 border-[#444444]/75 rounded-2xl px-4 py-2.5 text-base sm:text-xs text-[#444444] outline-none hover:border-[#444444] focus:border-[#444444] focus:bg-[#444444]/5 min-h-[44px] transition-all"
                   >
-                    <option value="Custom Cake Consultation">Custom Cake Consultation</option>
-                    <option value="Christmas & New Year Gifting">Christmas &amp; New Year Gifting</option>
-                    <option value="Corporate Bulk Order">Corporate Bulk Order</option>
-                    <option value="Workshop & Training Inquiry">Workshop & Training Inquiry</option>
-                    <option value="Feedback & Inquiries">General Feedback & Inquiries</option>
+                    <option value="Custom Cake Consultation" className="bg-[#FAF8F5] text-[#444444]">Custom Cake Consultation</option>
+                    <option value="Christmas & New Year Gifting" className="bg-[#FAF8F5] text-[#444444]">Christmas &amp; New Year Gifting</option>
+                    <option value="Corporate Bulk Order" className="bg-[#FAF8F5] text-[#444444]">Corporate Bulk Order</option>
+                    <option value="Workshop & Training Inquiry" className="bg-[#FAF8F5] text-[#444444]">Workshop & Training Inquiry</option>
+                    <option value="Feedback & Inquiries" className="bg-[#FAF8F5] text-[#444444]">General Feedback & Inquiries</option>
                   </select>
                 </div>
               </div>
@@ -349,7 +349,7 @@ export default function ContactPage() {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Tell us about your event date, preferred flavors, or guest count..."
-                  className="w-full bg-white border border-[#444444]/20 rounded-lg px-3.5 py-2.5 text-base sm:text-xs text-[#444444] placeholder:text-[#525252] outline-none focus:border-[#444444] resize-none transition-colors shadow-2xs"
+                  className="w-full bg-transparent border-2 border-[#444444]/75 rounded-2xl px-4 py-3 text-base sm:text-xs text-[#444444] placeholder:text-[#444444]/70 outline-none hover:border-[#444444] focus:border-[#444444] focus:bg-[#444444]/5 resize-none transition-all"
                 />
               </div>
 

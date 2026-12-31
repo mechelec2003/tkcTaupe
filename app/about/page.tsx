@@ -50,7 +50,7 @@ export default function AboutPage() {
           ======================================================== */}
       <section className="relative overflow-hidden border-b border-[#444444]/10 pt-6 sm:pt-10 px-4 sm:px-8">
         <div className="max-w-5xl mx-auto text-center">
-          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.20em] text-[#444444] mb-2 sm:mb-4 relative z-10">
+          <h1 className="font-['Cormorant_Garamond',serif] text-3xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-[0.20em] text-[#FAF8F5] [text-shadow:0_1px_4px_rgba(33,28,23,0.32)] mb-2 sm:mb-4 relative z-10">
             WHO WE ARE
           </h1>
           <div className="w-full max-w-4xl mx-auto">
