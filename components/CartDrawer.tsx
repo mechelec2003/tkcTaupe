@@ -282,12 +282,9 @@ export const CartDrawer: React.FC = () => {
                         className="w-16 h-16 rounded-xs object-cover border border-[#444444]/10 shrink-0"
                       />
                       <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-1.5">
-                          <span className="veg-mark" title="100% Pure Vegetarian"></span>
-                          <h4 className="font-['Cormorant_Garamond',serif] font-bold text-sm text-[#444444] truncate">
-                            {item.product.name}
-                          </h4>
-                        </div>
+                        <h4 className="font-['Cormorant_Garamond',serif] font-bold text-sm text-[#444444] truncate">
+                          {item.product.name}
+                        </h4>
                         <div className="text-xs text-[#525252] font-['Plus_Jakarta_Sans',sans-serif]">
                           {item.selectedWeight || item.product.weight || 'Single Portion'} · ₹{item.price} each
                         </div>
